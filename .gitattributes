@@ -1,0 +1,4 @@
+# Preserve generated bundles, including third-party GLSL template whitespace.
+open-arlington/assets/* linguist-generated=true -whitespace
+open-arlington/data/* linguist-generated=true
+*.gz binary

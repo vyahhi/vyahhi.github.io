@@ -1,0 +1,19 @@
+{
+  "total": 15186,
+  "statuses": {
+    "estimated": 13491,
+    "insufficient_roof_points": 1692,
+    "sparse_roof_coverage": 2,
+    "insufficient_ground_points": 1
+  },
+  "method": "Roof class 6, 0.5 m inset, p99; ground class 2 in 1\u20135 m ring, median",
+  "limits": [
+    "Approximate roof height, not a survey",
+    "No local registration correction",
+    "2011\u20132025 outlines may disagree with 2021 lidar",
+    "Ground ring can differ on slopes"
+  ],
+  "ept_nodes": 2600,
+  "ept_max_depth": 10,
+  "sampling": "USGS EPT ancestors through depth 10, approximately 0.93 m nominal sample spacing locally; not full density"
+}

@@ -4,6 +4,7 @@ Published at <https://vyahhi.github.io/> from the root of `main`.
 
 - `/` — simple project index in `index.html`
 - `/tim/` — Tim, the MIT personal AI assistant project
+- `/open-arlington/` — Open Arlington, the 3D atlas and street Walk ([source](https://github.com/vyahhi/open-arlington))
 
 Keep each project in its own subfolder and add a link to the homepage. The root should remain a simple list, rather than redirecting to a particular project.
 
