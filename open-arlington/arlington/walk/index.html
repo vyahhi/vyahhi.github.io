@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Arlington Walk · Street-level 3D view</title>
+<meta name="description" content="Walk any street in Arlington, Massachusetts in 3D, drawn from dated public records.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Open Arlington">
+<meta property="og:url" content="https://vyahhi.github.io/open-arlington/arlington/walk/">
+<meta property="og:title" content="Arlington Walk · Street-level 3D view">
+<meta property="og:description" content="Walk any street in Arlington, Massachusetts in 3D, drawn from dated public records.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="walk.css">
+<script defer src="app.js?v=13cc12cc19ce"></script>
+<style>#departures,#live-label,#live-note,#reportsButton,#reportsButton+p{display:none!important}#searchbox:focus-within{z-index:4}</style></head>
+<body data-mode="illustrated">
+<canvas id="scene" tabindex="0" aria-label="Street-level 3D view of Arlington. Drag to look. W A S D or the up and down arrows walk, the left and right arrows turn, Space starts and pauses Walk. Click a structure or the ground to read its record."></canvas>
+<div id="backdrop" aria-hidden="true"></div>
+<header class="bar">
+  <div class="card" id="searchbox">
+    <a class="back" href="../atlas.html" title="Back to the Arlington atlas" aria-label="Back to the Arlington atlas">←<span class="backName"> Arlington</span></a><input id="search" type="search" placeholder="Search a street, place or address" aria-label="Search a street, place or address" autocomplete="off" spellcheck="false">
+    <div id="results" role="listbox" aria-label="Search results"></div>
+  </div>
+  <details id="views">
+    <summary><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" fill="none"><path d="M2 6l7-3 6 3 7-3v15l-7 3-6-3-7 3zM9 3v15m6-12v15"/></svg>Places</summary>
+    <nav class="card" id="destinations" aria-label="Arlington places">
+      <div id="placeList"></div>
+    </nav>
+  </details>
+  <div id="toolbar">
+    <div class="card" id="camView" role="group" aria-label="View">
+      <button id="street" type="button" class="on" aria-pressed="true" title="Street: at eye height on the street">Street</button><button id="roof" type="button" aria-pressed="false" title="Rooftops: an oblique view from above. Walk, Bike, turns and the keys still work. Drag to turn and tilt, scroll or pinch to come nearer.">Rooftops</button>
+    </div>
+    <div class="card" id="lightBar" title="Illustrated light only. Shadows are approximate."></div>
+    <div class="card" id="style" role="group" aria-label="Drawing">
+      <button id="art" type="button" class="on" aria-pressed="true" title="Illustrated: sky, light, surfaces, kerbs, walls, windows and trees drawn as illustration around the records">Illustrated</button><button id="mode" type="button" aria-pressed="false" title="Geometry: only what the records give, in neutral source colours">Geometry</button>
+    </div>
+    <details id="display">
+      <summary>Display</summary>
+      <div id="displayPanel" class="card">
+        <p id="illustration">Illustrated: the sky, light, surfaces, street widths, kerbs, wall colours, windows, posts and trees are illustration, not records. Choose Geometry to see the records alone.</p>
+        <h3>Show</h3>
+        <label id="city-label"><input id="city" type="checkbox" checked> Town of Arlington layers</label>
+        <div id="displaySwitches"></div>
+        <label id="cars-label" title="Detailed cars are about a hundred times the drawing work of simple ones. Auto starts detailed and switches to simple if frames run slow.">Cars
+          <select id="carDetail">
+            <option value="auto">Auto</option>
+            <option value="detailed">Detailed</option>
+            <option value="simple">Simple</option>
+          </select></label>
+        <p id="cars-note" class="small" role="status" hidden></p>
+        
+        <button id="departures" type="button" class="pine" disabled aria-expanded="false" aria-controls="board" title="Live MBTA departures near where you stand. Opening it asks api-v3.mbta.com from your browser.">Departures →</button>
+        <label id="live-label"><input id="live" type="checkbox" disabled> Live MBTA vehicles</label>
+        <p id="live-note" class="small">Asks the MBTA every 10 seconds while on. A live bus or train is drawn where the MBTA reports it, not as a record; the illustrated ones are hidden meanwhile.</p>
+        <p id="live-status" class="small live-status" role="status" hidden></p>
+        
+        <button id="reportsButton" type="button" class="pine" disabled aria-expanded="false" aria-controls="reports" title="SeeClickFix reports near where you stand. Opening it asks seeclickfix.com from your browser.">SeeClickFix reports →</button>
+        <p class="small">Things people reported to the City nearby. Third-party and unverified.</p>
+        <h3>Walking</h3>
+        <label><input id="stroll" type="checkbox"> Stroll at walking pace</label>
+        <label><input id="capture" type="checkbox"> Capture mouse on click (Esc to exit)</label>
+        <details id="legend" class="legend">
+          <summary>Legend and sources</summary>
+          <ul id="legend-list"></ul>
+          <p class="small">Structures are drawn from MassGIS outlines. Heights use the retained USGS LiDAR estimates and normalized Arlington TopHeight minus BaseElev. The per-record basis appears in its card. A street or path that is not drawn is not mapped, which says nothing about the ground. Tree markers are City inventory records, not proof a tree stands. Transit lines and stations are approximate. Addresses are MassGIS parcel label points. <a href="README.md">How this view is built</a>.</p>
+          <p id="sources" class="small"></p>
+        </details>
+        <p id="status" class="small"></p>
+      </div>
+    </details>
+  </div>
+</header>
+<div id="placeBar" class="card" hidden><span id="vicinity"></span><button id="nextPlace" type="button"></button></div>
+<div id="notice" role="status" hidden></div>
+<section id="info" class="card" hidden aria-live="polite"></section>
+<section id="board" class="board" hidden aria-label="MBTA departures near you">
+  <div class="board-head">
+    <div class="board-tools">
+      <strong>MBTA · Departures</strong>
+      <button id="board-fold" type="button" aria-expanded="true" aria-label="Collapse departures">−</button>
+      <button id="board-close" type="button" aria-label="Close departures">×</button>
+    </div>
+    <select id="board-stop" aria-label="Show departures for"></select>
+    <p id="board-caption" class="board-caption"></p>
+  </div>
+  <div id="board-body" class="board-body">
+    <div id="board-filters" class="board-filters" role="group" aria-label="Filter departures"></div>
+    <p id="board-state" class="board-state" role="status"></p>
+    <ol id="board-list" class="board-list"></ol>
+    <p class="board-foot">Live predictions from the <a href="https://api-v3.mbta.com/" target="_blank" rel="noopener">MBTA V3 API ↗</a>, asked by your browser only while this board is open. A prediction is an estimate, not a record. <span id="board-clock"></span></p>
+  </div>
+</section>
+<section id="reports" class="board reports" hidden aria-label="SeeClickFix reports near you">
+  <div class="board-head">
+    <div class="board-tools">
+      <strong>SeeClickFix · Reported nearby</strong>
+      <button id="reports-fold" type="button" aria-expanded="true" aria-label="Collapse reports">−</button>
+      <button id="reports-close" type="button" aria-label="Close reports">×</button>
+    </div>
+    <p id="reports-caption" class="board-caption"></p>
+  </div>
+  <div id="reports-body" class="board-body">
+    <div class="reports-tools">
+      <label><input id="reports-closed" type="checkbox"> Include closed</label>
+      <a id="reports-new" class="reports-new" target="_blank" rel="noopener noreferrer">Report something here ↗</a>
+    </div>
+    <p id="reports-state" class="board-state" role="status"></p>
+    <ol id="reports-list" class="board-list"></ol>
+    <p class="board-foot">Reports from <a id="reports-source" target="_blank" rel="noopener">SeeClickFix ↗</a>, asked by your browser only while this panel is open. Third-party and unverified, not records of this project. Names, photos and descriptions are not shown; positions are rounded to about 10 m. Data <a id="reports-license" target="_blank" rel="noopener">CC BY-NC-SA 3.0 US</a>, attribution seeclickfix.com. <span id="reports-clock"></span></p>
+  </div>
+</section>
+<section id="ride" class="ride" hidden aria-label="Riding along with a live MBTA vehicle">
+  <div class="ride-head">
+    <span class="ride-kicker">Riding along · live MBTA position</span>
+    <strong id="ride-title" class="ride-title"></strong>
+    <small id="ride-meta" class="ride-meta" role="status"></small>
+  </div>
+  <ol id="ride-stops" class="ride-stops" aria-label="Next mapped stops"></ol>
+  <div class="ride-tools">
+    <button id="ride-view" type="button">Seat view</button>
+    <button id="ride-off" type="button" class="pine">Get off <kbd>Esc</kbd></button>
+  </div>
+  <p class="ride-note">Next stops from the MBTA schedule feed in the layers, measured from the latest report; no times. Illustration: the vehicle body and the easing between reports.</p>
+</section>
+<div id="liveChip" class="card" role="status" hidden></div>
+<div id="map" class="card" title="Tap the map to go to the nearest street there">
+  <canvas id="overview" role="img" aria-label="Map of the streets around you, north up, with your heading"></canvas>
+</div>
+<div id="nav">
+  <div class="card">
+    <button id="reverse" type="button" title="Turn round" aria-label="Turn round">↶</button><button id="prev" type="button" title="Step back" aria-label="Step back">−</button>
+    <button id="walk" type="button" aria-pressed="false" title="Follow the street (Space)">▶&nbsp; Walk</button><button id="bike" type="button" aria-pressed="false" title="Ride the street by bike at 12 mph (Faster rides faster)"><svg aria-hidden="true" width="19" height="15" viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="4.2"/><circle cx="19" cy="12" r="4.2"/><path d="M5 12l4-7h7l3 7M9 5l3.5 7H5m10.5-10H13"/></svg>Bike</button><button id="next" type="button" title="Step ahead" aria-label="Step ahead">+</button><button id="center" type="button" title="Look along the street" aria-label="Look along the street">◎</button>
+    <button id="faster" type="button" title="Walk faster · 2×">Faster · 1×</button>
+  </div>
+</div>
+<div id="junction">
+  <div id="turns" class="card" role="group" aria-label="Choose a street" hidden></div>
+  <div id="turnPlan" class="card" hidden>
+    <span id="direction"></span>
+    <button id="goNow" type="button" class="pine" title="Skip ahead to this junction">Go now</button><button id="cancelTurn" type="button">Cancel</button>
+  </div>
+  <div class="card"><button id="nextTurn" type="button" aria-expanded="false" aria-controls="turns"><span aria-hidden="true">↱</span> Turn</button></div>
+</div>
+<div id="geoKey" class="card" hidden aria-label="Geometry key"></div>
+<footer class="foot">
+  <p id="credits"></p>
+</footer>
+<div id="cover">
+  <section>
+    <strong>Arlington Walk</strong>
+    <p id="loading">Loading Arlington…</p>
+    <p id="coverPlace"></p>
+    <a href="../index.html">Back to the Arlington atlas</a>
+  </section>
+</div>
+</body>
+</html>

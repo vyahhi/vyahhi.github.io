@@ -1,0 +1,370 @@
+/* Medford Walk controls, after the Cambridge walk (walk.html): floating cards over a full-bleed scene. */
+:root{--ink:#263752;--pine:#176e7b;--paper:#fcf4e5;--edge:#d4ded6;--warm:#f6d691;--rust:#c4521f;--quiet:#55627a;
+  --shade:0 2px 15px #0a23283b,0 1px 3px #142c2114}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{overflow:hidden;height:100dvh;background:#e7eff1;color:var(--ink);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+h1,h2,p{margin:0}
+button,input,a,summary,select{font:inherit;color:inherit}
+button,a,summary{cursor:pointer;touch-action:manipulation;text-decoration:none;font-weight:600;border:none;background:none;
+  white-space:nowrap;display:inline-flex;justify-content:center;align-items:center;gap:6px;padding:10px 13px;border-radius:10px}
+summary{list-style:none}summary::-webkit-details-marker{display:none}
+button:hover,a:hover,summary:hover{background:#dceae3}
+button.on,.pine{background:var(--pine);color:#fff}
+button.on:hover,.pine:hover{background:var(--ink)}
+:focus-visible{outline:3px solid var(--pine);outline-offset:1px}
+button:active{transform:translateY(1px)}
+[hidden]{display:none!important}
+#scene{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;outline:none}
+#scene:active{cursor:grabbing}
+#backdrop{position:fixed;inset:0;pointer-events:none;background:linear-gradient(0deg,#071f3240,transparent 18%,transparent 88%,#0f294522)}
+.card{background:var(--paper);box-shadow:var(--shade);padding:5px;border-radius:15px;display:flex;align-items:center;gap:2px}
+.small{font-size:12px;color:var(--quiet)}
+
+/* header: search, places, drawing toggle, display */
+.bar{position:fixed;left:20px;right:20px;top:18px;display:flex;justify-content:space-between;align-items:flex-start;gap:10px;pointer-events:none;z-index:6}
+.bar>*{pointer-events:auto}
+#searchbox{width:min(380px,36vw);position:relative}
+#searchbox .back{border-right:1px solid var(--edge);border-radius:9px 0 0 9px;padding:10px;color:var(--pine)}
+#search{min-width:0;flex:1;padding:10px 6px 10px 10px;border:0;background:none;font-size:15px;font-weight:650;outline:none}
+#search{text-overflow:ellipsis}
+#search::placeholder{color:#62817a;font-weight:600}
+#results{position:absolute;left:0;right:0;top:calc(100% + 8px);background:var(--paper);box-shadow:var(--shade);border-radius:12px;max-height:52vh;overflow:auto}
+#results:empty{display:none}
+#results button{width:100%;justify-content:space-between;text-align:left;white-space:normal;border-bottom:1px solid #e1e9e4;border-radius:0}
+#results button[aria-selected=true]{background:#dceae3}
+#results small{color:#62817a;font-weight:600;flex:none}
+#results p{padding:11px 14px;color:#62817a;font-weight:600}
+#views{position:relative;margin-right:auto}
+#views>summary{background:var(--ink);color:#fff;height:50px;padding:0 15px;border-radius:14px;box-shadow:var(--shade)}
+#views>summary:hover,#views[open]>summary{background:#33476a}
+#views[open],#display[open]{z-index:3}
+#destinations{position:absolute;left:0;top:calc(100% + 8px);display:grid;gap:2px;width:min(260px,calc(100vw - 20px));padding:8px;max-height:calc(100dvh - 110px);overflow:auto}
+#placeList{display:grid;min-width:0}
+#destinations{grid-template-columns:minmax(0,1fr)}
+#placeList button{justify-content:space-between;width:100%;white-space:normal;text-align:left}
+#placeList button[aria-current=location]{background:#e3efeb;font-weight:650}
+#placeList button[aria-current=location] span{color:var(--pine);font-weight:800}
+#displayPanel select{-webkit-appearance:none;appearance:none;font:inherit;font-size:13px;color:var(--ink);margin-left:8px;padding:6px 30px 6px 11px;border:1px solid var(--edge);border-radius:999px;cursor:pointer;
+  background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23263752' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 11px center}
+#displayPanel select:focus-visible{outline:2px solid var(--pine);outline-offset:1px}
+#displayPanel select:disabled{opacity:.55;cursor:default}
+#status:empty{display:none}
+#toolbar{display:flex;gap:9px;align-items:center}
+#style button{padding:10px 14px}
+#camView button{padding:10px 14px}
+/* Sound effects switch (sound.mjs): the Cambridge Walk's speaker, on the bar beside Display */
+#sfx{width:50px;height:50px;padding:0;justify-content:center;color:var(--pine)}
+#sfx svg{width:21px;height:21px}
+#sfx.on{background:var(--pine);color:#fff}
+#sfx.on .slash,#sfx:not(.on) .waves{display:none}
+#lightBar{padding:0}
+#lightBar label{display:flex;align-items:center;gap:0;padding:0 4px 0 12px;height:50px;cursor:pointer;font-weight:600;color:var(--ink)}
+#lightBar svg{flex:none;color:#a46a12}
+#lightBar select{-webkit-appearance:none;appearance:none;border:0;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23263752' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 10px center;
+  font:inherit;font-weight:650;color:var(--ink);padding:14px 32px 14px 8px;cursor:pointer;border-radius:12px}
+#lightBar select:hover{background-color:#dceae3}
+#lightBar select:focus-visible{outline:3px solid var(--pine);outline-offset:-2px}
+body[data-mode=geometry] #lightBar{display:none}
+#display{position:relative}
+#display>summary{background:var(--paper);box-shadow:var(--shade);height:50px;padding:0 16px;border-radius:14px}
+#display>summary:after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px);margin-left:4px}
+#display[open]>summary{background:var(--ink);color:#fff}
+#display[open]>summary:after{transform:rotate(225deg) translate(-2px,-2px)}
+#displayPanel{position:absolute;right:0;top:calc(100% + 8px);display:grid;gap:4px;width:320px;padding:12px 14px;max-height:calc(100dvh - 110px);overflow:auto;align-items:start}
+#displayPanel label{display:flex;gap:8px;align-items:center;padding:6px 2px;cursor:pointer;font-weight:550}
+#displayPanel input[type=checkbox]{width:17px;height:17px;accent-color:var(--pine);margin:0}
+#displaySwitches{display:grid;gap:4px}
+#displayPanel h3{margin:6px 2px 0;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:#52716b}
+#displaySwitches:empty{display:none}
+#illustration{background:#fff1da;border:1px solid #c4521f40;padding:8px 10px;border-radius:10px;font-size:12.5px}
+.legend summary{padding:8px 2px;justify-content:flex-start;font-size:13px}
+.legend summary:before{content:"▸";margin-right:2px}.legend[open] summary:before{content:"▾"}
+.legend ul{list-style:none;margin:0 0 6px;padding:0}
+.legend li{margin:5px 0}.legend li b{display:block;font-size:12px}
+.legend li span{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:12px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-2px;border:1px solid #0002}
+.legend .note{font-size:12px;color:var(--rust)}
+.legend p a,#info a{display:inline;padding:0;color:var(--pine);white-space:normal;text-decoration:underline;text-underline-offset:2px}
+
+/* inspector */
+#info{position:fixed;left:20px;top:84px;width:330px;max-height:calc(100dvh - 290px);overflow:auto;display:block;padding:16px 18px 14px;z-index:5}
+#info h2{font:normal 24px/1.12 Georgia,serif;letter-spacing:-.4px;margin:4px 26px 10px 0}
+#info .close{position:absolute;right:8px;top:8px;padding:6px 10px;font-size:18px;line-height:1}
+#info dl{margin:0;font-size:13.5px}#info dt{font-weight:650;margin-top:8px;color:#52716b;font-size:12.5px}#info dd{margin:2px 0 0}
+#info ul{margin:4px 0;padding-left:18px}
+#info .links{margin-top:10px}
+#info .illus{background:#fff1da;border-radius:8px;padding:6px 8px;margin-top:4px;display:block}
+#info p.small{margin-top:10px}
+#info .what{font-size:14px;font-weight:600;color:#3d5a55;margin:-4px 0 6px}
+#info .sub{font-size:12.5px;color:#52716b;margin:-6px 0 10px}
+#info .act{margin:0 0 10px}#info a.primary{display:block;text-align:center;text-decoration:none;background:var(--pine);color:#fff;border-radius:10px;padding:9px 12px;font-weight:650}
+#info dl.facts{display:grid;grid-template-columns:auto 1fr;column-gap:14px;row-gap:5px;border-top:1px solid var(--edge);padding-top:8px}
+#info dl.facts dt{margin:0;font-size:12.5px}#info dl.facts dd{margin:0;text-align:right}
+#info dl.height{margin-top:6px}#info dl.height small{display:block;margin-top:4px;font-size:12px;color:#52716b}
+#info .fold{margin-top:10px;border-top:1px solid var(--edge);padding-top:4px}
+#info .fold summary{padding:6px 0;justify-content:flex-start;font-size:13px;color:#52716b}
+#info .fold summary:before{content:"▸";margin-right:4px}#info .fold[open] summary:before{content:"▾"}
+
+/* where you are, and the next place on the tour */
+#placeBar{position:fixed;left:50%;transform:translateX(-50%);top:82px;z-index:4;font-size:14px}
+#vicinity{padding:8px 12px;font-weight:600}
+#vicinity:empty{display:none}
+#nextPlace{background:var(--warm);border-radius:11px;padding:8px 12px}
+#nextPlace:hover{background:#f0c870}
+/* notice */
+#notice{position:fixed;left:50%;transform:translateX(-50%);top:86px;padding:8px 14px;border-radius:11px;box-shadow:var(--shade);background:var(--paper);text-align:center;font-size:13px;max-width:min(460px,85vw);z-index:7}
+
+/* minimap */
+#map{position:fixed;left:21px;bottom:calc(var(--foot,24px) + 18px);display:block;padding:3px;border-radius:50%;width:155px;height:155px;cursor:crosshair;overflow:hidden;z-index:3}
+#overview{width:100%;height:100%;border-radius:50%;display:block}
+
+/* walk bar */
+#nav{position:fixed;left:50%;bottom:calc(var(--foot,24px) + 16px);transform:translateX(-50%);display:grid;justify-items:center;z-index:4}
+#nav .card{justify-content:center}
+#nav button{min-width:42px;font-size:17px;padding:10px 12px;touch-action:none;user-select:none;-webkit-user-select:none}
+#nav #walk{background:var(--warm);border-radius:11px;min-width:104px;font-size:15px;padding:10px 17px;color:var(--ink)}
+#nav #walk.on{background:#b4d3c8}
+#nav #faster{padding:10px;min-width:100px;font-size:14px;color:var(--pine);background:#dfe9db}
+#nav #bike{font-size:15px;padding:10px 13px;color:var(--ink);background:#e6eef3;margin-left:3px}
+#nav #bike:hover{background:#cfe0ea}
+#nav #bike.on{background:var(--pine);color:#fff}
+#nav #faster:hover{background:#b4d3c8}
+
+/* junction turns */
+#junction{position:fixed;right:20px;bottom:calc(var(--foot,24px) + 16px);display:grid;justify-items:end;gap:8px;z-index:4;max-width:min(270px,calc(100vw - 40px))}
+#nextTurn{color:var(--paper);background:var(--pine);min-width:84px}
+#nextTurn:hover,#nextTurn[aria-expanded=true]{background:var(--ink)}
+#turns,#turnPlan{width:min(270px,100%);font-size:13px}
+#turnPlan{display:grid;grid-template-columns:auto auto}
+#turnPlan #direction{grid-column:1/-1;font-weight:600;padding:5px 9px;overflow-wrap:anywhere}
+#turns{display:block;max-height:min(320px,55dvh);overflow:auto;overscroll-behavior:contain}
+.turnHeading{padding:6px 9px;font-weight:600;color:#52716b;border-bottom:1px solid var(--edge)}
+#turns button{display:flex;justify-content:flex-start;width:100%;white-space:normal;text-align:left}
+#turns .browse{display:flex;border-top:1px solid var(--edge)}
+#turns .browse button{flex:1 1 auto;justify-content:center;font-size:12px;padding-inline:6px}
+
+/* attribution: always visible, one short line in the corner; every source is listed in Display */
+.foot{position:fixed;right:0;bottom:0;padding:2px 10px calc(2px + env(safe-area-inset-bottom));display:flex;justify-content:flex-end;
+  font-size:10.5px;line-height:1.35;color:#263752;background:#fcf4e5c4;border-top-left-radius:8px;z-index:2;pointer-events:none;max-width:100%}
+.foot a,.foot button{pointer-events:auto;padding:0;display:inline;font-weight:600;color:var(--pine);font-size:inherit;border-radius:0}
+.foot button{text-decoration:underline;text-underline-offset:2px}
+.foot button:hover{background:none}
+#credits{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 4px}
+#credits>:not(:last-child):after{content:"·";margin-left:4px;color:var(--quiet);font-weight:400;display:inline-block;text-decoration:none}
+#credits .notice{color:#8a3b14;font-weight:600}
+#credits .illus{color:#754417}
+body[data-mode=geometry] #credits .illus{display:none}
+
+/* Geometry: a short key on the view */
+#geoKey{position:fixed;right:20px;top:84px;z-index:3;display:flex;flex-wrap:wrap;gap:3px 12px;max-width:430px;padding:7px 11px;font-size:12px;border-radius:12px}
+#geoKey b{width:100%;font-size:12px;color:#52716b}
+#geoKey span{display:inline-flex;align-items:center;gap:5px}
+#geoKey i{display:inline-block;width:12px;height:12px;border-radius:3px;border:1px solid #0002}
+#geoKey i.line{height:4px;width:16px;border:0}
+body:has(#display[open]) #geoKey,body:has(#info:not([hidden])) #geoKey{display:none}
+
+/* first load */
+#cover{position:fixed;inset:0;display:grid;place-items:center;z-index:30;background:var(--paper);text-align:center;padding:20px;pointer-events:none;transition:opacity .18s ease}
+#cover.gone{opacity:0}
+#cover section{display:grid;gap:6px;justify-items:center;pointer-events:auto}
+#cover strong{font:34px Georgia,serif;letter-spacing:-1px}
+#cover #coverPlace{color:var(--quiet);font-size:13px;min-height:1.4em}
+#cover #loading[hidden]{display:block!important;visibility:hidden}
+#cover a{font-size:13px;text-decoration:underline;padding:4px}
+
+@media (max-width:1050px){
+  .bar{top:10px;left:10px;right:10px}
+  #searchbox{width:30vw}
+  #style button,#camView button{font-size:12px;padding:10px}
+  #map{width:125px;height:125px;left:12px}
+  #info{left:10px;top:68px}
+  #junction{right:10px}
+  #nav button{min-width:37px;padding:8px}
+  #toolbar{gap:4px}
+}
+@media (max-width:790px){
+  .bar{flex-wrap:wrap;gap:8px}
+  #searchbox{width:calc(100% - 110px);height:43px}
+  #search{font-size:16px}
+  #views{margin-right:0}
+  #views>summary{height:43px;padding:0 12px}
+  #destinations{left:auto;right:0}
+  #toolbar{width:100%;flex-wrap:wrap;justify-content:space-between;row-gap:8px}
+  #style button,#camView button{font-size:11.5px;padding:8px 7px}
+  #display>summary{padding:0 10px;font-size:12.5px}
+  #display>summary:after{display:none}
+  #lightBar{order:5}
+  #lightBar label{height:38px;padding-left:10px;font-size:13px}
+  #sfx{width:40px;height:40px}
+  #lightBar select{padding:10px 28px 10px 6px}
+  #geoKey{top:auto;right:10px;left:10px;bottom:calc(var(--foot,24px) + 190px);max-width:none;font-size:11px}
+  #display>summary{height:40px;padding:0 13px;font-size:13px}
+  /* The toolbar wraps on a phone, which can put Display at the left of a second row: the panel hangs
+     from the toolbar's left edge, under both rows, so it never opens off the screen. */
+  #toolbar{position:relative}
+  #display{position:static}
+  #displayPanel{left:0;right:auto;width:min(320px,calc(100vw - 20px));max-height:calc(100dvh - 140px)}
+  #info{top:118px;left:10px;width:min(330px,calc(100% - 20px));max-height:calc(100dvh - 330px);z-index:5}
+  #info h2{font-size:21px}
+  #notice{top:160px}
+  #placeBar{top:110px;left:auto;right:10px;transform:none;font-size:13px}
+  #placeBar #vicinity{display:none}
+  #nav{bottom:calc(var(--foot,24px) + 8px)}
+  #map{left:11px;bottom:calc(var(--foot,24px) + 74px);width:104px;height:104px}
+  #junction{bottom:calc(var(--foot,24px) + 74px);right:10px;max-width:min(250px,calc(100vw - 132px))}
+  #turns{max-height:min(290px,46dvh)}
+  #junction button{padding:8px;font-size:12px}
+  #nav button{padding:8px;min-height:44px}
+  #nav #faster{min-width:78px;font-size:12.5px;padding:10px 5px}
+  #nav #walk{padding:9px 10px;font-size:14px;min-width:74px}
+  #nav #bike{padding:9px 8px;font-size:13px;gap:4px}
+  #nav button{min-width:34px}
+  .card{padding:4px;border-radius:13px}
+  .foot{font-size:9.5px;padding:1px 8px calc(1px + env(safe-area-inset-bottom));left:0;border-radius:0;justify-content:center}
+  #credits{justify-content:center;line-height:1.3}
+  #credits .illus{display:none}
+  body:has(#info:not([hidden])) #placeBar{visibility:hidden}
+  #credits .notice{font-weight:600}
+  #search{font-size:15px}
+  #searchbox .backName{display:none}
+  #searchbox .back{padding:10px 12px}
+}
+@media (max-width:370px){
+  #nav button{min-width:29px;padding-inline:3px}
+  #nav #walk{min-width:66px;padding-inline:5px}
+  #nav #bike svg{display:none}
+  #nav #faster{min-width:70px;font-size:12px;padding-inline:4px}
+  #style button{padding-inline:6px}
+}
+@media (max-height:530px){
+  #info{max-height:calc(100dvh - 130px)}
+  #map{width:84px;height:84px}
+  #turns{max-height:min(205px,calc(100dvh - 192px))}
+}
+/* --- departures board (src/board.mjs): opt-in live MBTA predictions for the stops near the walker --- */
+#departures{justify-content:flex-start;padding:9px 12px;border-radius:10px}
+#departures:disabled{opacity:.5;cursor:default}
+.board[hidden],.board [hidden]{display:none!important}
+.board{position:fixed;left:20px;top:84px;width:330px;max-height:calc(100dvh - 290px);display:flex;flex-direction:column;overflow:hidden;background:var(--paper);border-radius:15px;box-shadow:var(--shade);z-index:4}
+body:has(.board:not([hidden])) #info{left:362px}
+.board-head{padding:8px 14px 12px;background:#12474f;color:#fffdf6}
+.board-tools{display:flex;align-items:center;min-height:32px}
+.board-tools strong{font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:#ffdc8f;margin-right:auto}
+.board-tools button{width:44px;height:36px;padding:0;font-size:22px;line-height:1;color:inherit;border-radius:6px}
+.board-tools button:hover{background:#ffffff22}
+#board-stop{width:100%;font:22px/1.15 Georgia,serif;color:#fff;background:#12474f;border:0;border-bottom:1px solid #ffffff55;border-radius:0;padding:4px 0;cursor:pointer;text-overflow:ellipsis}
+#board-stop option,#board-stop optgroup{font:14px system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+.board-caption{font-size:12px;margin:6px 0 0;color:#dbe9e6}
+.board-body{display:flex;flex-direction:column;min-height:0;flex:1}
+.board-filters{display:flex;gap:6px;padding:8px 14px;border-bottom:1px solid var(--edge)}
+.board-filters button{font:600 12px/1 system-ui,sans-serif;color:var(--ink);border:1px solid var(--edge);border-radius:20px;padding:8px 12px}
+.board-filters button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.board-state{margin:0}
+.board-state:not(:empty){padding:9px 14px;font-size:12px;color:var(--quiet)}
+.board-list{list-style:none;margin:0;padding:0;flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.board-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;justify-content:stretch;width:100%;padding:11px 14px;text-align:left;white-space:normal;font-weight:400;border-radius:0;border-bottom:1px solid var(--edge)}
+.board-row:hover:enabled{background:#f3ecd9}
+.board-row:disabled{cursor:default}
+.board-row:focus-visible{outline-offset:-3px}
+.board-badge{min-width:36px;padding:0 6px;text-align:center;font:700 13px/26px system-ui,sans-serif;color:#332800;background:#ffc72c;border-radius:6px}
+.board-badge[data-line]{color:#fff;background:#c8362d}
+.board-badge[data-line=Orange]{background:#b64c00}
+.board-badge[data-line=Blue]{background:#175698}
+.board-badge[data-line=Green]{background:#047442}
+.board-badge[data-line=CR]{background:#762761;font-size:11px}
+.board-info{overflow-wrap:anywhere}
+.board-row strong{display:block;font-size:14px;font-weight:680}
+.board-row small{display:block;margin-top:2px;font-size:12px;color:var(--quiet)}
+.board-row .board-meta{margin-top:4px;color:var(--ink)}
+.board-meta::before{content:"";display:inline-block;width:8px;height:8px;margin-right:5px;border-radius:50%;background:var(--dot);box-shadow:inset 0 0 0 1px #26375230}
+.board-time{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.board-foot{margin:0;padding:8px 14px;font-size:11px;color:var(--quiet);background:#f3ecd9;border-top:1px solid var(--edge)}
+.board-foot a{display:inline;padding:0;color:var(--pine);text-decoration:underline;border-radius:0}
+@media (max-width:1050px){.board{left:10px;top:68px}body:has(.board:not([hidden])) #info{left:350px}}
+@media (max-width:790px){
+  .board{top:158px;left:10px;width:min(330px,calc(100% - 20px));max-height:calc(100dvh - 370px)}
+  body:has(.board:not([hidden])) #info{left:10px}
+  .board-head{padding:4px 12px 8px}
+  #board-stop{font-size:18px}
+  .board-caption{font-size:11px;margin-top:3px}
+  .board-row{padding:8px 12px}
+  .board-filters{padding:5px 12px}
+}
+/* --- end departures board --- */
+/* --- SeeClickFix reports (src/reports.mjs): same frame as the board --- */
+body:has(.reports:not([hidden])) #info{left:362px}
+.reports .board-head{background:#5a3d12}
+.reports-tools{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 14px;border-bottom:1px solid var(--edge);font-size:12px}
+.reports-tools label{display:flex;align-items:center;gap:5px}
+.reports-new{display:inline;padding:6px 10px;font-weight:600;color:#fff;background:var(--pine);border-radius:8px;text-decoration:none}
+.reports .board-list li{position:relative;border-bottom:1px solid var(--edge)}
+.reports .board-list{overflow-x:hidden}
+.reports .board-list .reports-row{border-bottom:0}
+.reports-row{grid-template-columns:44px minmax(0,1fr)}
+.reports-dir{display:flex;flex-direction:column;align-items:center;font-variant-numeric:tabular-nums}
+.reports-dir small{margin-top:0}
+.reports-arrow{display:inline-block;font:700 20px/22px system-ui,sans-serif;color:var(--pine)}
+.reports-meta[data-status=Open]{--dot:#c8362d}
+.reports-meta[data-status=Acknowledged]{--dot:#d9922e}
+.reports-meta[data-status=Closed]{--dot:#8a948f}
+.reports-link{display:block;width:max-content;margin:-8px 0 11px 68px;padding:0;font-size:12px;color:var(--pine);text-decoration:underline;border-radius:0}
+@media (max-width:1050px){body:has(.reports:not([hidden])) #info{left:350px}}
+@media (max-width:790px){body:has(.reports:not([hidden])) #info{left:10px}}
+/* --- end SeeClickFix reports --- */
+/* --- live vehicles (src/live.mjs): the Display switch's status line and the chip over the map --- */
+#live-label[title]{cursor:default}
+#live:disabled+*,#live-label:has(#live:disabled){color:var(--quiet)}
+#live-note{margin:2px 0 4px 24px}
+.live-status{margin:0 0 6px 24px;color:var(--ink);font-weight:600}
+#liveChip{position:fixed;left:21px;bottom:calc(var(--foot,24px) + 181px);max-width:min(300px,calc(100vw - 42px));padding:6px 11px;border-radius:15px;
+  font:600 12px/1.3 system-ui,sans-serif;color:#fffdf6;background:#12474f;z-index:3;pointer-events:auto}
+#liveChip[hidden]{display:none}
+#liveChip::before{content:"";display:inline-block;width:8px;height:8px;margin-right:6px;border-radius:50%;background:#ffb84a;vertical-align:1px}
+body[data-mode=geometry] #liveChip{display:none}
+@media (max-width:1050px){#liveChip{left:12px;bottom:calc(var(--foot,24px) + 151px)}}
+@media (max-width:790px){#liveChip{left:11px;bottom:calc(var(--foot,24px) + 186px);max-width:min(240px,calc(100vw - 150px));font-size:11px;padding:5px 9px}}
+@media (max-height:530px){#liveChip{bottom:calc(var(--foot,24px) + 110px)}}
+/* --- end live vehicles --- */
+/* --- ride along (src/ride-panel.mjs): the panel while the camera follows a live vehicle --- */
+.ride[hidden]{display:none!important}
+.ride{position:fixed;left:50%;bottom:calc(var(--foot,24px) + 16px);transform:translateX(-50%);width:min(440px,calc(100vw - 380px));
+  background:var(--paper);border-radius:15px;box-shadow:var(--shade);overflow:hidden;z-index:5}
+.ride-head{padding:9px 14px 10px;background:#12474f;color:#fffdf6}
+.ride-kicker{display:block;font:700 10.5px/1.3 system-ui,sans-serif;letter-spacing:1.3px;text-transform:uppercase;color:#ffdc8f}
+.ride-title{display:block;font:21px/1.2 Georgia,serif;margin-top:2px;overflow-wrap:anywhere}
+.ride-meta{display:block;margin-top:3px;font-size:12px;color:#dbe9e6}
+.ride-stops{list-style:none;margin:0;padding:6px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;border-bottom:1px solid var(--edge)}
+.ride-stops li{display:flex;gap:6px;align-items:baseline;font-size:13px}
+.ride-stops li::before{content:"";width:8px;height:8px;border-radius:50%;border:2px solid var(--pine);flex:none;align-self:center}
+.ride-stops li.ride-none::before{display:none}
+.ride-stops small{color:var(--quiet);font-variant-numeric:tabular-nums}
+.ride-tools{display:flex;gap:8px;padding:8px 14px}
+.ride-tools button{flex:1;min-height:40px;padding:8px 10px;font-weight:650;border:1px solid var(--edge);border-radius:10px}
+.ride-tools .pine{background:var(--pine);border-color:var(--pine);color:#fff}
+.ride-tools kbd{font:600 10px/1 system-ui,sans-serif;padding:2px 4px;margin-left:4px;border:1px solid #ffffff88;border-radius:4px}
+.ride-note{margin:0;padding:0 14px 9px;font-size:11px;color:var(--quiet)}
+body[data-riding] #nav,body[data-riding] #junction,body[data-riding] #placeBar{display:none}
+.board-list li.rideable{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:stretch;border-bottom:1px solid var(--edge)}
+.board-list li.rideable .board-row{border-bottom:0;min-width:0;padding-right:8px}
+.board-ride{margin:8px 10px 8px 0;padding:0 12px;font:700 12px/1 system-ui,sans-serif;color:#fff;background:var(--pine);border-radius:8px}
+.board-ride:hover{background:var(--ink)}
+.ride-tools #ride-view:hover{background:#dceae3}
+@media (max-width:1050px){.ride{width:min(420px,calc(100vw - 300px))}}
+@media (max-width:790px){
+  .ride{left:10px;right:10px;transform:none;width:auto;bottom:calc(var(--foot,24px) + 8px)}
+  .ride-head{padding:7px 12px 8px}
+  .ride-title{font-size:18px}
+  .ride-meta{font-size:11px}
+  .ride-stops{padding:5px 12px;gap:2px 12px}
+  .ride-stops li{font-size:12px}
+  .ride-tools{padding:6px 12px}
+  .ride-tools button{min-height:44px}
+  .ride-note{padding:0 12px 7px;font-size:10.5px}
+  body[data-riding] #map,body[data-riding] #liveChip{display:none}
+}
+@media (pointer:coarse){.ride-tools kbd{display:none}}
+/* --- end ride along --- */
+@media (prefers-reduced-motion:reduce){#cover{transition:none}}
+/* [gauntlet feel r3] The last frame, held over the view while the other drawing is built. */
+#hold{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
