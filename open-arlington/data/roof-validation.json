@@ -1,0 +1,25 @@
+{
+  "method": "robust two-plane gable fit to sampled class-6 USGS roof returns",
+  "candidates": 8326,
+  "accepted": 1004,
+  "rejected": {
+    "not_a_supported_simple_gable": 7169,
+    "insufficient_roof_returns": 153
+  },
+  "source_year": 2021,
+  "ept_max_depth": 10,
+  "acceptance": {
+    "min_points": 80,
+    "min_points_each_side": 25,
+    "fit_p90_max_ft": 1.5,
+    "held_out_p90_max_ft": 1.7,
+    "min_slope": 0.2,
+    "max_slope": 1.5
+  },
+  "limits": [
+    "Only simple near-rectangular gables; no dormers, hips or complex roofs",
+    "Held-out errors use the same LiDAR acquisition; not independent roof accuracy",
+    "Measured building p99 height retained as ridge height",
+    "No new municipal data or source imagery; existing 2021 sampled returns only"
+  ]
+}

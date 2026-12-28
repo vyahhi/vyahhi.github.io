@@ -1,7 +1,7 @@
 {
   "title": "Open Arlington",
   "snapshot": "arlington-2026-12-28",
-  "built": "2026-12-28T21:21:26.742634+00:00",
+  "built": "2026-12-28T22:20:35.220413+00:00",
   "origin": [
     746000,
     2977000
@@ -15,7 +15,8 @@
     "addresses": 15655,
     "heights": 13491,
     "streets": 5194,
-    "canopy_samples": 18555
+    "canopy_samples": 18555,
+    "fitted_roofs": 1004
   },
   "height_method": "2021 USGS lidar: class-6 roof p99 minus median class-2 ground in a 1\u20135 m ring",
   "height_limit": "Approximate derived heights; no field survey or local registration correction. Unknown heights are flat outlines.",
@@ -18373,6 +18374,33 @@
       "file": "tnm-products.json"
     }
   ],
-  "atlas_sha256": "282cfdaef7cabcf49ec8e93917e7e72ccc095beb27eac65c0ab9b82cdb7f910c",
-  "atlas_bytes": 2818803
+  "derived": [
+    {
+      "file": "heights.json",
+      "sha256": "29d96839eb5de1bc11694fba4b1442fe883de62d548c9bee51424a2d68d8f441",
+      "bytes": 4096650
+    },
+    {
+      "file": "canopy.json",
+      "sha256": "64289c8078d5fed9ae4061ee845de00269bc2769260285532c8753834e423353",
+      "bytes": 411254
+    },
+    {
+      "file": "roofs.json",
+      "sha256": "4019ee7bc44abdb37fc3dd077ac5d74d8188c30ce1f0bd4d89d0c85e9edf2cbf",
+      "bytes": 234387
+    },
+    {
+      "file": "height-validation.json",
+      "sha256": "01a500be0ef8ae3242b3ec3ea5ba013433b40355af77d007e7ab0b7e502ed2d5",
+      "bytes": 631
+    },
+    {
+      "file": "roof-validation.json",
+      "sha256": "0faca8f8cc734ee49b95a3262472eb32e074799f7651fadeeb7185633b23281d",
+      "bytes": 774
+    }
+  ],
+  "atlas_sha256": "0c67c255357d37d70ebb050d0a4aa89a1aceadf9939c2fb2059e852674f5a399",
+  "atlas_bytes": 2887687
 }
