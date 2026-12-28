@@ -1,7 +1,7 @@
 {
   "title": "Open Arlington",
   "snapshot": "arlington-2026-12-28",
-  "built": "2026-12-28T22:20:35.220413+00:00",
+  "built": "2026-12-28T22:29:10.251082+00:00",
   "origin": [
     746000,
     2977000
@@ -10,17 +10,21 @@
   "unit": "US survey foot",
   "fiscal_year": 2026,
   "counts": {
-    "buildings": 15186,
+    "buildings": 18380,
     "parcels": 12592,
     "addresses": 15655,
-    "heights": 13491,
+    "heights": 17671,
     "streets": 5194,
-    "canopy_samples": 18555,
-    "fitted_roofs": 1004
+    "canopy_samples": 13787,
+    "fitted_roofs": 1004,
+    "public_trees": 10927,
+    "town_buildings_added": 3194,
+    "town_height_records": 4180
   },
-  "height_method": "2021 USGS lidar: class-6 roof p99 minus median class-2 ground in a 1\u20135 m ring",
+  "height_method": "USGS 2021 LiDAR where supported; Arlington TopHeight minus BaseElev for strong-match gaps and added town outlines",
   "height_limit": "Approximate derived heights; no field survey or local registration correction. Unknown heights are flat outlines.",
   "credits": [
+    "Town of Arlington GIS",
     "MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts EOTSS",
     "USGS 3DEP",
     "\u00a9 OpenStreetMap contributors, ODbL"
@@ -18372,6 +18376,251 @@
       "sha256": "566a90356d5915c39abdfcf068ef1f456eea29dbd2ffd2d6c7d35a615edfa43b",
       "bytes": 196699,
       "file": "tnm-products.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=0&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:26:56.268462+00:00",
+      "sha256": "0fbc0fe3a3916e48ad5f034a5df170a1a23b402d6b1b143e20f79ff7902e4fd9",
+      "bytes": 735837,
+      "file": "town/buildings-00000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=1000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:26:57.158335+00:00",
+      "sha256": "f0861d8ecbdef2e581931cf2166f61ce5de7379ad99c5176e73af607a1263eb6",
+      "bytes": 782903,
+      "file": "town/buildings-01000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=2000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:26:57.984208+00:00",
+      "sha256": "13f89030be0c1550109c23d36479a4f652cfd9b0257a12c0a13859eb90fad19a",
+      "bytes": 760474,
+      "file": "town/buildings-02000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=3000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:26:58.882778+00:00",
+      "sha256": "379d9b88fd36776b3132b73a26e1d650eb09aa0b32708e4f6def375be3f8a51e",
+      "bytes": 807180,
+      "file": "town/buildings-03000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=4000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:00.162757+00:00",
+      "sha256": "5ff80a7a9b99b834e718b7fe2f0d6b62b9e41591f0de6799cbd88641e6a7a5f0",
+      "bytes": 763831,
+      "file": "town/buildings-04000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=5000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:01.260525+00:00",
+      "sha256": "5b636a091179ba2c5798405cfc20d6f4722a4500f88548218318be5838c79858",
+      "bytes": 857830,
+      "file": "town/buildings-05000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=6000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:02.334892+00:00",
+      "sha256": "04b50602f6b3d92888663be8b96676455a18497deb2326fc872cec86a092ec7d",
+      "bytes": 831849,
+      "file": "town/buildings-06000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=7000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:03.296155+00:00",
+      "sha256": "9e04f3a73bebd008754d7ad67b5b49515382c63a35583b22f0a728be76133f34",
+      "bytes": 836980,
+      "file": "town/buildings-07000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=8000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:04.299133+00:00",
+      "sha256": "677cfb25aa7ea00c62f67a576d95794bc1fd7bb610c29764bf389710db13984a",
+      "bytes": 826101,
+      "file": "town/buildings-08000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=9000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:05.217709+00:00",
+      "sha256": "367b763d596a8bd385f652008dc643bad48d50d0934c80a18403a6247700b3d3",
+      "bytes": 808199,
+      "file": "town/buildings-09000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=10000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:06.300828+00:00",
+      "sha256": "27d8c355c97bd46a62d5b2acb426ff2eb7b973a3a092617844238d034902daed",
+      "bytes": 804195,
+      "file": "town/buildings-10000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=11000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:07.208510+00:00",
+      "sha256": "f9e77b85cc83f31328549e853d103bcec90991d98660f17f22276e5986526cf0",
+      "bytes": 815353,
+      "file": "town/buildings-11000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=12000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:08.095333+00:00",
+      "sha256": "8d5f66e7ac4e613f92eb52ddb98bc1cf8bd08291c3fab3f18a5c0c1942fafd65",
+      "bytes": 818778,
+      "file": "town/buildings-12000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=13000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:08.920490+00:00",
+      "sha256": "83647bccceee15b90511544c0dfe8b2f25b500807f2f8afd3b05b319afc11912",
+      "bytes": 763521,
+      "file": "town/buildings-13000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=14000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:10.045703+00:00",
+      "sha256": "5ad9d03f87983f9fde2708c505230f48dd2b71f549edd4dc5184803289f3d47f",
+      "bytes": 797033,
+      "file": "town/buildings-14000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=15000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:10.962040+00:00",
+      "sha256": "452f6cad77b7e73ba028b41099d3fd146fc66367b4631d96f3e5a5f19b196014",
+      "bytes": 814843,
+      "file": "town/buildings-15000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=16000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:11.797966+00:00",
+      "sha256": "dcfe7b99f41df56a7caa4edfca013ecfd1f90904e250c2c440f77336fd620480",
+      "bytes": 809806,
+      "file": "town/buildings-16000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=17000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:12.684850+00:00",
+      "sha256": "3b965f72372cbd67bc68bb61a4efa9a9a94fa946d4124e44d546f69851d4edc4",
+      "bytes": 756839,
+      "file": "town/buildings-17000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&outFields=OBJECTID%2CBldgID%2CLOC_ID%2CStrucType%2CSourceData%2CBaseElev%2CLowHeight%2CTopHeight%2CIsActive%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=18000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:13.398394+00:00",
+      "sha256": "8b093424517fae8ed1e139aea349ac848588b7535ad9d0c1c1d880c67317ec49",
+      "bytes": 384634,
+      "file": "town/buildings-18000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4/query?f=json&where=1%3D1&returnCountOnly=true",
+      "retrieved": "2026-12-28T22:26:54.917674+00:00",
+      "sha256": "530fc0571500ff5ddba9ea46c9f2b39086ace70ad807fa27d3873f29e5360c80",
+      "bytes": 15,
+      "file": "town/buildings-count.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Structures_(view)/FeatureServer/4?f=json",
+      "retrieved": "2026-12-28T22:26:54.601511+00:00",
+      "sha256": "ccddadd4238d3add6bca63cba8b03f5baa2fe8627756c914c435d36bce950ef8",
+      "bytes": 12187,
+      "file": "town/buildings-metadata.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Public_Shade_Trees/FeatureServer/0/query?f=json&where=1%3D1&outFields=OBJECTID%2CAssetID%2CCommonName%2CGenus%2CSpecies%2CCultivar%2CDBH%2CHeight%2CSpaceStatus%2CSpaceType%2CSpaceMaterial%2CRemovedDate%2CPlantedDate%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=0&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:26:56.132996+00:00",
+      "sha256": "78208647103f39d543de63fd8af3c50cfaed283b5c8a7dcfd7ae814db3ff679f",
+      "bytes": 374335,
+      "file": "town/trees-00000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Public_Shade_Trees/FeatureServer/0/query?f=json&where=1%3D1&outFields=OBJECTID%2CAssetID%2CCommonName%2CGenus%2CSpecies%2CCultivar%2CDBH%2CHeight%2CSpaceStatus%2CSpaceType%2CSpaceMaterial%2CRemovedDate%2CPlantedDate%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=1000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:26:56.947336+00:00",
+      "sha256": "b52b6198df76ae5688e708761a9b67c9971aa53235d6363473f06a7619a1bf45",
+      "bytes": 375162,
+      "file": "town/trees-01000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Public_Shade_Trees/FeatureServer/0/query?f=json&where=1%3D1&outFields=OBJECTID%2CAssetID%2CCommonName%2CGenus%2CSpecies%2CCultivar%2CDBH%2CHeight%2CSpaceStatus%2CSpaceType%2CSpaceMaterial%2CRemovedDate%2CPlantedDate%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=2000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:26:57.652348+00:00",
+      "sha256": "69760fd1ba58622d3172756b460a5cccca59e24aaeb177621f79a90fbc9e1319",
+      "bytes": 373894,
+      "file": "town/trees-02000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Public_Shade_Trees/FeatureServer/0/query?f=json&where=1%3D1&outFields=OBJECTID%2CAssetID%2CCommonName%2CGenus%2CSpecies%2CCultivar%2CDBH%2CHeight%2CSpaceStatus%2CSpaceType%2CSpaceMaterial%2CRemovedDate%2CPlantedDate%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=3000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:26:58.378862+00:00",
+      "sha256": "2141bdc729922a47fb7d438eb1e34e199ffbb0ec0e0223dea53b7e264d24a620",
+      "bytes": 374136,
+      "file": "town/trees-03000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Public_Shade_Trees/FeatureServer/0/query?f=json&where=1%3D1&outFields=OBJECTID%2CAssetID%2CCommonName%2CGenus%2CSpecies%2CCultivar%2CDBH%2CHeight%2CSpaceStatus%2CSpaceType%2CSpaceMaterial%2CRemovedDate%2CPlantedDate%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=4000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:26:59.159940+00:00",
+      "sha256": "67cb8a3869d38e181c8b4d4f53e503b869cd59428c4e2e8f848708c45d5529b1",
+      "bytes": 374455,
+      "file": "town/trees-04000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Public_Shade_Trees/FeatureServer/0/query?f=json&where=1%3D1&outFields=OBJECTID%2CAssetID%2CCommonName%2CGenus%2CSpecies%2CCultivar%2CDBH%2CHeight%2CSpaceStatus%2CSpaceType%2CSpaceMaterial%2CRemovedDate%2CPlantedDate%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=5000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:00.109036+00:00",
+      "sha256": "20138b4dfe02735bad98912d06108286162bf6b85940432901742023db587416",
+      "bytes": 375946,
+      "file": "town/trees-05000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Public_Shade_Trees/FeatureServer/0/query?f=json&where=1%3D1&outFields=OBJECTID%2CAssetID%2CCommonName%2CGenus%2CSpecies%2CCultivar%2CDBH%2CHeight%2CSpaceStatus%2CSpaceType%2CSpaceMaterial%2CRemovedDate%2CPlantedDate%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=6000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:01.007339+00:00",
+      "sha256": "4f0e87b69f1c6504c369ad563b6b918b8f295cc361af7e256a515b68c3405f89",
+      "bytes": 377037,
+      "file": "town/trees-06000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Public_Shade_Trees/FeatureServer/0/query?f=json&where=1%3D1&outFields=OBJECTID%2CAssetID%2CCommonName%2CGenus%2CSpecies%2CCultivar%2CDBH%2CHeight%2CSpaceStatus%2CSpaceType%2CSpaceMaterial%2CRemovedDate%2CPlantedDate%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=7000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:02.112710+00:00",
+      "sha256": "a5f79c73c51a1b1f71544a96500a57adfa536ede9a2762bd3141ebcd4c9ef42c",
+      "bytes": 375027,
+      "file": "town/trees-07000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Public_Shade_Trees/FeatureServer/0/query?f=json&where=1%3D1&outFields=OBJECTID%2CAssetID%2CCommonName%2CGenus%2CSpecies%2CCultivar%2CDBH%2CHeight%2CSpaceStatus%2CSpaceType%2CSpaceMaterial%2CRemovedDate%2CPlantedDate%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=8000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:02.820557+00:00",
+      "sha256": "9d725b3c3a42424b26e843d1f940e8b6eb27c5394754b68f6ff8e36c415615d4",
+      "bytes": 374353,
+      "file": "town/trees-08000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Public_Shade_Trees/FeatureServer/0/query?f=json&where=1%3D1&outFields=OBJECTID%2CAssetID%2CCommonName%2CGenus%2CSpecies%2CCultivar%2CDBH%2CHeight%2CSpaceStatus%2CSpaceType%2CSpaceMaterial%2CRemovedDate%2CPlantedDate%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=9000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:03.756967+00:00",
+      "sha256": "c4a0b816654f50161c00b210a27640756bf3e0841f643bbad3e70bcb51f61bef",
+      "bytes": 373657,
+      "file": "town/trees-09000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Public_Shade_Trees/FeatureServer/0/query?f=json&where=1%3D1&outFields=OBJECTID%2CAssetID%2CCommonName%2CGenus%2CSpecies%2CCultivar%2CDBH%2CHeight%2CSpaceStatus%2CSpaceType%2CSpaceMaterial%2CRemovedDate%2CPlantedDate%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=10000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:04.577338+00:00",
+      "sha256": "4fbe5e0a1a236d61d95db55a1cd911786c0ec342fe1b2ff3e391c13e3e3eb70c",
+      "bytes": 383443,
+      "file": "town/trees-10000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Public_Shade_Trees/FeatureServer/0/query?f=json&where=1%3D1&outFields=OBJECTID%2CAssetID%2CCommonName%2CGenus%2CSpecies%2CCultivar%2CDBH%2CHeight%2CSpaceStatus%2CSpaceType%2CSpaceMaterial%2CRemovedDate%2CPlantedDate%2Clast_edited_date&returnGeometry=true&outSR=2249&orderByFields=OBJECTID+ASC&resultOffset=11000&resultRecordCount=1000",
+      "retrieved": "2026-12-28T22:27:05.146523+00:00",
+      "sha256": "3453241ae3c7a6843c58cdf06bce0884ba7a908351c22d0549ff69a2b770630d",
+      "bytes": 170310,
+      "file": "town/trees-11000.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Public_Shade_Trees/FeatureServer/0/query?f=json&where=1%3D1&returnCountOnly=true",
+      "retrieved": "2026-12-28T22:26:55.052176+00:00",
+      "sha256": "1a53098c67118198333dced52e0f3768005a0b1bdb2f6615135c5b08743df316",
+      "bytes": 73,
+      "file": "town/trees-count.json"
+    },
+    {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Public_Shade_Trees/FeatureServer/0?f=json",
+      "retrieved": "2026-12-28T22:26:54.575421+00:00",
+      "sha256": "5a88621918b8a55fcd64bd39aa3f2d0576342404a49fb63b07934fac0fb495ce",
+      "bytes": 59404,
+      "file": "town/trees-metadata.json"
     }
   ],
   "derived": [
@@ -18399,8 +18648,18 @@
       "file": "roof-validation.json",
       "sha256": "0faca8f8cc734ee49b95a3262472eb32e074799f7651fadeeb7185633b23281d",
       "bytes": 774
+    },
+    {
+      "file": "town-validation.json",
+      "sha256": "4824d06c39cc5761d2c9193eac49921ede65411125aaa4833d72f2084e9f00cb",
+      "bytes": 1560
+    },
+    {
+      "file": "town-trees.json",
+      "sha256": "5bc5a21917bd8203e0ee2bd2eabb49809bdc144d09dc369027322e65b0c3bb21",
+      "bytes": 3698861
     }
   ],
-  "atlas_sha256": "0c67c255357d37d70ebb050d0a4aa89a1aceadf9939c2fb2059e852674f5a399",
-  "atlas_bytes": 2887687
+  "atlas_sha256": "49d2cbb3cff96e74b499030314528c44c8c8b33d41f0e23ff90ae661395da97a",
+  "atlas_bytes": 3834220
 }

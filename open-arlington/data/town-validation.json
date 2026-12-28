@@ -1,0 +1,40 @@
+{
+  "buildings": {
+    "town_structure_records": 18500,
+    "usable_town_height_pairs": 18466,
+    "represented_without_strong_height_match": 3871,
+    "existing_missing_heights_filled": 986,
+    "town_outlines_added": 3194,
+    "strong_state_town_matches": 11435,
+    "combined_structures": 18380,
+    "height_comparisons": 10432,
+    "town_minus_lidar_median_ft": 0.03,
+    "town_minus_lidar_median_absolute_ft": 0.59,
+    "town_minus_lidar_p95_absolute_ft": 3.98,
+    "rules": [
+      "Keep existing LiDAR estimates and all original MassGIS structure IDs",
+      "Transfer municipal heights only with at least 75% overlap in both directions",
+      "Add native municipal outlines only when less than 15% is represented by state outlines",
+      "Town height is TopHeight minus BaseElev, interpreted as feet; original values retained",
+      "No claim that edited timestamps are roof acquisition dates"
+    ]
+  },
+  "trees": {
+    "source_records": 11406,
+    "included_planted_trees": 10927,
+    "excluded": {
+      "not_planted": 457,
+      "planted_with_removal_date": 22
+    },
+    "recorded_heights": 10912,
+    "original_canopy_peaks": 18555,
+    "background_canopy_peaks": 13787,
+    "canopy_peaks_suppressed_near_inventory": 4768,
+    "suppression_distance_ft": 28,
+    "limits": [
+      "Inventory status is a dated record, not proof of current tree survival",
+      "Recorded heights and trunk diameters are preserved; crown shape is illustrative",
+      "Missing heights remain null; rendering may use a clearly labelled display size"
+    ]
+  }
+}
