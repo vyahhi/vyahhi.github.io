@@ -31,12 +31,15 @@
     "arlington/pilot/geometry.mjs",
     "arlington/pilot/profile.mjs",
     "arlington/pipeline/public/data/roofs.json",
+    "arlington/search/matching.mjs",
+    "arlington/search/places.mjs",
     "arlington/streets/profile.mjs",
     "data/arlington/assessor/catalogue.json",
     "data/arlington/businesses/catalogue.json",
     "data/arlington/openings/catalogue.json",
     "data/arlington/pilot/center/catalogue.json",
     "data/arlington/pilot/freeman/pilot.json",
+    "data/arlington/search/places.json",
     "journey/central/sidewalk.mjs",
     "medford/walk/src/app.mjs",
     "medford/walk/src/board.mjs",
@@ -169,5 +172,5 @@
     "medford/walk/src/views.mjs",
     "medford/walk/src/walls.mjs"
   ],
-  "sha256": "1f337e83499d"
+  "sha256": "3e95cf8ee9e6"
 }

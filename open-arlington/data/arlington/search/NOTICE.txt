@@ -1,0 +1,4 @@
+Public-place names, aliases and geometry: © OpenStreetMap contributors, ODbL 1.0.
+https://www.openstreetmap.org/copyright
+Per-record source links and snapshot dates are in places.json.
+Search points and parcel associations are navigation aids, not surveyed entrances.

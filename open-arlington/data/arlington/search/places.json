@@ -1,0 +1,2146 @@
+{
+  "source_sha256": "df6ead7894ed84e5cd58d3a725bb223a40b55eed13531680ed50eaa418e819f8",
+  "places": [
+    {
+      "id": "way/39011963",
+      "name": "American Legion Hall",
+      "aliases": [],
+      "category": "social_centre",
+      "xy": [
+        4917.39,
+        -1599.32
+      ],
+      "address": "370 Massachusetts Avenue",
+      "parcel": "F_750900_2975381",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/39011963",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/10858260469",
+      "name": "American Package Express",
+      "aliases": [],
+      "category": "post_office",
+      "xy": [
+        5110.02,
+        -1927.28
+      ],
+      "address": "",
+      "parcel": "F_751107_2975048",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/10858260469",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/37226665",
+      "name": "Arlington Catholic High School",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        4523.16,
+        -294.07
+      ],
+      "address": "",
+      "parcel": "F_750469_2976656",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/37226665",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/1429788453",
+      "name": "Arlington Catholic High School Field",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        3681.62,
+        799.37
+      ],
+      "address": "",
+      "parcel": "F_749687_2977795",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/1429788453",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/257580632",
+      "name": "Arlington Catholic HS",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        4474.99,
+        -406.53
+      ],
+      "address": "16 Medford Street",
+      "parcel": "F_750469_2976656",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/257580632",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/12005058814",
+      "name": "Arlington Center for the Arts",
+      "aliases": [],
+      "category": "arts_centre",
+      "xy": [
+        2796.04,
+        -491.55
+      ],
+      "address": "20 Academy Street",
+      "parcel": "F_748836_2976490",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/12005058814",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/358278960",
+      "name": "Arlington Center Historic District",
+      "aliases": [],
+      "category": "attraction",
+      "xy": [
+        2788.23,
+        -214.5
+      ],
+      "address": "",
+      "parcel": null,
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/358278960",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/36897333",
+      "name": "Arlington Center Memorial",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        4627.25,
+        -878.88
+      ],
+      "address": "",
+      "parcel": "F_750635_2976110",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/36897333",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/257579131",
+      "name": "Arlington Children's Center",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        2313.22,
+        -1439.44
+      ],
+      "address": "17 Irving Street",
+      "parcel": "F_748273_2975550",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/257579131",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/196448873",
+      "name": "Arlington Fire Department",
+      "aliases": [],
+      "category": "fire_station",
+      "xy": [
+        -321.62,
+        1248.06
+      ],
+      "address": "1007 Massachusetts Avenue",
+      "parcel": "F_745699_2978268",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/196448873",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/196457739",
+      "name": "Arlington Fire Department",
+      "aliases": [],
+      "category": "fire_station",
+      "xy": [
+        -3662.55,
+        -501.7
+      ],
+      "address": "291 Park Avenue",
+      "parcel": "F_742304_2976506",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/196457739",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/39012036",
+      "name": "Arlington Fire Department",
+      "aliases": [],
+      "category": "fire_station",
+      "xy": [
+        4765.65,
+        -1050.54
+      ],
+      "address": "1 Monument Park",
+      "parcel": "F_750760_2976011",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/39012036",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/579983631",
+      "name": "Arlington High School",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        1477.55,
+        810.38
+      ],
+      "address": "",
+      "parcel": "F_747549_2978026",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/579983631",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/358264964",
+      "name": "Arlington Industrial Arts Junior High School",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        3015.76,
+        -723.68
+      ],
+      "address": "",
+      "parcel": "F_749013_2976329",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/358264964",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/43978944",
+      "name": "Arlington Lodge of Elks",
+      "aliases": [
+        "BPOE",
+        "Benevolent and Protective Order of Elks"
+      ],
+      "category": "social_centre",
+      "xy": [
+        4153.06,
+        -1764.99
+      ],
+      "address": "56 Pond Lane",
+      "parcel": "F_750190_2975233",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/43978944",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/40665834",
+      "name": "Arlington Police Department",
+      "aliases": [],
+      "category": "police",
+      "xy": [
+        4046.92,
+        926.19
+      ],
+      "address": "112 Mystic Street",
+      "parcel": "F_750086_2977913",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/40665834",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/31655303",
+      "name": "Arlington Post Office",
+      "aliases": [
+        "USPS"
+      ],
+      "category": "post_office",
+      "xy": [
+        3137.05,
+        126.19
+      ],
+      "address": "10 Court Street",
+      "parcel": "F_749149_2977128",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/31655303",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/36894756",
+      "name": "Arlington Town Hall",
+      "aliases": [],
+      "category": "townhall",
+      "xy": [
+        2949.84,
+        -290.33
+      ],
+      "address": "730 Massachusetts Avenue",
+      "parcel": "F_748996_2976694",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/36894756",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29859128",
+      "name": "Arlington Town Hall Park",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        3063.62,
+        -440.35
+      ],
+      "address": "",
+      "parcel": "F_748996_2976694",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29859128",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/43979752",
+      "name": "Boston Church of Christ",
+      "aliases": [],
+      "category": "place_of_worship",
+      "xy": [
+        3162.27,
+        -913.87
+      ],
+      "address": "75 Pleasant Street",
+      "parcel": "F_749137_2976068",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/43979752",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/242754210",
+      "name": "Buck Field",
+      "aliases": [],
+      "category": "pitch",
+      "xy": [
+        -1328.4,
+        3117.93
+      ],
+      "address": "",
+      "parcel": "F_745123_2979730",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/242754210",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29819125",
+      "name": "Buzzell Field",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        3219.56,
+        759.71
+      ],
+      "address": "",
+      "parcel": "F_749221_2977769",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29819125",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29641809",
+      "name": "Calvary United Methodist Church",
+      "aliases": [],
+      "category": "place_of_worship",
+      "xy": [
+        5398.96,
+        -2700.9
+      ],
+      "address": "300;302 Massachusetts Avenue",
+      "parcel": "F_751430_2974315",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29641809",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/36303521",
+      "name": "Central Street Historical District",
+      "aliases": [],
+      "category": "attraction",
+      "xy": [
+        2994.71,
+        312.82
+      ],
+      "address": "",
+      "parcel": null,
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/36303521",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29513627",
+      "name": "Church of Our Saviour",
+      "aliases": [],
+      "category": "place_of_worship",
+      "xy": [
+        7668.8,
+        -4607.09
+      ],
+      "address": "115 Massachusetts Avenue",
+      "parcel": "F_753619_2972405",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29513627",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29785590",
+      "name": "Church of Our Saviour",
+      "aliases": [],
+      "category": "place_of_worship",
+      "xy": [
+        7465.33,
+        -3988.51
+      ],
+      "address": "21 Marathon Street",
+      "parcel": "F_753436_2973016",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29785590",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/37226692",
+      "name": "Church of St Agnes",
+      "aliases": [],
+      "category": "place_of_worship",
+      "xy": [
+        4625.87,
+        -173.1
+      ],
+      "address": "51 Medford Street",
+      "parcel": "F_750651_2976825",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/37226692",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/7792043877",
+      "name": "Clay Dreams",
+      "aliases": [],
+      "category": "arts_centre",
+      "xy": [
+        6871.21,
+        -3918.14
+      ],
+      "address": "183 Massachusetts Avenue",
+      "parcel": "F_752865_2973114",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/7792043877",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/169196245",
+      "name": "Cooke's Hollow",
+      "aliases": [],
+      "category": "nature_reserve",
+      "xy": [
+        4053.66,
+        765.53
+      ],
+      "address": "",
+      "parcel": "F_750040_2977742",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/169196245",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/196448370",
+      "name": "Covenant Church",
+      "aliases": [],
+      "category": "place_of_worship",
+      "xy": [
+        -3938.09,
+        3565.49
+      ],
+      "address": "9 Westminster Avenue",
+      "parcel": "F_742054_2980563",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/196448370",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/257579362",
+      "name": "Covenant School",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        -3952.77,
+        3538.1
+      ],
+      "address": "9 Westminster Avenue",
+      "parcel": "F_742054_2980563",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/257579362",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29860030",
+      "name": "Crosby School Park",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        7228.92,
+        -3056.68
+      ],
+      "address": "",
+      "parcel": "F_753273_2973988",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29860030",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/168812885",
+      "name": "Crusher Lot",
+      "aliases": [],
+      "category": "nature_reserve",
+      "xy": [
+        -2679.84,
+        1386.38
+      ],
+      "address": "",
+      "parcel": "F_743365_2978341",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/168812885",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29860420",
+      "name": "Cutter/Reinhart Park",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        -1349.3,
+        1248.19
+      ],
+      "address": "30 Robbins Road",
+      "parcel": "F_744654_2978248",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29860420",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/456710478",
+      "name": "Cyrus Dallin Art Museum",
+      "aliases": [],
+      "category": "museum",
+      "xy": [
+        4027.91,
+        -271.84
+      ],
+      "address": "611 Massachusetts Avenue",
+      "parcel": "F_750062_2976743",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/456710478",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/590279057",
+      "name": "Cyrus E. Dallin Elementary School",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        -5542.11,
+        394.61
+      ],
+      "address": "185 Florence Avenue",
+      "parcel": "F_740434_2977394",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/590279057",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/5260233833",
+      "name": "Dallin's Menotomy Indian Hunter statue",
+      "aliases": [],
+      "category": "artwork",
+      "xy": [
+        3068.86,
+        -430.21
+      ],
+      "address": "",
+      "parcel": "F_748996_2976694",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/5260233833",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/9279071640",
+      "name": "Dog Statue",
+      "aliases": [],
+      "category": "artwork",
+      "xy": [
+        -2171.01,
+        -1145.72
+      ],
+      "address": "",
+      "parcel": "F_743716_2975870",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/9279071640",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/454877892",
+      "name": "East Arlington Post Office",
+      "aliases": [],
+      "category": "post_office",
+      "xy": [
+        6321.91,
+        -3515.08
+      ],
+      "address": "",
+      "parcel": "F_752324_2973458",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/454877892",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/367778140",
+      "name": "Edith M. Fox Branch Robbins Library",
+      "aliases": [
+        "Edith Fox Branch Library",
+        "Edith M Fox Branch Library",
+        "Fox Branch Library"
+      ],
+      "category": "library",
+      "xy": [
+        6967.79,
+        -3962.45
+      ],
+      "address": "175 Massachusetts Avenue",
+      "parcel": "F_752948_2973027",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/367778140",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/170182492",
+      "name": "First Baptist Church of Arlington",
+      "aliases": [],
+      "category": "place_of_worship",
+      "xy": [
+        2171.64,
+        186.79
+      ],
+      "address": "815;819 Massachusetts Avenue",
+      "parcel": "F_748101_2977198",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/170182492",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/36888972",
+      "name": "First Parish Unitarian Universalist of Arlington",
+      "aliases": [],
+      "category": "place_of_worship",
+      "xy": [
+        3630.99,
+        -454.16
+      ],
+      "address": "630 Massachusetts Avenue",
+      "parcel": "F_749557_2976591",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/36888972",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/242772347",
+      "name": "Florence Field",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        -5332.42,
+        630.57
+      ],
+      "address": "180 Florence Avenue",
+      "parcel": "F_740685_2977626",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/242772347",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29837608",
+      "name": "Forest St Conservation",
+      "aliases": [],
+      "category": "nature_reserve",
+      "xy": [
+        -1592.44,
+        7030.1
+      ],
+      "address": "",
+      "parcel": "F_744461_2984021",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29837608",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/886024445",
+      "name": "Francis M. Donnelly Memorial Square",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        -1941.76,
+        4333.7
+      ],
+      "address": "",
+      "parcel": null,
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/886024445",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29742710",
+      "name": "Gibbs School",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        5957.31,
+        -2211.31
+      ],
+      "address": "",
+      "parcel": "F_751942_2974767",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29742710",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/37365389",
+      "name": "Hardy Elementary School",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        5980.2,
+        -4465.39
+      ],
+      "address": "52 Lake Street",
+      "parcel": "F_751975_2972530",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/37365389",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29859728",
+      "name": "Hibbert Playground",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        -7093.16,
+        1927.28
+      ],
+      "address": "",
+      "parcel": "F_738895_2978923",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29859728",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/39561105",
+      "name": "Highrock Church",
+      "aliases": [],
+      "category": "place_of_worship",
+      "xy": [
+        2789.9,
+        30.19
+      ],
+      "address": "735 Massachusetts Avenue",
+      "parcel": "F_748785_2977032",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/39561105",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/242754209",
+      "name": "Hill's Hill",
+      "aliases": [],
+      "category": "nature_reserve",
+      "xy": [
+        -818.06,
+        2810.78
+      ],
+      "address": "",
+      "parcel": "F_745123_2979730",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/242754209",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/242750572",
+      "name": "Hill's Hill Field",
+      "aliases": [],
+      "category": "pitch",
+      "xy": [
+        -1114.77,
+        2850.53
+      ],
+      "address": "",
+      "parcel": "F_745123_2979730",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/242750572",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/1675160851",
+      "name": "International School of Boston",
+      "aliases": [
+        "Lyc\u00e9e International de Boston"
+      ],
+      "category": "kindergarten",
+      "xy": [
+        2297.46,
+        -1509.73
+      ],
+      "address": "17 Irving Street",
+      "parcel": "F_748273_2975550",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/1675160851",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/53538208",
+      "name": "International School of Boston",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        2284.35,
+        -1474.12
+      ],
+      "address": "17 Irving Street",
+      "parcel": "F_748273_2975550",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/53538208",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/37227061",
+      "name": "Jason Russell House",
+      "aliases": [],
+      "category": "museum",
+      "xy": [
+        2355.57,
+        -141.31
+      ],
+      "address": "7 Jason Street",
+      "parcel": "F_748378_2976840",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/37227061",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29837206",
+      "name": "Jason Russell House Park",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        2431.7,
+        -143.04
+      ],
+      "address": "",
+      "parcel": "F_748430_2976897",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29837206",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/590281180",
+      "name": "John A. Bishop Elementary School",
+      "aliases": [
+        "Bishop Elementary School"
+      ],
+      "category": "school",
+      "xy": [
+        3544.14,
+        3042.44
+      ],
+      "address": "25 Columbia Road",
+      "parcel": "F_749553_2980112",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/590281180",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29860828",
+      "name": "John Q. A. Brackett Elementary School",
+      "aliases": [
+        "Brackett Elementary School"
+      ],
+      "category": "school",
+      "xy": [
+        -2395.34,
+        -1545.18
+      ],
+      "address": "66 Eastern Avenue",
+      "parcel": "F_743602_2975450",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29860828",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/562766554",
+      "name": "Learn to Grow",
+      "aliases": [],
+      "category": "kindergarten",
+      "xy": [
+        7679.96,
+        -2494.74
+      ],
+      "address": "93 Broadway",
+      "parcel": "F_753668_2974535",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/562766554",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/590271846",
+      "name": "Lesley Ellis School",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        7020.25,
+        -3279.37
+      ],
+      "address": "",
+      "parcel": "F_753037_2973729",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/590271846",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/1301222008",
+      "name": "Locke School Playground",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        -4000.19,
+        2571.14
+      ],
+      "address": "",
+      "parcel": "F_741972_2979606",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/1301222008",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/155081083",
+      "name": "Lussiano Field",
+      "aliases": [],
+      "category": "pitch",
+      "xy": [
+        7544.26,
+        -2060.89
+      ],
+      "address": "",
+      "parcel": "F_753579_2974984",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/155081083",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29835647",
+      "name": "M. Norcross Stratton School",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        14.94,
+        4495.05
+      ],
+      "address": "",
+      "parcel": "F_745946_2981538",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29835647",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29744633",
+      "name": "Magnolia Park",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        6597.99,
+        -5763.71
+      ],
+      "address": "",
+      "parcel": null,
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29744633",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/343074698",
+      "name": "Magnolia Playground",
+      "aliases": [],
+      "category": "playground",
+      "xy": [
+        6751.83,
+        -5685.64
+      ],
+      "address": "",
+      "parcel": "F_752740_2971226",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/343074698",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/1291192430",
+      "name": "May Center for Early Childhood;Arlington Heights Nursery",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        -2495.89,
+        2172.0
+      ],
+      "address": "10 Acton Street",
+      "parcel": "F_743527_2979292",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/1291192430",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29838494",
+      "name": "McClennen Park",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        -3703.61,
+        5978.35
+      ],
+      "address": "Summer Street",
+      "parcel": "F_742262_2982947",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29838494",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/881143568",
+      "name": "McClennen Park Playground",
+      "aliases": [],
+      "category": "playground",
+      "xy": [
+        -3704.56,
+        5540.53
+      ],
+      "address": "",
+      "parcel": "F_742262_2982947",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/881143568",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "relation/20600868",
+      "name": "Meadowbrook Park",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        4494.6,
+        1895.01
+      ],
+      "address": "",
+      "parcel": "F_750485_2978917",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/relation/20600868",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/358283468",
+      "name": "Menotomy Preschool",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        1795.04,
+        538.92
+      ],
+      "address": "869 Massachusetts Avenue",
+      "parcel": null,
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/358283468",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29835521",
+      "name": "Menotomy Rocks Park",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        80.5,
+        -1978.81
+      ],
+      "address": "",
+      "parcel": "F_745928_2974901",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29835521",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "relation/1835513",
+      "name": "Minuteman Bikeway",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        5201.72,
+        -3617.05
+      ],
+      "address": "",
+      "parcel": null,
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/relation/1835513",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/257537169",
+      "name": "Monsignor Linnehan Library",
+      "aliases": [],
+      "category": "library",
+      "xy": [
+        4553.21,
+        -337.88
+      ],
+      "address": "16 Medford Street",
+      "parcel": "F_750469_2976656",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/257537169",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29834648",
+      "name": "Mt. Gilboa",
+      "aliases": [],
+      "category": "nature_reserve",
+      "xy": [
+        -4187.5,
+        4245.7
+      ],
+      "address": "",
+      "parcel": "F_741824_2981264",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29834648",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/12482475477",
+      "name": "My Boys",
+      "aliases": [],
+      "category": "artwork",
+      "xy": [
+        3334.56,
+        -299.29
+      ],
+      "address": "",
+      "parcel": "F_749297_2976623",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/12482475477",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/12005733786",
+      "name": "Mystic Open Studio",
+      "aliases": [],
+      "category": "arts_centre",
+      "xy": [
+        2453.33,
+        35.39
+      ],
+      "address": "785 Massachusetts Avenue",
+      "parcel": "F_748470_2977051",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/12005733786",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "relation/20600864",
+      "name": "Mystic Valley Parkway",
+      "aliases": [],
+      "category": "nature_reserve",
+      "xy": [
+        5098.16,
+        1743.34
+      ],
+      "address": "",
+      "parcel": "F_751068_2978219",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/relation/20600864",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/181373872",
+      "name": "Nicole L. Reinhart Memorial Playground at Cutter Park",
+      "aliases": [],
+      "category": "playground",
+      "xy": [
+        -1343.5,
+        1261.86
+      ],
+      "address": "",
+      "parcel": "F_744654_2978248",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/181373872",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/756961336",
+      "name": "Nora A. Brown Park",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        1554.97,
+        2419.65
+      ],
+      "address": "78 Symmes Road",
+      "parcel": "F_747455_2979596",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/756961336",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29819389",
+      "name": "North Union Playground",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        7576.99,
+        -2019.73
+      ],
+      "address": "",
+      "parcel": "F_753579_2974984",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29819389",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/1301228111",
+      "name": "Old Schwamb Mill",
+      "aliases": [],
+      "category": "museum",
+      "xy": [
+        -2882.28,
+        3056.01
+      ],
+      "address": "17 Mill Lane",
+      "parcel": "F_743122_2980096",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/1301228111",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/590277726",
+      "name": "Ottoson Middle School",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        -2277.33,
+        1601.18
+      ],
+      "address": "",
+      "parcel": "F_743714_2978648",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/590277726",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/1336679631",
+      "name": "Parallel Park",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        6188.66,
+        1257.24
+      ],
+      "address": "",
+      "parcel": "F_752207_2978270",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/1336679631",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/196448197",
+      "name": "Park Avenue Congregational Church",
+      "aliases": [],
+      "category": "place_of_worship",
+      "xy": [
+        -4488.49,
+        2503.83
+      ],
+      "address": "50 Paul Revere Road",
+      "parcel": "F_741531_2979506",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/196448197",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/1302934934",
+      "name": "Park Circle",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        -3474.32,
+        -672.07
+      ],
+      "address": "",
+      "parcel": "F_742531_2976322",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/1302934934",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29835238",
+      "name": "Parmenter Park",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        2379.98,
+        -1383.39
+      ],
+      "address": "",
+      "parcel": "F_748273_2975550",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29835238",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/12065707300",
+      "name": "Pathways Academy",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        -4794.65,
+        2182.67
+      ],
+      "address": "",
+      "parcel": "F_741213_2979032",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/12065707300",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/590279717",
+      "name": "Peirce Elementary School",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        -2833.55,
+        4551.1
+      ],
+      "address": "85 Park Avenue Extension",
+      "parcel": "F_743121_2981489",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/590279717",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29818682",
+      "name": "Poet's Corner Park",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        -7444.6,
+        86.89
+      ],
+      "address": "",
+      "parcel": "F_738553_2976991",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29818682",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/1293090569",
+      "name": "Rindge St Conservation",
+      "aliases": [],
+      "category": "nature_reserve",
+      "xy": [
+        -1050.4,
+        7074.57
+      ],
+      "address": "",
+      "parcel": "F_744956_2984052",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/1293090569",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29819103",
+      "name": "Robbins Farm Park",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        -2332.72,
+        -1104.84
+      ],
+      "address": "",
+      "parcel": "F_743716_2975870",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29819103",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/847331410",
+      "name": "Robbins Farm Playground",
+      "aliases": [],
+      "category": "playground",
+      "xy": [
+        -2168.15,
+        -1306.86
+      ],
+      "address": "",
+      "parcel": "F_743716_2975870",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/847331410",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/31495194",
+      "name": "Robbins Library",
+      "aliases": [],
+      "category": "library",
+      "xy": [
+        3294.29,
+        -318.91
+      ],
+      "address": "700 Massachusetts Avenue",
+      "parcel": "F_749297_2976623",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/31495194",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/11942390331",
+      "name": "Robbins Memorial Flagstaff",
+      "aliases": [],
+      "category": "artwork",
+      "xy": [
+        2858.12,
+        -168.74
+      ],
+      "address": "",
+      "parcel": "F_748996_2976694",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/11942390331",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/242754457",
+      "name": "Robillard Baseball Field",
+      "aliases": [],
+      "category": "pitch",
+      "xy": [
+        -1832.77,
+        3687.4
+      ],
+      "address": "",
+      "parcel": "F_744170_2980530",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/242754457",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/12050588627",
+      "name": "Route 2 Athletics",
+      "aliases": [],
+      "category": "sports_centre",
+      "xy": [
+        -3658.73,
+        3056.87
+      ],
+      "address": "30 Park Avenue",
+      "parcel": "F_742245_2980102",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/12050588627",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/39664554",
+      "name": "Saint Athanasius Greek Orthodox Church",
+      "aliases": [],
+      "category": "place_of_worship",
+      "xy": [
+        -2390.77,
+        2380.26
+      ],
+      "address": "4 Appleton Street",
+      "parcel": "F_743527_2979292",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/39664554",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/139760858",
+      "name": "Saint Johns Episcopal Church",
+      "aliases": [],
+      "category": "place_of_worship",
+      "xy": [
+        3382.15,
+        -1027.16
+      ],
+      "address": "74 Pleasant Street",
+      "parcel": "F_749371_2975988",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/139760858",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/196448620",
+      "name": "Saint Paul Lutheran Church",
+      "aliases": [],
+      "category": "place_of_worship",
+      "xy": [
+        -5088.11,
+        -1337.3
+      ],
+      "address": "929 Concord Turnpike",
+      "parcel": "F_740933_2975690",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/196448620",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/36889208",
+      "name": "Scannell Field",
+      "aliases": [],
+      "category": "pitch",
+      "xy": [
+        4869.47,
+        -2814.44
+      ],
+      "address": "",
+      "parcel": "F_750875_2974185",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/36889208",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/55201310",
+      "name": "Smith Museum Archives",
+      "aliases": [],
+      "category": "museum",
+      "xy": [
+        2321.1,
+        -185.86
+      ],
+      "address": "5;7 Jason Terrace",
+      "parcel": "F_748311_2976770",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/55201310",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "relation/1835514",
+      "name": "Spy Pond Field",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        3856.55,
+        -1394.88
+      ],
+      "address": "",
+      "parcel": "F_749886_2975570",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/relation/1835514",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "relation/1835515",
+      "name": "Spy Pond Park",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        4668.81,
+        -2378.04
+      ],
+      "address": "",
+      "parcel": null,
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/relation/1835515",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "relation/12461608",
+      "name": "Spy Pond Tennis Courts",
+      "aliases": [],
+      "category": "pitch",
+      "xy": [
+        3741.86,
+        -1661.95
+      ],
+      "address": "",
+      "parcel": "F_749886_2975570",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/relation/12461608",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29860295",
+      "name": "St Agnes Elementary School",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        5023.11,
+        -292.06
+      ],
+      "address": "39 Medford",
+      "parcel": "F_751026_2976733",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29860295",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/145642620",
+      "name": "St. Camillus Church",
+      "aliases": [],
+      "category": "place_of_worship",
+      "xy": [
+        -6930.95,
+        -301.92
+      ],
+      "address": "1185 Concord Turnpike West Service Road",
+      "parcel": "F_739268_2976704",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/145642620",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/551718487",
+      "name": "Symmes Hospital Memorial Park",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        1443.53,
+        2501.4
+      ],
+      "address": "1 Symmes Road",
+      "parcel": "F_747455_2979596",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/551718487",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/196449089",
+      "name": "The Chapel of St. Anne",
+      "aliases": [],
+      "category": "place_of_worship",
+      "xy": [
+        -4847.44,
+        1712.61
+      ],
+      "address": "22 Claremont Avenue",
+      "parcel": "F_741158_2978655",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/196449089",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/5821290362",
+      "name": "The UPS Store",
+      "aliases": [
+        "UPS"
+      ],
+      "category": "post_office",
+      "xy": [
+        -4280.87,
+        2856.23
+      ],
+      "address": "",
+      "parcel": "F_741710_2979878",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/5821290362",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/40664814",
+      "name": "Theosophical Society",
+      "aliases": [],
+      "category": "place_of_worship",
+      "xy": [
+        3038.69,
+        -609.39
+      ],
+      "address": "21 Maple Street",
+      "parcel": "F_749056_2976433",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/40664814",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/590269380",
+      "name": "Thompson School",
+      "aliases": [],
+      "category": "school",
+      "xy": [
+        7812.94,
+        -1667.81
+      ],
+      "address": "",
+      "parcel": "F_753818_2975340",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/590269380",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29830652",
+      "name": "Thorndike Field",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        5815.68,
+        -6063.69
+      ],
+      "address": "",
+      "parcel": "F_751879_2970817",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29830652",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29818700",
+      "name": "Turkey Hill Reservation",
+      "aliases": [],
+      "category": "nature_reserve",
+      "xy": [
+        -1694.47,
+        5726.12
+      ],
+      "address": "",
+      "parcel": "F_744357_2982795",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29818700",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/4585834018",
+      "name": "United Under God Pentecostal Church",
+      "aliases": [],
+      "category": "place_of_worship",
+      "xy": [
+        7986.87,
+        -2808.91
+      ],
+      "address": "66 Broadway",
+      "parcel": "F_753973_2974179",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/4585834018",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29743053",
+      "name": "Waldo Park",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        8476.76,
+        -4149.85
+      ],
+      "address": "",
+      "parcel": "F_754496_2972879",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29743053",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/29835471",
+      "name": "Wellington Park",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        419.85,
+        1246.27
+      ],
+      "address": "",
+      "parcel": "F_746474_2978253",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/29835471",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/37226909",
+      "name": "Whittemore Park",
+      "aliases": [],
+      "category": "park",
+      "xy": [
+        4034.72,
+        -284.21
+      ],
+      "address": "",
+      "parcel": "F_750062_2976743",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/37226909",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "node/3155469678",
+      "name": "Whittemore-Robbins Playground",
+      "aliases": [],
+      "category": "playground",
+      "xy": [
+        3198.28,
+        -688.76
+      ],
+      "address": "",
+      "parcel": "F_749202_2976404",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/3155469678",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "way/1362048340",
+      "name": "Wildlife Habitat  Garden",
+      "aliases": [],
+      "category": "garden",
+      "xy": [
+        -5520.45,
+        3780.27
+      ],
+      "address": "",
+      "parcel": "F_740331_2980647",
+      "source": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/1362048340",
+        "license": "ODbL-1.0",
+        "snapshot": "2026-12-29T13:52:10Z"
+      }
+    }
+  ]
+}
