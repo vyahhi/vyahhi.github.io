@@ -9,6 +9,7 @@
     "arlington/accuracy/floors.mjs",
     "arlington/accuracy/roofs.mjs",
     "arlington/pilot/center/landmarks.mjs",
+    "arlington/pilot/evidence.mjs",
     "arlington/pilot/geometry.mjs",
     "arlington/pilot/profile.mjs",
     "arlington/pipeline/public/data/roofs.json",
@@ -146,5 +147,5 @@
     "medford/walk/src/views.mjs",
     "medford/walk/src/walls.mjs"
   ],
-  "sha256": "8102a2b6df1c"
+  "sha256": "d70c1c0dc70f"
 }
