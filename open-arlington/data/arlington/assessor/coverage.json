@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "source": {
+    "source_structures": 18380,
+    "source_parcels": 12592,
+    "bulk_accounts": 15747,
+    "eligible_main_buildings": 11791,
+    "whole_building_forms": 10452,
+    "condominium_unit_floors_ignored": 1255,
+    "acquired_exterior_accounts": 405,
+    "verified_exterior_buildings": 273,
+    "with_recorded_color": 269,
+    "with_recorded_siding": 269,
+    "with_open_porch_area": 148,
+    "with_no_open_porch_code": 125
+  },
+  "rendered": {
+    "planned": 11764,
+    "form_steered": 10418,
+    "floor_count_changed": 151,
+    "siding_applied": 266,
+    "color_applied": 251,
+    "open_porch_records": 146,
+    "no_open_porch_code": 125,
+    "photo_precedence": 25
+  },
+  "examples": [
+    {
+      "row": 10199,
+      "structure": "225452_907550",
+      "address": "82 VALENTINE RD",
+      "point": [
+        -6328.6057100255,
+        521.384433751603
+      ],
+      "before": {
+        "wall": "#a65e4e",
+        "finish": "boards"
+      },
+      "after": {
+        "wall": "#8b9d84",
+        "finish": "boards"
+      },
+      "color": "GREEN",
+      "siding": "Vinyl",
+      "open_porch_sqft": 154,
+      "view": [
+        -6375.9,
+        543.1,
+        115
+      ]
+    },
+    {
+      "row": 10747,
+      "structure": "225463_908104",
+      "address": "48 KILSYTHE RD",
+      "point": [
+        -6293.04987764113,
+        2336.2760416124293
+      ],
+      "before": {
+        "wall": "#6f7f5e",
+        "finish": "boards"
+      },
+      "after": {
+        "wall": "#eeeade",
+        "finish": "boards"
+      },
+      "color": "WHITE",
+      "siding": "Aluminum",
+      "open_porch_sqft": 42,
+      "view": [
+        -6262.6,
+        2394.6,
+        208
+      ]
+    },
+    {
+      "row": 11875,
+      "structure": "225498_908042",
+      "address": "15-A LANARK RD",
+      "point": [
+        -6177.945909166805,
+        2133.1980714643514
+      ],
+      "before": {
+        "wall": "#768d9c",
+        "finish": "boards"
+      },
+      "after": {
+        "wall": "#a3a6a4",
+        "finish": "boards"
+      },
+      "color": "gray",
+      "siding": "Vinyl",
+      "open_porch_sqft": 74,
+      "view": [
+        -6270.8,
+        2059.8,
+        52
+      ]
+    }
+  ]
+}
