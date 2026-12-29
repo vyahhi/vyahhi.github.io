@@ -1,0 +1,39 @@
+Open Arlington business/place layer
+
+Sources: OpenStreetMap and Overture Maps Foundation, release 2026-12-16.0.
+The source data, geometry matches, category normalization and combined public
+business catalogue are offered as an ODbL-1.0 derivative database. Individual
+source contributions retain their licences and notices below. This does not
+relicense Town assessor/GIS records, the application code or photo-pilot assets.
+
+OpenStreetMap: © OpenStreetMap contributors. Open Database License 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Overture Maps Foundation: https://overturemaps.org/
+Public places data include Meta, Microsoft, BrightQuery and other providers
+identified in each listing's sources. Contributions retain CDLA Permissive 2.0
+or Apache 2.0 as identified by each source record. See CDLA-PERMISSIVE-2.0.txt,
+APACHE-2.0.txt and FOURSQUARE-NOTICE.txt in this directory.
+https://docs.overturemaps.org/guides/places/
+https://docs.overturemaps.org/attribution/
+
+Foursquare data: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+Foursquare data was transformed to the Overture schema by Overture, and further
+filtered, normalized, deduplicated and matched to native building footprints by
+Open Arlington. See the accompanying FOURSQUARE-NOTICE.txt and APACHE-2.0.txt.
+
+Operator-verified factual category corrections:
+Capitol Theatre: https://www.capitoltheatreusa.com/contact-us/
+Regent Theatre: https://regenttheatre.com/general-information/
+Checked 2026-12-29. No photographs, logos, films, recordings or other creative
+assets from these operators are reproduced.
+
+The public catalogue contains business names/categories, public location and
+website, source IDs/licences/dates and match evidence. Phone numbers, emails,
+social profiles, ownership, financial information and personal-name-only entries
+are excluded. Storefront bays, exact sign position, lettering, interiors and
+cinema poster-like displays are illustration, not a photographic reconstruction.
+
+The accompanying catalogue.json includes the derived database and exceptions.
+No claim is made that every business is listed or that every listing remains open.

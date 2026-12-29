@@ -13,14 +13,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../mark.svg">
 <link rel="stylesheet" href="walk.css">
-<script defer src="app.js?v=c2b2d3741fd5"></script>
-<style>#departures,#live-label,#live-note,#reportsButton,#reportsButton+p{display:none!important}#searchbox:focus-within{z-index:4}</style></head>
+<script defer src="app.js?v=d82f578ceba2"></script>
+<style>#departures,#live-label,#live-note,#reportsButton,#reportsButton+p{display:none!important}#searchbox:focus-within{z-index:4}@media(max-width:790px){#info{top:calc(var(--arlington-bar-bottom,158px) + 8px);max-height:calc(100dvh - var(--arlington-bar-bottom,158px) - 210px)}}</style></head>
 <body data-mode="illustrated">
 <canvas id="scene" tabindex="0" aria-label="Street-level 3D view of Arlington. Drag to look. W A S D or the up and down arrows walk, the left and right arrows turn, Space starts and pauses Walk. Click a structure or the ground to read its record."></canvas>
 <div id="backdrop" aria-hidden="true"></div>
 <header class="bar">
   <div class="card" id="searchbox">
-    <a class="back" href="../atlas.html" title="Back to the Arlington atlas" aria-label="Back to the Arlington atlas">←<span class="backName"> Arlington</span></a><input id="search" type="search" placeholder="Search a street, place or address" aria-label="Search a street, place or address" autocomplete="off" spellcheck="false">
+    <a class="back" href="../atlas.html" title="Back to the Arlington atlas" aria-label="Back to the Arlington atlas">←<span class="backName"> Arlington</span></a><input id="search" type="search" placeholder="Search a business, street, place or address" aria-label="Search a business, street, place or address" autocomplete="off" spellcheck="false">
     <div id="results" role="listbox" aria-label="Search results"></div>
   </div>
   <details id="views">
