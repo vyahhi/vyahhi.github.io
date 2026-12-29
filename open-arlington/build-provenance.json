@@ -2,6 +2,19 @@
   "upstream": "https://github.com/natea/OpenMedford",
   "commit": "ea11a70fa5941bbb8d761645ad777114b2d0620e",
   "entry": "medford/walk/src/app.mjs",
+  "profile": {
+    "registry": "cities/arlington.py",
+    "name": "arlington",
+    "grid": {
+      "crs": "EPSG:2249",
+      "unit": "US survey foot",
+      "origin": [
+        746000,
+        2977000
+      ]
+    }
+  },
+  "dataVersion": "2a8671f7685d",
   "inputs": [
     "arlington-empty-city-records:../walk/bridge-profiles.json",
     "arlington-empty-city-records:../walk/paving-covers.json",
@@ -10,6 +23,7 @@
     "arlington/accuracy/roofs.mjs",
     "arlington/assessor/profile.mjs",
     "arlington/businesses/profile.mjs",
+    "arlington/environment/profile.mjs",
     "arlington/inspector-layout.mjs",
     "arlington/openings/profile.mjs",
     "arlington/pilot/center/landmarks.mjs",
@@ -155,5 +169,5 @@
     "medford/walk/src/views.mjs",
     "medford/walk/src/walls.mjs"
   ],
-  "sha256": "1c51f4216729"
+  "sha256": "1f337e83499d"
 }

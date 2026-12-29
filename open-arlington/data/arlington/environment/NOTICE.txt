@@ -1,0 +1,44 @@
+Arlington pedestrian environment
+
+Mapped street, sidewalk, crossing and barrier geometry: © OpenStreetMap
+contributors, Open Database License (ODbL) 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+The OSM-derived database in this directory is available under ODbL 1.0.
+Source snapshot: 2026-12-29T18:02:36Z. Source IDs are retained.
+
+Mapped sidewalk centerlines take priority over inferred road offsets. Widths
+use OSM tags or an illustrative 5-ft default. Elsewhere Town road Surface_Wd,
+direction-aware sidewalk widths and bounded ROW-informed planting strips supply
+inferred geometry. Neither these polygons nor their curbs are a sidewalk survey.
+Large Town/OSM width conflicts use an explicitly derived display width only
+where OSM width and mapped sidewalks on both sides corroborate it. Raw Town
+widths remain intact. Nearby duplicate inference is withheld. Original road
+positions, native buildings, source heights and roofs are retained.
+Town factual attributes are credited to Arlington GIS; see ../streets/NOTICE.txt
+and ../streets/report.json for source metadata and reuse terms. No named open
+licence is asserted for Town records whose metadata licence fields are blank.
+
+Walking follows a distinct, noded sidewalk/path graph with mapped crossings.
+Bridges/tunnels/nonzero layers/private or foot-prohibited paths are withheld.
+Small joins stay on sidewalk ground or fill longitudinal gaps away from roads
+and buildings. Mapped fences/walls block routing and free walking, except at
+accessible mapped gates. Gaps in the source graph remain disconnected. This is
+an illustrative town tour, not accessibility-certified or safety navigation.
+Crossing paint, ramp panels, barrier construction and missing barrier dimensions
+are illustrative. No fences were inferred from parcel boundaries. Mapped fence
+height/material tags are used where present; a gate gap is illustrative width.
+
+Trees: 10,927 retained planted/nonremoved Town inventory trunks, with their
+recorded positions, common names/species, DBH and heights unchanged. Crown
+profiles use local class-5 foliage in cached USGS 3DEP 2021 leaf-off LiDAR on
+5-ft raster cells. The bounded equivalent-area envelope is an estimate, not
+individual-tree segmentation; overlapping crowns and scan gaps remain unresolved.
+USGS source: public domain, MA_CentralEastern_1_2021 EPT; selection and derived
+raster digests appear in tree-profiles.json. Original cached canopy peak rows
+remain in ../walk/green/canopy.json.gz. This display derivative withholds peaks
+on sidewalks, carriageways or native buildings, to avoid guessed trunks in the
+walking corridor. Unknown-species crowns, branches and foliage are illustration.
+
+Mapillary acquisition and analysis remain paused. Existing licensed photo
+observations elsewhere in Walk are preserved; no new imagery was used here.
