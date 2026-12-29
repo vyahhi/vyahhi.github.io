@@ -1,0 +1,319 @@
+{
+  "schema": 1,
+  "counts": {
+    "planned": 17964,
+    "window_family_plans": 8155,
+    "mapped_entrances_drawable": 18,
+    "mapped_buildings": 13,
+    "recorded_porch_budgets": 97,
+    "porch_area_constrained": 45,
+    "photo_overrides_preserved": 25,
+    "body_and_roofs_preserved": 17964
+  },
+  "families": {
+    "cape": 1352,
+    "colonial": 3469,
+    "ranch": 1102,
+    "conventional": 1294,
+    "modern": 128,
+    "apartment": 90,
+    "victorian": 515,
+    "tudor": 201,
+    "federal": 4
+  },
+  "mapped_buildings": [
+    {
+      "row": 9234,
+      "structure": "225824_908325",
+      "address": "1395 MASS AVE",
+      "entrances": [
+        "node/12054187020"
+      ]
+    },
+    {
+      "row": 9545,
+      "structure": "225919_907870",
+      "address": "181 APPLETON ST",
+      "entrances": [
+        "node/12065651060"
+      ]
+    },
+    {
+      "row": 8112,
+      "structure": "225921_908048",
+      "address": "11-17 HILLSIDE AVE",
+      "entrances": [
+        "node/12065715897"
+      ]
+    },
+    {
+      "row": 2067,
+      "structure": "226715_907868",
+      "address": "63 ACTON ST",
+      "entrances": [
+        "node/11971092619"
+      ]
+    },
+    {
+      "row": 2890,
+      "structure": "228484_907252",
+      "address": "630 MASS AVE",
+      "entrances": [
+        "node/1531990557",
+        "node/11942479263"
+      ]
+    },
+    {
+      "row": 1160,
+      "structure": "228670_907074",
+      "address": "420-440 MASS AVE",
+      "entrances": [
+        "node/12052381151"
+      ]
+    },
+    {
+      "row": 12484,
+      "structure": "228826_907094",
+      "address": "411 MASS AVE",
+      "entrances": [
+        "node/2400022128",
+        "node/2400023862"
+      ]
+    },
+    {
+      "row": 2208,
+      "structure": "228638_907420",
+      "address": "30 MYSTIC ST",
+      "entrances": [
+        "node/1763774477"
+      ]
+    },
+    {
+      "row": 3882,
+      "structure": "229205_906725",
+      "address": "41 FOSTER ST",
+      "entrances": [
+        "node/10857448872"
+      ]
+    },
+    {
+      "row": 4072,
+      "structure": "229438_906271",
+      "address": "215 MASS AVE #1",
+      "entrances": [
+        "node/10895346269"
+      ]
+    },
+    {
+      "row": 10148,
+      "structure": "229378_906334",
+      "address": "231-233 MASS AVE",
+      "entrances": [
+        "node/10895321304",
+        "node/10895325206",
+        "node/10895325208",
+        "node/10895325212"
+      ]
+    },
+    {
+      "row": 4948,
+      "structure": "229627_906045",
+      "address": "135-137 MASS AVE",
+      "entrances": [
+        "node/10816646563"
+      ]
+    },
+    {
+      "row": 13128,
+      "structure": "229540_906394",
+      "address": "34 WINTER ST",
+      "entrances": [
+        "node/10895345540"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "row": 417,
+      "structure": "224570_907308",
+      "address": "37 GOLDEN AVE",
+      "family": "cape",
+      "porch": null,
+      "view": [
+        -9219.2,
+        -328.9,
+        1
+      ]
+    },
+    {
+      "row": 904,
+      "structure": "224587_907313",
+      "address": "33 GOLDEN AVE",
+      "family": "colonial",
+      "porch": {
+        "width": 17,
+        "depth": 6.5,
+        "steps_run_ft": 2.65,
+        "clearance_ft": 31.059322395398816,
+        "recorded_area_sqft": null,
+        "drawn_area_sqft": 110.5,
+        "basis": "Illustrative porch dimensions constrained by wall and sidewalk clearance"
+      },
+      "view": [
+        -9165.2,
+        -325.3,
+        355
+      ]
+    },
+    {
+      "row": 6347,
+      "structure": "224545_907269",
+      "address": "42 GOLDEN AVE",
+      "family": "ranch",
+      "porch": {
+        "width": 17,
+        "depth": 6.5,
+        "steps_run_ft": 7.3999999999999995,
+        "clearance_ft": 34.65774075065781,
+        "recorded_area_sqft": null,
+        "drawn_area_sqft": 110.5,
+        "basis": "Illustrative porch dimensions constrained by wall and sidewalk clearance"
+      },
+      "view": [
+        -9307.6,
+        -331.2,
+        179
+      ]
+    },
+    {
+      "row": 84,
+      "structure": "224913_907269",
+      "address": "10 MAYFLOWER RD",
+      "family": "conventional",
+      "porch": {
+        "width": 17,
+        "depth": 6.5,
+        "steps_run_ft": 7.3999999999999995,
+        "clearance_ft": 22.61734616879278,
+        "recorded_area_sqft": null,
+        "drawn_area_sqft": 110.5,
+        "basis": "Illustrative porch dimensions constrained by wall and sidewalk clearance"
+      },
+      "view": [
+        -8107.1,
+        -452.3,
+        17
+      ]
+    },
+    {
+      "row": 8470,
+      "structure": "224886_907555",
+      "address": "480 APPLETON ST",
+      "family": "modern",
+      "porch": {
+        "width": 17,
+        "depth": 6.5,
+        "steps_run_ft": 2,
+        "clearance_ft": 51.040910674163996,
+        "recorded_area_sqft": null,
+        "drawn_area_sqft": 110.5,
+        "basis": "Illustrative porch dimensions constrained by wall and sidewalk clearance"
+      },
+      "view": [
+        -8279.6,
+        552.8,
+        102
+      ]
+    },
+    {
+      "row": 5986,
+      "structure": "225177_907984",
+      "address": "123 HIBBERT ST",
+      "family": "apartment",
+      "porch": null,
+      "view": [
+        -7170,
+        1927.9,
+        285
+      ]
+    },
+    {
+      "row": 7655,
+      "structure": "225067_907927",
+      "address": "123 RUBLEE ST",
+      "family": "victorian",
+      "porch": null,
+      "view": [
+        -7588.9,
+        1802,
+        194
+      ]
+    },
+    {
+      "row": 10199,
+      "structure": "225452_907550",
+      "address": "82 VALENTINE RD",
+      "family": "conventional",
+      "porch": {
+        "width": 17.07453623987516,
+        "depth": 7.848566748139434,
+        "steps_run_ft": 2.65,
+        "clearance_ft": 13.837194217974883,
+        "recorded_area_sqft": 154,
+        "drawn_area_sqft": 134.01,
+        "basis": "Front portion constrained by recorded aggregate OFP area; placement/dimensions inferred"
+      },
+      "view": [
+        -6379.5,
+        535.1,
+        115
+      ]
+    },
+    {
+      "row": 3816,
+      "structure": "225497_907728",
+      "address": "295 APPLETON ST",
+      "family": "tudor",
+      "porch": {
+        "width": 14.663899902514295,
+        "depth": 6.5,
+        "steps_run_ft": 4.55,
+        "clearance_ft": 22.90142322289489,
+        "recorded_area_sqft": null,
+        "drawn_area_sqft": 95.32,
+        "basis": "Illustrative porch dimensions constrained by wall and sidewalk clearance"
+      },
+      "view": [
+        -6159.1,
+        1052.3,
+        329
+      ]
+    },
+    {
+      "row": 13952,
+      "structure": "227681_907293",
+      "address": "35 BAILEY RD",
+      "family": "federal",
+      "porch": null,
+      "view": [
+        1028.9,
+        -363.9,
+        314
+      ]
+    }
+  ],
+  "source_audit": {
+    "entrance_records_in_bbox": 43,
+    "mapped_window_records": 0,
+    "mapped_porch_records": 0,
+    "other_building_parts_not_used": 5,
+    "assessor_sketches": "Known public cards contain component/area plan sketches, not window/door elevations. No accessible town-wide sketch export; refused WebPro portal not retried.",
+    "town_gis": "Public Arlington structure schema has no window, door or porch component geometry. Town Hall doorway lines cover one photo-supported landmark, not town-wide homes."
+  },
+  "limits": [
+    "No measured town-wide window count, dimensions or placement is available. Families and trim are illustration informed by whole-building assessor style.",
+    "Only explicitly mapped, unambiguously matched entrances are located from OSM. Photo-supported buildings and commercial shop layouts take precedence.",
+    "OFP is an aggregate area budget. Front porch position, proportions, tiers and steps remain inferred; no assessor sketch geometry has been imported.",
+    "Source footprint, body/floor geometry, heights and main roofs are unchanged."
+  ]
+}

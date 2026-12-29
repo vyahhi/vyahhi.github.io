@@ -1,0 +1,44 @@
+Windows, doors and porches - Arlington adapter of OpenMedford
+
+This pass does not provide measured elevations or claim to reconstruct every
+house's exact openings. Window families/proportions and door trim follow known
+whole-building assessor styles. Missing dimensions, counts, patterns, shutters,
+door types and secondary entrances remain illustration. Model-era parameters
+select the upstream window generator; they never replace a raw construction year.
+An explicit Colonial or Cape style is no longer silently turned into modern
+office-like windows solely because the house was built after 1960. Near relief
+and distant masks use the same style/proportion policy. Unsupported seeded box
+bays, shutters and side doors are suppressed on the supported whole-house profiles.
+
+Existing FY2026 assessor records: factual attributes, Town of Arlington; site
+Catalis Tax & CAMA. User-authorized factual reuse; no named open-data licence
+asserted. The 273 existing rich exterior records include aggregate open-porch
+areas. These constrain an inferred front portion, not the location or number of
+porches on the card. Dimensions stay within the recorded total, native wall and
+estimated sidewalk/step clearance. A zero OFP area does not mean no enclosed
+porch or deck. No new refused-portal requests, raw assessment cards, sketch
+graphics, photographs, taxpayer identities or financial fields are included.
+
+Source availability audit: known public assessor cards contain dimensioned
+component/area plan sketches, not window/door elevations. No accessible bulk
+sketch export was found. The public Town building layer lacks facade opening or
+porch-component geometry. Historic descriptions and aerial imagery do not
+establish current town-wide wall openings. Exact sketch geometry is not invented.
+
+Entrance points: OpenStreetMap contributors, ODbL 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+The pinned extract queried entrances, windows, porches and building parts.
+catalogue.json retains the query, as-of timestamp and checksums. No mapped window
+or porch features were returned. Unrelated building parts are not roof inputs.
+Entrance nodes are clipped to Arlington and matched to unambiguous native walls
+within 10 ft. Runtime projection offsets and source links appear in building
+cards. A mapped entrance does not establish door width, style, exact ground-floor
+height, wheelchair access to the whole building or current operational status.
+Photo-supported facades take precedence; commercial storefront layouts are
+preserved. Ambiguous/short-wall/corner conflicts are withheld. Emergency/service
+entrances never become main fronts merely because they are mapped.
+
+Original source footprints, heights, body/floor geometry and main roofs are
+retained. The existing 25 photo overlays retain appearance/front precedence.
+Use ?openings=off for a controlled comparison, preserving the same view hash.

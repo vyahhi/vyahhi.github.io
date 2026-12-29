@@ -63,6 +63,8 @@ Walk derives sidewalk extents from matched Town widths, separately mapped OSM si
 
 ## Verification scope
 
+Window and door details now follow supported whole-building house styles on 8,155 plans, with traditional styles retained on newer Colonial/Cape homes. Eighteen mapped OSM entrances are drawn at projected native-wall positions on 13 buildings. Porch dimensions respect available aggregate assessor OFP totals and estimated sidewalk/step clearance. These are inferred elevations, not assessor-sketch reconstructions; no town-wide mapped window dataset or accessible bulk sketch geometry was found. Existing photo overrides, source years, native body geometry and main roofs are preserved. See [facade-opening methods](https://github.com/vyahhi/open-arlington/blob/main/docs/arlington/facade-openings.md).
+
 The offline checks validate complete identities, address and overlap references, measurement support, missing-height behavior, privacy field allowlists, plausible terrain and independent endpoint registration. Browser checks cover source cards, searches, shared view restoration, layers and walking in desktop and phone-size Chromium. Actual phone hardware, independent roof accuracy, current zoning, live transit and detailed facade correctness have not been verified.
 
 No live municipal service is required at runtime. This remains a dated research visualization, not a survey or regulatory determination.

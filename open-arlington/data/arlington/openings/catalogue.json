@@ -1,0 +1,498 @@
+{
+  "schema": 1,
+  "sources": {
+    "osm-openings": {
+      "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A90%5D%3Bnwr%5B%22entrance%22%5D%2842.391%2C-71.207%2C42.443%2C-71.126%29%3Bout+body+geom%3B",
+      "query": "[out:json][timeout:90];nwr[\"entrance\"](42.391,-71.207,42.443,-71.126);out body geom;",
+      "retrieved": "2026-12-29T16:12:59.599223+00:00",
+      "timestamp": "2026-12-29T16:11:20Z",
+      "sha256": "045d544e84bd7f65db71322d1ebd20302e7bc57c28d98e0eff4549972389633e"
+    },
+    "osm-components": {
+      "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A90%5D%3B%28nwr%5B%22window%22%5D%2842.391%2C-71.207%2C42.443%2C-71.126%29%3Bnwr%5B%22building%3Apart%22%5D%2842.391%2C-71.207%2C42.443%2C-71.126%29%3Bnwr%5B%22building%22%3D%22porch%22%5D%2842.391%2C-71.207%2C42.443%2C-71.126%29%3Bnwr%5B%22man_made%22%3D%22porch%22%5D%2842.391%2C-71.207%2C42.443%2C-71.126%29%3B%29%3Bout+body+geom%3B",
+      "query": "[out:json][timeout:90];(nwr[\"window\"](42.391,-71.207,42.443,-71.126);nwr[\"building:part\"](42.391,-71.207,42.443,-71.126);nwr[\"building\"=\"porch\"](42.391,-71.207,42.443,-71.126);nwr[\"man_made\"=\"porch\"](42.391,-71.207,42.443,-71.126););out body geom;",
+      "retrieved": "2026-12-29T16:13:42.147457+00:00",
+      "timestamp": "2026-12-29T16:12:22Z",
+      "sha256": "c922d03f9694e19c65773c4368ea6c5a7051b3e3310fd63428362c68b3e05774"
+    }
+  },
+  "counts": {
+    "outside-town": 14,
+    "matched-entrances": 28,
+    "no-native-wall-within-10ft": 1
+  },
+  "entrances": [
+    {
+      "id": "node/1531990557",
+      "row": 2890,
+      "structure": "228484_907252",
+      "point": [
+        3579.97,
+        -477.85
+      ],
+      "wall_offset_ft": 7.37,
+      "tags": {
+        "entrance": "yes"
+      },
+      "source": "https://www.openstreetmap.org/node/1531990557",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/1763774477",
+      "row": 2208,
+      "structure": "228638_907420",
+      "point": [
+        4177.69,
+        81.36
+      ],
+      "wall_offset_ft": 4.26,
+      "tags": {
+        "entrance": "main"
+      },
+      "source": "https://www.openstreetmap.org/node/1763774477",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/2400022128",
+      "row": 12484,
+      "structure": "228826_907094",
+      "point": [
+        4769.79,
+        -939.14
+      ],
+      "wall_offset_ft": 8.71,
+      "tags": {
+        "entrance": "yes"
+      },
+      "source": "https://www.openstreetmap.org/node/2400022128",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/2400023862",
+      "row": 12484,
+      "structure": "228826_907094",
+      "point": [
+        4786.51,
+        -1012.18
+      ],
+      "wall_offset_ft": 0.79,
+      "tags": {
+        "entrance": "yes"
+      },
+      "source": "https://www.openstreetmap.org/node/2400023862",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/10816646563",
+      "row": 4948,
+      "structure": "229627_906045",
+      "point": [
+        7386.74,
+        -4456.45
+      ],
+      "wall_offset_ft": 8.06,
+      "tags": {
+        "entrance": "yes"
+      },
+      "source": "https://www.openstreetmap.org/node/10816646563",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/10857448872",
+      "row": 3882,
+      "structure": "229205_906725",
+      "point": [
+        5995.63,
+        -2047.34
+      ],
+      "wall_offset_ft": 2.09,
+      "tags": {
+        "entrance": "main"
+      },
+      "source": "https://www.openstreetmap.org/node/10857448872",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/10858533279",
+      "row": 9542,
+      "structure": "228278_907306",
+      "point": [
+        2963.74,
+        -204.69
+      ],
+      "wall_offset_ft": 0.01,
+      "tags": {
+        "entrance": "main"
+      },
+      "source": "https://www.openstreetmap.org/node/10858533279",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/10887591369",
+      "row": 9883,
+      "structure": "228835_907150",
+      "point": [
+        4799.74,
+        -833.73
+      ],
+      "wall_offset_ft": 3.0,
+      "tags": {
+        "entrance": "main"
+      },
+      "source": "https://www.openstreetmap.org/node/10887591369",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/10895321304",
+      "row": 10148,
+      "structure": "229378_906334",
+      "point": [
+        6427.8,
+        -3436.32
+      ],
+      "wall_offset_ft": 1.67,
+      "tags": {
+        "entrance": "yes",
+        "wheelchair": "no"
+      },
+      "source": "https://www.openstreetmap.org/node/10895321304",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/10895325206",
+      "row": 10148,
+      "structure": "229378_906334",
+      "point": [
+        6501.18,
+        -3513.16
+      ],
+      "wall_offset_ft": 1.81,
+      "tags": {
+        "entrance": "yes",
+        "wheelchair": "no"
+      },
+      "source": "https://www.openstreetmap.org/node/10895325206",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/10895325208",
+      "row": 10148,
+      "structure": "229378_906334",
+      "point": [
+        6564.63,
+        -3494.93
+      ],
+      "wall_offset_ft": 3.61,
+      "tags": {
+        "entrance": "yes"
+      },
+      "source": "https://www.openstreetmap.org/node/10895325208",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/10895325211",
+      "row": 10148,
+      "structure": "229378_906334",
+      "point": [
+        6551.97,
+        -3433.87
+      ],
+      "wall_offset_ft": 1.45,
+      "tags": {
+        "entrance": "yes"
+      },
+      "source": "https://www.openstreetmap.org/node/10895325211",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/10895325212",
+      "row": 10148,
+      "structure": "229378_906334",
+      "point": [
+        6508.52,
+        -3394.4
+      ],
+      "wall_offset_ft": 3.41,
+      "tags": {
+        "entrance": "yes"
+      },
+      "source": "https://www.openstreetmap.org/node/10895325212",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/10895345540",
+      "row": 13128,
+      "structure": "229540_906394",
+      "point": [
+        7076.18,
+        -3321.65
+      ],
+      "wall_offset_ft": 4.08,
+      "tags": {
+        "entrance": "main"
+      },
+      "source": "https://www.openstreetmap.org/node/10895345540",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/10895346269",
+      "row": 4072,
+      "structure": "229438_906271",
+      "point": [
+        6707.9,
+        -3708.07
+      ],
+      "wall_offset_ft": 3.08,
+      "tags": {
+        "entrance": "main"
+      },
+      "source": "https://www.openstreetmap.org/node/10895346269",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/11547000179",
+      "row": 11116,
+      "structure": "228382_907297",
+      "point": [
+        3351.89,
+        -309.43
+      ],
+      "wall_offset_ft": 5.42,
+      "tags": {
+        "entrance": "main",
+        "level": "0",
+        "wheelchair": "yes"
+      },
+      "source": "https://www.openstreetmap.org/node/11547000179",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/11547240141",
+      "row": 11116,
+      "structure": "228382_907297",
+      "point": [
+        3302.99,
+        -244.65
+      ],
+      "wall_offset_ft": 0.79,
+      "tags": {
+        "entrance": "emergency"
+      },
+      "source": "https://www.openstreetmap.org/node/11547240141",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/11547240145",
+      "row": 11116,
+      "structure": "228382_907297",
+      "point": [
+        3355.26,
+        -295.2
+      ],
+      "wall_offset_ft": 5.64,
+      "tags": {
+        "entrance": "service"
+      },
+      "source": "https://www.openstreetmap.org/node/11547240145",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/11942390322",
+      "row": 9542,
+      "structure": "228278_907306",
+      "point": [
+        2898.6,
+        -357.28
+      ],
+      "wall_offset_ft": 7.97,
+      "tags": {
+        "access": "yes",
+        "door": "hinged",
+        "entrance": "yes"
+      },
+      "source": "https://www.openstreetmap.org/node/11942390322",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/11942479263",
+      "row": 2890,
+      "structure": "228484_907252",
+      "point": [
+        3530.42,
+        -346.46
+      ],
+      "wall_offset_ft": 1.21,
+      "tags": {
+        "door": "hinged",
+        "entrance": "yes"
+      },
+      "source": "https://www.openstreetmap.org/node/11942479263",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/11971092619",
+      "row": 2067,
+      "structure": "226715_907868",
+      "point": [
+        -2311.04,
+        1700.83
+      ],
+      "wall_offset_ft": 0.02,
+      "tags": {
+        "entrance": "main",
+        "wheelchair": "yes"
+      },
+      "source": "https://www.openstreetmap.org/node/11971092619",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/12052381151",
+      "row": 1160,
+      "structure": "228670_907074",
+      "point": [
+        4197.32,
+        -932.23
+      ],
+      "wall_offset_ft": 2.18,
+      "tags": {
+        "entrance": "yes"
+      },
+      "source": "https://www.openstreetmap.org/node/12052381151",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/12054187020",
+      "row": 9234,
+      "structure": "225824_908325",
+      "point": [
+        -5098.81,
+        3017.27
+      ],
+      "wall_offset_ft": 0.0,
+      "tags": {
+        "entrance": "main"
+      },
+      "source": "https://www.openstreetmap.org/node/12054187020",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/12060554257",
+      "row": 8334,
+      "structure": "228581_907369",
+      "point": [
+        3948.93,
+        -134.88
+      ],
+      "wall_offset_ft": 2.76,
+      "tags": {
+        "entrance": "main"
+      },
+      "source": "https://www.openstreetmap.org/node/12060554257",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/12065651060",
+      "row": 9545,
+      "structure": "225919_907870",
+      "point": [
+        -4793.49,
+        1546.23
+      ],
+      "wall_offset_ft": 0.02,
+      "tags": {
+        "entrance": "yes"
+      },
+      "source": "https://www.openstreetmap.org/node/12065651060",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/12065715897",
+      "row": 8112,
+      "structure": "225921_908048",
+      "point": [
+        -4802.95,
+        2119.09
+      ],
+      "wall_offset_ft": 0.02,
+      "tags": {
+        "entrance": "yes"
+      },
+      "source": "https://www.openstreetmap.org/node/12065715897",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/12925051682",
+      "row": 7720,
+      "structure": "227626_907569",
+      "point": [
+        817.43,
+        463.15
+      ],
+      "wall_offset_ft": 3.12,
+      "tags": {
+        "access": "yes",
+        "door": "automatic",
+        "entrance": "main",
+        "wheelchair": "yes"
+      },
+      "source": "https://www.openstreetmap.org/node/12925051682",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    },
+    {
+      "id": "node/12925051683",
+      "row": 11326,
+      "structure": "227667_907528",
+      "point": [
+        905.2,
+        406.72
+      ],
+      "wall_offset_ft": 0.03,
+      "tags": {
+        "entrance": "main"
+      },
+      "source": "https://www.openstreetmap.org/node/12925051683",
+      "as_of": "2026-12-29T16:11:20Z",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "source_audit": {
+    "entrance_records_in_bbox": 43,
+    "mapped_window_records": 0,
+    "mapped_porch_records": 0,
+    "other_building_parts_not_used": 5,
+    "assessor_sketches": "Known public cards contain component/area plan sketches, not window/door elevations. No accessible town-wide sketch export; refused WebPro portal not retried.",
+    "town_gis": "Public Arlington structure schema has no window, door or porch component geometry. Town Hall doorway lines cover one photo-supported landmark, not town-wide homes."
+  },
+  "limits": [
+    "Entrance points are projected onto compatible native outer walls within 10 ft; this offset is not a survey correction.",
+    "A mapped entrance is not proof of door width/style or level unless tagged. Emergency/service entrances do not become main fronts.",
+    "No town-wide measured window survey or assessor-sketch geometry is claimed. Remaining layouts are style-informed illustration."
+  ]
+}
