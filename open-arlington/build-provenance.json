@@ -6,9 +6,12 @@
     "arlington-empty-city-records:../walk/bridge-profiles.json",
     "arlington-empty-city-records:../walk/paving-covers.json",
     "arlington-empty-city-records:../walk/river-basin.json",
+    "arlington/accuracy/floors.mjs",
+    "arlington/accuracy/roofs.mjs",
     "arlington/pilot/center/landmarks.mjs",
     "arlington/pilot/geometry.mjs",
     "arlington/pilot/profile.mjs",
+    "arlington/pipeline/public/data/roofs.json",
     "data/arlington/pilot/center/catalogue.json",
     "data/arlington/pilot/freeman/pilot.json",
     "journey/central/sidewalk.mjs",
@@ -143,5 +146,5 @@
     "medford/walk/src/views.mjs",
     "medford/walk/src/walls.mjs"
   ],
-  "sha256": "ee0a173666f2"
+  "sha256": "8102a2b6df1c"
 }
