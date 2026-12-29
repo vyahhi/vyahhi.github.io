@@ -1,0 +1,647 @@
+{
+  "schema": 1,
+  "title": "Arlington Center \u00b7 opening block",
+  "reviewed": "2026-12-28",
+  "license_scope": "Image-derived observations and appearance data only. Photos retain per-image licences; OSM geometry retains ODbL and USGS measurements retain source provenance.",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "method": "Reviewed open photographs bound to native GIS structures; existing Medford shell and storefront generators, with bounded landmark ornament and clipped illustrative roof planes.",
+  "limits": [
+    "Mixed source dates: 2009\u20132024; not a verification of current conditions.",
+    "No accepted fitted LiDAR gable for these five structures. Hip/gable slopes and landmark proportions are illustrative.",
+    "Original roofprints, source heights and assessor fields are unchanged. An OSM/LiDAR-supported projecting church tower is a separate component.",
+    "Only the observed principal landmark facades are curated. Hidden elevations and exact openings remain illustration.",
+    "The 2024 Town Hall photo lacks its lantern; its present restoration status is unverified."
+  ],
+  "counts": {
+    "buildings": 5,
+    "photos": 6,
+    "measured_roofs": 0,
+    "measured_components": 1
+  },
+  "start": {
+    "x": 2874.7,
+    "y": -96.8,
+    "heading": 100
+  },
+  "buildings": [
+    {
+      "pilot_key": "center",
+      "pilot_title": "Arlington Center photo pilot",
+      "structure": "228287_907379",
+      "name": "Mass Ave storefront row",
+      "photos": [
+        "mapillary-214411386876872"
+      ],
+      "observations": {
+        "finish": "brick",
+        "wall": "#f0d7c7",
+        "colour": "red brick",
+        "full_storeys": 1,
+        "roof_form": "flat",
+        "porch_tiers": 0,
+        "uniform_shopfront": true,
+        "accent": "#333c40",
+        "note": "The low red-brick storefront row between the bank and Central Street has one visible full storey and a continuous flat roof/parapet. The overlay suppresses seeded changes of masonry, roofline and awnings between invented sub-buildings. The GIS outline spans the 713\u2013715 and 705 assessor parcels; individual shop widths and current tenants are unverified."
+      },
+      "photo": "mapillary-214411386876872",
+      "address": "713-715 MASS AVE",
+      "parcel": "F_748966_2976962",
+      "row": 11475,
+      "point": [
+        2968.0,
+        -39.3
+      ],
+      "rings": [
+        [
+          [
+            30504,
+            -419,
+            30423,
+            -859,
+            29011,
+            -600,
+            28993,
+            -587,
+            28972,
+            -562,
+            28964,
+            -541,
+            28961,
+            -519,
+            28962,
+            -503,
+            29122,
+            36,
+            30262,
+            -173,
+            30226,
+            -368
+          ]
+        ]
+      ],
+      "height_ft": 16.4,
+      "height_source": "usgs-lidar-2021",
+      "measured_roof": null,
+      "view": [
+        2954.5,
+        -111.7,
+        11
+      ],
+      "assessor": {
+        "style": "Store",
+        "stories": 1.0,
+        "year": 1980
+      },
+      "photo_dates": [
+        "2019-12-15"
+      ]
+    },
+    {
+      "pilot_key": "center",
+      "pilot_title": "Arlington Center photo pilot",
+      "structure": "228249_907384",
+      "name": "Mass Ave / Central Street corner",
+      "photos": [
+        "mapillary-214411386876872"
+      ],
+      "observations": {
+        "finish": "brick",
+        "wall": "#ead5c9",
+        "colour": "red brick with pale trim",
+        "full_storeys": 2,
+        "roof_form": "flat",
+        "porch_tiers": 0,
+        "uniform_shopfront": true,
+        "accent": "#eee6d8",
+        "note": "The corner building immediately east of the church has red masonry, pale horizontal trim, upper windows and a flat roof. Two visible full storeys steer the existing renderer. Exact shopfronts and lettering remain the source OSM illustration, not a claim about current tenants."
+      },
+      "photo": "mapillary-214411386876872",
+      "address": "727-733 MASS AVE",
+      "parcel": "F_748855_2976979",
+      "row": 7728,
+      "point": [
+        2848.6,
+        -21.0
+      ],
+      "rings": [
+        [
+          [
+            28489,
+            51,
+            28760,
+            -12,
+            28685,
+            -460,
+            28589,
+            -526,
+            28255,
+            -467,
+            28200,
+            -407,
+            28302,
+            32,
+            28475,
+            -9
+          ]
+        ]
+      ],
+      "height_ft": 24.7,
+      "height_source": "usgs-lidar-2021",
+      "measured_roof": null,
+      "view": [
+        2835.9,
+        -89.6,
+        11
+      ],
+      "assessor": {
+        "style": "Office",
+        "stories": 2.0,
+        "year": 1910
+      },
+      "photo_dates": [
+        "2019-12-15"
+      ]
+    },
+    {
+      "pilot_key": "center",
+      "pilot_title": "Arlington Center photo pilot",
+      "structure": "228229_907407",
+      "name": "Historic church at 735 Mass Ave",
+      "photos": [
+        "commons-86500420",
+        "mapillary-214411386876872"
+      ],
+      "observations": {
+        "finish": "boards",
+        "wall": "#f1f0e6",
+        "colour": "white clapboard with blue doors and cupola",
+        "full_storeys": 1,
+        "roof_form": "gable",
+        "porch_tiers": 0,
+        "accent": "#2e659b",
+        "landmark": "church",
+        "front_normal": [
+          -0.176,
+          -0.984
+        ],
+        "note": "The 2020 photo shows white clapboard, a classical pediment, blue double doors, a tiered front tower and blue cupola. The older MassGIS roofprint omits the projecting front tower: a separate 2021 OSM outline and 146 cached USGS class-6 returns support a roughly 90.6-ft tower component. The native 46.8-ft nave height is retained. Roof slopes, tower tiers and exact facade dimensions remain photo-guided illustration. This is the historic building, not a claim about its current congregation."
+      },
+      "photo": "commons-86500420",
+      "address": "735 MASS AVE",
+      "parcel": "F_748785_2977032",
+      "row": 10026,
+      "point": [
+        2781.0,
+        27.5
+      ],
+      "rings": [
+        [
+          [
+            28175,
+            912,
+            27999,
+            -70,
+            27513,
+            17,
+            27605,
+            532,
+            27561,
+            540,
+            27583,
+            660,
+            27497,
+            676,
+            27559,
+            1022
+          ]
+        ]
+      ],
+      "height_ft": 46.8,
+      "height_source": "usgs-lidar-2021",
+      "measured_roof": null,
+      "view": [
+        2880,
+        -185,
+        322
+      ],
+      "assessor": {
+        "style": "Church/Syn.",
+        "stories": 1.0,
+        "year": 1900
+      },
+      "photo_dates": [
+        "2019-12-15",
+        "2020-01-27"
+      ],
+      "tower_component": {
+        "schema": 1,
+        "structure": "228229_907407",
+        "source_year": 2021,
+        "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/MA_CentralEastern_1_2021/",
+        "method": "Class-6 returns inside the OSM front projection; p99 minus the retained class-2 ground-ring median.",
+        "ground_navd88_ft": 60.8,
+        "height_ft": 90.61,
+        "roof_p95_height_ft": 82.58,
+        "max_height_ft": 90.64,
+        "points": 146,
+        "peak_support_points": 3,
+        "upper_points": 85,
+        "upper_return_center_xy": [
+          2783.89,
+          -16.73
+        ],
+        "footprint": {
+          "osm_way": 39561105,
+          "version": 7,
+          "timestamp": "2021-07-13T03:52:46Z",
+          "source_url": "https://www.openstreetmap.org/way/39561105",
+          "license": "ODbL-1.0",
+          "license_url": "https://www.openstreetmap.org/copyright",
+          "outline_xy": [
+            [
+              2759.28,
+              -5.07
+            ],
+            [
+              2768.39,
+              -7.3
+            ],
+            [
+              2765.42,
+              -20.86
+            ],
+            [
+              2796.26,
+              -27.48
+            ],
+            [
+              2799.52,
+              -13.33
+            ],
+            [
+              2806.79,
+              -14.9
+            ],
+            [
+              2825.13,
+              90.38
+            ],
+            [
+              2763.88,
+              100.85
+            ],
+            [
+              2757.23,
+              66.93
+            ],
+            [
+              2771.04,
+              65.46
+            ],
+            [
+              2759.28,
+              -5.07
+            ]
+          ],
+          "front_extension_xy": [
+            [
+              2765.42,
+              -20.86
+            ],
+            [
+              2796.26,
+              -27.48
+            ],
+            [
+              2799.52,
+              -13.33
+            ],
+            [
+              2768.39,
+              -7.3
+            ]
+          ],
+          "note": "OSM 2021 outline includes the projecting front tower omitted by the retained MassGIS roofprint. Only the front extension is added to the illustration; native source geometry is unchanged."
+        },
+        "cache_nodes": [
+          {
+            "key": "10-613-487-508",
+            "sha256": "7011372716d6f54b582c13d8b15bf3376b264fa6f8f243813b65a41c5d36c857"
+          },
+          {
+            "key": "4-9-7-7",
+            "sha256": "9b758096e76834708b215e59ccd50f67d1e3fee5951fed5a09ee935b4a34c206"
+          },
+          {
+            "key": "6-38-30-31",
+            "sha256": "16381e2a10205c704f68ddabe79a755b5d7b9ef4961fb88bf3ea3105199b0c94"
+          },
+          {
+            "key": "7-76-60-63",
+            "sha256": "c79c708e86d3bf0b6d12e8edbdb7a4c4d7ff04b7e09836250defb326a6ccee6c"
+          },
+          {
+            "key": "8-153-121-127",
+            "sha256": "12a8dd1502d793247f519ae6715dacd74d2b4a735be96cb194e83f4f13b0a126"
+          },
+          {
+            "key": "9-306-243-254",
+            "sha256": "77b0820617fad18be52a0212e4ae426f30c8a5bdba1d6fbadf856b3a1847a170"
+          }
+        ],
+        "ept_max_depth": 10,
+        "limits": [
+          "Sampled EPT ancestors through depth 10, not full-density data or independent survey accuracy.",
+          "Three near-peak returns support a narrow tower/cross; roof-part heights and exact ornament dimensions are not individually surveyed.",
+          "2021 LiDAR, 2021 OSM geometry and 2020 appearance may differ from current conditions.",
+          "Source building height remains the 46.8-ft nave estimate. The 90-ft tower is a separate component."
+        ]
+      }
+    },
+    {
+      "pilot_key": "center",
+      "pilot_title": "Arlington Center photo pilot",
+      "structure": "228278_907306",
+      "name": "Arlington Town Hall",
+      "public_address": "730 Massachusetts Avenue",
+      "photos": [
+        "commons-150394901",
+        "commons-6397093",
+        "commons-123064385"
+      ],
+      "observations": {
+        "finish": "block",
+        "wall": "#d6c6ad",
+        "colour": "buff sandstone",
+        "full_storeys": 2,
+        "roof_form": "hip",
+        "porch_tiers": 0,
+        "accent": "#493e34",
+        "landmark": "town-hall",
+        "front_normal": [
+          0.175,
+          0.985
+        ],
+        "note": "Buff stone, two principal levels, a shallow slate roof, balustraded cornice and three arched entrances facing Massachusetts Avenue. The July 2024 photograph shows the upper lantern removed; the complete tower from the 2009/2022 references is omitted. Roof planes, masonry joints and facade dimensions are photo-guided illustration, not a measured hip-roof fit."
+      },
+      "photo": "commons-150394901",
+      "address": "730 MASS AVE",
+      "parcel": "F_748996_2976694",
+      "row": 9542,
+      "point": [
+        2939.3,
+        -292.6
+      ],
+      "rings": [
+        [
+          [
+            29159,
+            -1962,
+            29930,
+            -2099,
+            29943,
+            -2025,
+            30221,
+            -2075,
+            30097,
+            -2766,
+            29831,
+            -2719,
+            29855,
+            -2584,
+            29728,
+            -2561,
+            29613,
+            -3208,
+            29753,
+            -3233,
+            29714,
+            -3454,
+            29667,
+            -3446,
+            29583,
+            -3919,
+            28866,
+            -3791,
+            28948,
+            -3333,
+            28897,
+            -3324,
+            28940,
+            -3086,
+            29089,
+            -3112,
+            29230,
+            -2320,
+            29103,
+            -2298,
+            29055,
+            -2566,
+            28796,
+            -2520,
+            28915,
+            -1852,
+            29170,
+            -1898
+          ]
+        ]
+      ],
+      "height_ft": 46.8,
+      "height_source": "usgs-lidar-2021",
+      "measured_roof": null,
+      "view": [
+        2950,
+        -125,
+        190
+      ],
+      "assessor": {
+        "style": "Govt. Bldg.",
+        "stories": 3.0,
+        "year": 1913
+      },
+      "photo_dates": [
+        "2009-04-01",
+        "2022-09-09",
+        "2024-07-16"
+      ]
+    },
+    {
+      "pilot_key": "center",
+      "pilot_title": "Arlington Center photo pilot",
+      "structure": "228382_907297",
+      "name": "Robbins Library",
+      "public_address": "700 Massachusetts Avenue",
+      "identity_evidence": {
+        "url": "https://www.openstreetmap.org/way/31495194",
+        "footprint_iou": 0.804,
+        "note": "The named OSM library footprint overlaps this MassGIS structure. Native assessor parcel address 680 MASS AVE is retained separately from the public library address 700 Massachusetts Avenue."
+      },
+      "photos": [
+        "commons-94261429"
+      ],
+      "observations": {
+        "finish": "block",
+        "wall": "#d6c5a4",
+        "colour": "buff sandstone with slate roof",
+        "full_storeys": 2,
+        "roof_form": "hip",
+        "porch_tiers": 0,
+        "accent": "#53615c",
+        "landmark": "library",
+        "front_normal": [
+          -0.976,
+          0.216
+        ],
+        "note": "The west-facing historic facade has three tall round-arched window bays on each side of a central pedimented entrance, two main window levels and a low slate hip roof. The overlay adds six observed arch bays, entrance and cornice while retaining the irregular source roofprint. Rear additions and exact openings are unverified."
+      },
+      "photo": "commons-94261429",
+      "address": "680 MASS AVE",
+      "parcel": "F_749297_2976623",
+      "row": 11116,
+      "point": [
+        3289.4,
+        -299.0
+      ],
+      "rings": [
+        [
+          [
+            32931,
+            -2484,
+            32985,
+            -2496,
+            32996,
+            -2447,
+            33578,
+            -2576,
+            33333,
+            -3683,
+            32850,
+            -3576,
+            32744,
+            -4053,
+            32311,
+            -3957,
+            32423,
+            -3450,
+            32210,
+            -3403,
+            32450,
+            -2318,
+            32944,
+            -2427
+          ]
+        ]
+      ],
+      "height_ft": 51.7,
+      "height_source": "usgs-lidar-2021",
+      "measured_roof": null,
+      "view": [
+        3120,
+        -300,
+        100
+      ],
+      "assessor": {
+        "style": "Library",
+        "stories": 3.0,
+        "year": 1893
+      },
+      "photo_dates": [
+        "2020-08-11"
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "commons-123064385",
+      "title": "File:Arlington Town Hall - Arlington, MA.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Arlington_Town_Hall_-_Arlington,_MA.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Arlington_Town_Hall_-_Arlington%2C_MA.jpg/1920px-Arlington_Town_Hall_-_Arlington%2C_MA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Arlington_Town_Hall_-_Arlington%2C_MA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "photos/commons-123064385.jpg",
+      "author": "Daderot",
+      "author_url": "https://commons.wikimedia.org/wiki/User:Daderot",
+      "captured": "2022-09-09",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Wikimedia-generated 1920px preview; no local image edits",
+      "sha256": "43d77106cbb730397b009e08a8fe1be2c496a4e8c32f7f60b5ef4ceb104f914f"
+    },
+    {
+      "id": "commons-86500420",
+      "title": "File:Greek Orthodox Church - Arlington, MA - DSC05865.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Greek_Orthodox_Church_-_Arlington,_MA_-_DSC05865.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Greek_Orthodox_Church_-_Arlington%2C_MA_-_DSC05865.jpg/1920px-Greek_Orthodox_Church_-_Arlington%2C_MA_-_DSC05865.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Greek_Orthodox_Church_-_Arlington%2C_MA_-_DSC05865.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "photos/commons-86500420.jpg",
+      "author": "Daderot",
+      "author_url": "https://commons.wikimedia.org/wiki/User:Daderot",
+      "captured": "2020-01-27",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Wikimedia-generated 1920px preview; no local image edits",
+      "sha256": "699109ed76bae0decca3aa750e8c06dae9af968b14214f1d7bdc296f9ffff4e3"
+    },
+    {
+      "id": "commons-94261429",
+      "title": "File:Robbins Library - Arlington, MA - DSC02731.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Robbins_Library_-_Arlington,_MA_-_DSC02731.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Robbins_Library_-_Arlington%2C_MA_-_DSC02731.jpg/1920px-Robbins_Library_-_Arlington%2C_MA_-_DSC02731.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Robbins_Library_-_Arlington%2C_MA_-_DSC02731.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "photos/commons-94261429.jpg",
+      "author": "Daderot",
+      "author_url": "https://commons.wikimedia.org/wiki/User:Daderot",
+      "captured": "2020-08-11",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Wikimedia-generated 1920px preview; no local image edits",
+      "sha256": "708997c16db673b2222790d58702abe291651e510571c8764223df0981569742"
+    },
+    {
+      "id": "commons-6397093",
+      "title": "File:Arlington MA Town Hall.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Arlington_MA_Town_Hall.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Arlington_MA_Town_Hall.jpg/1920px-Arlington_MA_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Arlington_MA_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "photos/commons-6397093.jpg",
+      "author": "Tim Pierce",
+      "author_url": "https://commons.wikimedia.org/wiki/User:Tim_Pierce",
+      "captured": "2009-04-01",
+      "license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Wikimedia-generated 1920px preview; no local image edits",
+      "sha256": "e25baf545e3fc9b27413af5fbf35b7ff381a4ed96144badef13952c8a08b0f85"
+    },
+    {
+      "id": "commons-150394901",
+      "title": "File:Arlington Town Hall without lantern - Arlington, MA.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Arlington_Town_Hall_without_lantern_-_Arlington,_MA.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Arlington_Town_Hall_without_lantern_-_Arlington%2C_MA.jpg/1920px-Arlington_Town_Hall_without_lantern_-_Arlington%2C_MA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Arlington_Town_Hall_without_lantern_-_Arlington%2C_MA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "photos/commons-150394901.jpg",
+      "author": "Daderot",
+      "author_url": "https://commons.wikimedia.org/wiki/User:Daderot",
+      "captured": "2024-07-16",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Wikimedia-generated 1920px preview; no local image edits",
+      "sha256": "0881e18be141aa8d6dc06289521812509af762009ca48b79b6b2a26dfc80b2a3"
+    },
+    {
+      "id": "mapillary-214411386876872",
+      "url": "https://www.mapillary.com/app/?pKey=214411386876872",
+      "file": "photos/mapillary-214411386876872.jpg",
+      "author": "martinlaird",
+      "author_url": "https://www.mapillary.com/app/user/martinlaird",
+      "captured": "2019-12-15",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "point": {
+        "lon": -71.155819,
+        "lat": 42.416201
+      },
+      "changes": "Mapillary-provided 2048px download; no local image edits",
+      "sha256": "2c3648fb9bfb652ff95c6939116185a764903b4ec7c61d4613f92d66c14abe70"
+    }
+  ]
+}

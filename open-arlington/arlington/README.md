@@ -2,7 +2,7 @@
 
 Snapshot: `arlington-2026-12-28`. See [`public/data/manifest.json`](../public/data/manifest.json) for actual source URLs, dates, byte counts and hashes. Native state archives and federal point-cloud responses remain in ignored local storage.
 
-Rendering in the current Medford fork: the [20-house Freeman Street pilot](freeman-pilot.md) uses seven dated, attributed 2019 Mapillary reference photos and two accepted 2021 LiDAR roof profiles. The other 1,002 retained profiles are not yet rendered in this fork. Outside the pilot, facade/roof forms remain upstream illustrations. Within it, exact windows, porch dimensions, compound roof details and hidden elevations remain illustrative. The measurement pipeline described below is separate from which profiles the current Walk draws.
+Rendering in the current Medford fork: the [20-house Freeman Street pilot](freeman-pilot.md) uses seven dated, attributed 2019 Mapillary reference photos and two accepted 2021 LiDAR roof profiles. The other 1,002 retained profiles are not yet rendered in this fork. The [Center appearance pass](center-pilot.md) additionally covers five structures near the unchanged opening point. It includes a separately attributed OSM/USGS church tower component omitted by the older MassGIS roofprint; no Center main roof is an accepted gable fit. Outside these pilots, facade/roof forms remain upstream illustrations. Within it, exact windows, porch dimensions, compound roof details and hidden elevations remain illustrative. The measurement pipeline described below is separate from which profiles the current Walk draws.
 
 ## Source choice
 

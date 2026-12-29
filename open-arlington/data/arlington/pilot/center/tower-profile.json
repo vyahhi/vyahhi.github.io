@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "structure": "228229_907407",
+  "source_year": 2021,
+  "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/MA_CentralEastern_1_2021/",
+  "method": "Class-6 returns inside the OSM front projection; p99 minus the retained class-2 ground-ring median.",
+  "ground_navd88_ft": 60.8,
+  "height_ft": 90.61,
+  "roof_p95_height_ft": 82.58,
+  "max_height_ft": 90.64,
+  "points": 146,
+  "peak_support_points": 3,
+  "upper_points": 85,
+  "upper_return_center_xy": [
+    2783.89,
+    -16.73
+  ],
+  "footprint": {
+    "osm_way": 39561105,
+    "version": 7,
+    "timestamp": "2021-07-13T03:52:46Z",
+    "source_url": "https://www.openstreetmap.org/way/39561105",
+    "license": "ODbL-1.0",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "outline_xy": [
+      [
+        2759.28,
+        -5.07
+      ],
+      [
+        2768.39,
+        -7.3
+      ],
+      [
+        2765.42,
+        -20.86
+      ],
+      [
+        2796.26,
+        -27.48
+      ],
+      [
+        2799.52,
+        -13.33
+      ],
+      [
+        2806.79,
+        -14.9
+      ],
+      [
+        2825.13,
+        90.38
+      ],
+      [
+        2763.88,
+        100.85
+      ],
+      [
+        2757.23,
+        66.93
+      ],
+      [
+        2771.04,
+        65.46
+      ],
+      [
+        2759.28,
+        -5.07
+      ]
+    ],
+    "front_extension_xy": [
+      [
+        2765.42,
+        -20.86
+      ],
+      [
+        2796.26,
+        -27.48
+      ],
+      [
+        2799.52,
+        -13.33
+      ],
+      [
+        2768.39,
+        -7.3
+      ]
+    ],
+    "note": "OSM 2021 outline includes the projecting front tower omitted by the retained MassGIS roofprint. Only the front extension is added to the illustration; native source geometry is unchanged."
+  },
+  "cache_nodes": [
+    {
+      "key": "10-613-487-508",
+      "sha256": "7011372716d6f54b582c13d8b15bf3376b264fa6f8f243813b65a41c5d36c857"
+    },
+    {
+      "key": "4-9-7-7",
+      "sha256": "9b758096e76834708b215e59ccd50f67d1e3fee5951fed5a09ee935b4a34c206"
+    },
+    {
+      "key": "6-38-30-31",
+      "sha256": "16381e2a10205c704f68ddabe79a755b5d7b9ef4961fb88bf3ea3105199b0c94"
+    },
+    {
+      "key": "7-76-60-63",
+      "sha256": "c79c708e86d3bf0b6d12e8edbdb7a4c4d7ff04b7e09836250defb326a6ccee6c"
+    },
+    {
+      "key": "8-153-121-127",
+      "sha256": "12a8dd1502d793247f519ae6715dacd74d2b4a735be96cb194e83f4f13b0a126"
+    },
+    {
+      "key": "9-306-243-254",
+      "sha256": "77b0820617fad18be52a0212e4ae426f30c8a5bdba1d6fbadf856b3a1847a170"
+    }
+  ],
+  "ept_max_depth": 10,
+  "limits": [
+    "Sampled EPT ancestors through depth 10, not full-density data or independent survey accuracy.",
+    "Three near-peak returns support a narrow tower/cross; roof-part heights and exact ornament dimensions are not individually surveyed.",
+    "2021 LiDAR, 2021 OSM geometry and 2020 appearance may differ from current conditions.",
+    "Source building height remains the 46.8-ft nave estimate. The 90-ft tower is a separate component."
+  ]
+}

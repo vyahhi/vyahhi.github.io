@@ -1,0 +1,10 @@
+Center image-derived observations and adapted appearance data: CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Photographs retain their individual licences in catalogue.json:
+Daderot / Wikimedia Commons: CC0 1.0.
+Tim Pierce / Wikimedia Commons: CC BY 3.0.
+martinlaird / Mapillary: CC BY-SA 4.0.
+Provider-generated resized downloads, no local image edits. Retain the per-photo credits, capture dates and changes.
+Church front-projection geometry: OpenStreetMap contributors, ODbL 1.0; https://www.openstreetmap.org/copyright. USGS sampled 2021 component heights retain their separate provenance.
+The derived appearance data is separate from the MIT application code and underlying GIS/LiDAR terms.
