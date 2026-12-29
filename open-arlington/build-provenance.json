@@ -16,6 +16,7 @@
     "arlington/pilot/geometry.mjs",
     "arlington/pilot/profile.mjs",
     "arlington/pipeline/public/data/roofs.json",
+    "arlington/streets/profile.mjs",
     "data/arlington/assessor/catalogue.json",
     "data/arlington/businesses/catalogue.json",
     "data/arlington/pilot/center/catalogue.json",
@@ -152,5 +153,5 @@
     "medford/walk/src/views.mjs",
     "medford/walk/src/walls.mjs"
   ],
-  "sha256": "d82f578ceba2"
+  "sha256": "4a1938fd3c23"
 }

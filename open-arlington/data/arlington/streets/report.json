@@ -1,0 +1,440 @@
+{
+  "schema": 1,
+  "sources": {
+    "Arlington_Roads": {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Roads/FeatureServer/0",
+      "fields": [
+        "OBJECTID",
+        "Name_Full",
+        "Name_Abbr",
+        "Class",
+        "Facility",
+        "Num_Lanes",
+        "Surface_Wd",
+        "ROW_Width",
+        "LT_Sidewalk",
+        "RT_Sidewalk",
+        "Med_Width",
+        "Operation",
+        "Muni_ID"
+      ],
+      "out_sr": 2249,
+      "retrieved": "2026-12-29T15:36:37.709938+00:00",
+      "sha256": "cbe56949d55590ca2d872a4ef2d7ebd3adda11f1da37e1ada9c76221d47191e5",
+      "last_edit": {
+        "lastEditDate": 1784641800813,
+        "schemaLastEditDate": 1784641800813,
+        "dataLastEditDate": 1784641800813
+      },
+      "copyright": ""
+    },
+    "Arlington_Street_Poles": {
+      "url": "https://services2.arcgis.com/s1Sh73K7qtP9JdrG/arcgis/rest/services/Arlington_Street_Poles/FeatureServer/0",
+      "fields": [
+        "OBJECTID",
+        "pole_id",
+        "pole_use",
+        "street",
+        "town",
+        "height",
+        "material",
+        "lt_type",
+        "lt_bulb",
+        "ped_signal",
+        "traffic_lt",
+        "is_utility"
+      ],
+      "out_sr": 2249,
+      "retrieved": "2026-12-29T15:36:42.313750+00:00",
+      "sha256": "3254900a45027cd2819d12fdb29690e8762cf672dda00355607c5317260e32de",
+      "last_edit": {
+        "lastEditDate": 1677265855359,
+        "schemaLastEditDate": 1677264793031,
+        "dataLastEditDate": 1677265855359
+      },
+      "copyright": ""
+    }
+  },
+  "counts": {
+    "no-confident-name-and-geometry-match": 1362,
+    "matched_ways": 683,
+    "accepted": 683,
+    "missing-or-implausible-width": 48,
+    "divided-carriageway-ambiguity": 13,
+    "centreline-width-conflicts-with-native-building": 5
+  },
+  "poles": {
+    "other-town": 1662,
+    "davit": 843,
+    "utility-bare": 2424,
+    "utility": 2907,
+    "signal-not-rendered-as-lamp": 200,
+    "decorative": 69,
+    "building-conflict-withheld": 25
+  },
+  "road_features": 2111,
+  "sidewalk_polygons": 1788,
+  "pole_features": 6243,
+  "invariants": {
+    "osm_graph_geometry_unchanged": true,
+    "native_buildings_unchanged": true,
+    "source_roofs_unchanged": true
+  },
+  "limits": [
+    "Widths and pole positions are dated inventory facts, not current field verification.",
+    "Road and sidewalk edges are derived from OSM centerlines, not surveyed polygons. ROW_Width is never pavement width.",
+    "Ambiguous, zero-width, divided-carriageway and building-conflicting road matches retain the OSM/default illustration.",
+    "Pole heights, arms, crossarms and decorative shapes remain illustrative. Wire connectivity is unavailable and is not generated for recorded poles.",
+    "Blank source copyright/licence fields remain blank; no named open-data licence is asserted for Town GIS facts. OSM-derived data retains ODbL."
+  ],
+  "building_fronts": {
+    "planned": 17968,
+    "address_street_matched": 10968,
+    "front_changed": 1507,
+    "previously_no_front": 202,
+    "photo_front_preserved": 25,
+    "roof_and_body_preserved": 17968
+  },
+  "front_examples": [
+    {
+      "row": 14783,
+      "structure": "224603_907343",
+      "address": "5 COREY LN",
+      "previous": 2,
+      "chosen": 1,
+      "address_street": "COREY LN",
+      "matched_street": "Corey Lane",
+      "wall": 1,
+      "setback_to_centerline_ft": 35.35,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        -9058.7,
+        -135.4,
+        260
+      ]
+    },
+    {
+      "row": 14253,
+      "structure": "225572_907565",
+      "address": "71 DOW AVE",
+      "previous": 2,
+      "chosen": 6,
+      "address_street": "DOW AVE",
+      "matched_street": "Dow Avenue",
+      "wall": 6,
+      "setback_to_centerline_ft": 38.1,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        -5880.6,
+        537.6,
+        308
+      ]
+    },
+    {
+      "row": 14514,
+      "structure": "226002_907960",
+      "address": "24 HILLSIDE AVE",
+      "previous": -1,
+      "chosen": 3,
+      "address_street": "HILLSIDE AVE",
+      "matched_street": "Hillside Avenue",
+      "wall": 3,
+      "setback_to_centerline_ft": 87.72,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        -4636.7,
+        1842.7,
+        78
+      ]
+    },
+    {
+      "row": 1515,
+      "structure": "226231_907536",
+      "address": "223 PARK AVE",
+      "previous": 7,
+      "chosen": 8,
+      "address_street": "PARK AVE",
+      "matched_street": "Park Avenue",
+      "wall": 8,
+      "setback_to_centerline_ft": 77.66,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        -3682.4,
+        519.4,
+        238
+      ]
+    },
+    {
+      "row": 14603,
+      "structure": "226199_909008",
+      "address": "658-660 SUMMER ST #658",
+      "previous": 5,
+      "chosen": 6,
+      "address_street": "SUMMER ST",
+      "matched_street": "Summer Street",
+      "wall": 6,
+      "setback_to_centerline_ft": 78.27,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        -3805,
+        5398.5,
+        213
+      ]
+    },
+    {
+      "row": 12077,
+      "structure": "226604_908586",
+      "address": "31 BLOSSOM ST",
+      "previous": 0,
+      "chosen": 3,
+      "address_street": "BLOSSOM ST",
+      "matched_street": "Blossom Street",
+      "wall": 3,
+      "setback_to_centerline_ft": 37.47,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        -2586.2,
+        3870.8,
+        42
+      ]
+    },
+    {
+      "row": 10455,
+      "structure": "227058_907476",
+      "address": "66 WALNUT ST",
+      "previous": 9,
+      "chosen": 1,
+      "address_street": "WALNUT ST",
+      "matched_street": "Walnut Street",
+      "wall": 1,
+      "setback_to_centerline_ft": 43.88,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        -1107.6,
+        330,
+        132
+      ]
+    },
+    {
+      "row": 11876,
+      "structure": "227348_907208",
+      "address": "167-169 GRAY ST #167",
+      "previous": 4,
+      "chosen": 0,
+      "address_street": "GRAY ST",
+      "matched_street": "Gray Street",
+      "wall": 0,
+      "setback_to_centerline_ft": 38.6,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        -162.3,
+        -643.2,
+        45
+      ]
+    },
+    {
+      "row": 14808,
+      "structure": "227657_906379",
+      "address": "31 BRUNSWICK RD",
+      "previous": 0,
+      "chosen": 6,
+      "address_street": "BRUNSWICK RD",
+      "matched_street": "Brunswick Road",
+      "wall": 6,
+      "setback_to_centerline_ft": 48.5,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        855.9,
+        -3390,
+        40
+      ]
+    },
+    {
+      "row": 3523,
+      "structure": "227625_908715",
+      "address": "15 CHRISTINE RD",
+      "previous": -1,
+      "chosen": 5,
+      "address_street": "CHRISTINE RD",
+      "matched_street": "Christine Road",
+      "wall": 5,
+      "setback_to_centerline_ft": 76.37,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        709.7,
+        4363.9,
+        114
+      ]
+    },
+    {
+      "row": 4309,
+      "structure": "227866_908524",
+      "address": "28 TWIN CIRCLE DR",
+      "previous": -1,
+      "chosen": 6,
+      "address_street": "TWIN CIR DR",
+      "matched_street": "Twin Circle Drive",
+      "wall": 6,
+      "setback_to_centerline_ft": 86.16,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        1695,
+        3736.8,
+        253
+      ]
+    },
+    {
+      "row": 8587,
+      "structure": "228179_907468",
+      "address": "13 MILL ST",
+      "previous": 1,
+      "chosen": 0,
+      "address_street": "MILL ST",
+      "matched_street": "Mill Street",
+      "wall": 0,
+      "setback_to_centerline_ft": 23.33,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        2567.1,
+        258,
+        99
+      ]
+    },
+    {
+      "row": 10519,
+      "structure": "228457_907393",
+      "address": "5 WATER ST",
+      "previous": 3,
+      "chosen": 0,
+      "address_street": "WATER ST",
+      "matched_street": "Water Street",
+      "wall": 0,
+      "setback_to_centerline_ft": 32.72,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        3470.1,
+        56.4,
+        105
+      ]
+    },
+    {
+      "row": 11910,
+      "structure": "228301_909243",
+      "address": "94 OLD MYSTIC ST",
+      "previous": -1,
+      "chosen": 7,
+      "address_street": "OLD MYSTIC ST",
+      "matched_street": "Old Mystic Street",
+      "wall": 7,
+      "setback_to_centerline_ft": 73.36,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        3101.1,
+        6052.3,
+        286
+      ]
+    },
+    {
+      "row": 2146,
+      "structure": "229082_905818",
+      "address": "2-4 DOROTHY RD",
+      "previous": 5,
+      "chosen": 9,
+      "address_street": "DOROTHY RD",
+      "matched_street": "Dorothy Road",
+      "wall": 9,
+      "setback_to_centerline_ft": 28.5,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        5556,
+        -5105,
+        164
+      ]
+    },
+    {
+      "row": 9782,
+      "structure": "229091_906532",
+      "address": "290 MASS AVE",
+      "previous": 6,
+      "chosen": 7,
+      "address_street": "MASS AVE",
+      "matched_street": "Massachusetts Avenue",
+      "wall": 7,
+      "setback_to_centerline_ft": 69.63,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        5682.8,
+        -2756.6,
+        224
+      ]
+    },
+    {
+      "row": 12315,
+      "structure": "229109_907541",
+      "address": "113 MEDFORD ST",
+      "previous": 2,
+      "chosen": 0,
+      "address_street": "MEDFORD ST",
+      "matched_street": "Medford Street",
+      "wall": 0,
+      "setback_to_centerline_ft": 38.69,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        5619,
+        534.4,
+        125
+      ]
+    },
+    {
+      "row": 1987,
+      "structure": "229270_906704",
+      "address": "47 TUFTS ST",
+      "previous": 4,
+      "chosen": 2,
+      "address_street": "TUFTS ST",
+      "matched_street": "Tufts Street",
+      "wall": 2,
+      "setback_to_centerline_ft": 33.62,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        6156.3,
+        -2209.1,
+        133
+      ]
+    },
+    {
+      "row": 9890,
+      "structure": "229435_907481",
+      "address": "175 PALMER ST #2",
+      "previous": 6,
+      "chosen": 2,
+      "address_street": "PALMER ST",
+      "matched_street": "Palmer Street",
+      "wall": 2,
+      "setback_to_centerline_ft": 25.29,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        6694.6,
+        327.5,
+        122
+      ]
+    },
+    {
+      "row": 15045,
+      "structure": "229718_906651",
+      "address": "93 BROADWAY",
+      "previous": 9,
+      "chosen": 0,
+      "address_street": "BROADWAY",
+      "matched_street": "Broadway",
+      "wall": 0,
+      "setback_to_centerline_ft": 37.68,
+      "basis": "Entrance side inferred from assessor address street and OSM centerline; exact door and porch positions are illustrative.",
+      "view": [
+        7575.2,
+        -2498.2,
+        33
+      ]
+    }
+  ]
+}

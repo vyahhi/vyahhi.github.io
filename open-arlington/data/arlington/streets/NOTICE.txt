@@ -1,0 +1,41 @@
+Arlington street-data pass
+
+Public factual road attributes and pole locations: Town of Arlington GIS,
+Arlington_Roads and Arlington_Street_Poles. Source service URLs, exact field
+allowlists, retrieval dates, last-edit timestamps and raw snapshot checksums are
+in report.json. Raw downloads remain outside the repository. No ownership,
+editor names, personal contacts or private address notes are included.
+
+Both Town layers have blank copyright fields and no named reuse licence stated
+in the captured layer metadata. Those blanks are not a CC0 or other licence
+grant. Public visibility is not represented as a blanket licence to all Town
+content. This derivative uses factual inventory attributes; source metadata and
+attribution are retained separately from the MIT application code.
+
+OSM geometry and derived street/sidewalk database: © OpenStreetMap contributors,
+ODbL 1.0: https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Road profile matching does not change OSM coordinates or graph topology. Town
+surface width is pavement width; ROW_Width is never drawn as pavement. Left and
+right widths are reversed when the source and OSM segment directions oppose.
+Ambiguous, divided-road, missing-width and building-conflicting matches are
+withheld. Original OSM tags remain alongside separately named Town attributes.
+
+Road/sidewalk edges and curb positions are derived, not surveyed. Recorded zero
+sidewalk width suppresses a generated side; separately mapped OSM sidewalks
+remain. Unmatched road sections retain an explicitly illustrative fallback.
+Sidewalk polygons are clipped away from road surfaces and native footprints.
+
+Pole locations and use/light types are dated Town inventory facts. They are not
+snapped to curbs or regularly spaced. Pole height units are not stated in the
+layer metadata, so model heights, arms, crossarms and decorative shapes remain
+illustrative. Bare utility poles have no invented lamp or glow. Wires are not
+generated for recorded poles because connectivity is unavailable. Signal poles
+are excluded from the lamp inventory. Conflicts with buildings are withheld.
+
+Entrance side is inferred from a main building's assessor address street and
+nearby OSM road geometry, with the existing planner as fallback. This does not
+establish exact door or porch position. Photo-supported fronts take precedence.
+Upper facade finish stays consistent within one native building; separate
+tenant accents and existing photo overrides are retained. Main body geometry,
+native footprints, source heights and the existing roof models are unchanged.
