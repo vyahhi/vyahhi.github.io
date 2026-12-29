@@ -1,6 +1,61 @@
 {
   "upstream": "https://github.com/natea/OpenMedford",
   "commit": "ea11a70fa5941bbb8d761645ad777114b2d0620e",
+  "upstreamUpdates": {
+    "checked": "2026-12-29",
+    "base": "ea11a70fa5941bbb8d761645ad777114b2d0620e",
+    "heads": {
+      "https://github.com/natea/OpenMedford": "83ef1323d3d88a0d2f5052c22392249a481e4173",
+      "https://github.com/burhanazeem/open-cambridge": "5d76e899d2633bc1afcd50dec83ba4e4e9c5b27e"
+    },
+    "backports": [
+      {
+        "repository": "natea/OpenMedford",
+        "commit": "db9f165eee696a5d537c6d2c3dfcbd1fa734b550",
+        "change": "Held-key movement along narrow sidewalks",
+        "paths": [
+          "medford/walk/src/movement.mjs"
+        ]
+      },
+      {
+        "repository": "natea/OpenMedford",
+        "commit": "0dc4ce5899f4325d9e253e73c6668d532170f345",
+        "change": "Oval pedestrian shoe soles",
+        "paths": [
+          "viewer/street-people.mjs"
+        ]
+      },
+      {
+        "repository": "natea/OpenMedford",
+        "commit": "70c48daf157d5888e281f40082714d220b0b21e2",
+        "change": "Bounded corner storefront floor adjustment",
+        "paths": [
+          "medford/walk/src/fronts.mjs"
+        ]
+      },
+      {
+        "repository": "natea/OpenMedford",
+        "commit": "cc09a22009b194cc3fcb47076edecdc312bb7a0d",
+        "change": "Compact phone controls, responsive menu and held view during distant jumps",
+        "paths": [
+          "medford/walk/src/ui.mjs",
+          "medford/walk/src/ground.mjs",
+          "medford/walk/src/ride-panel.mjs",
+          "medford/walk/index.html",
+          "medford/walk/walk.css"
+        ],
+        "compatibility": "Arlington's build adapter omits the absent sound control from the sheet."
+      },
+      {
+        "repository": "burhanazeem/open-cambridge",
+        "commit": "93d678136620abe0396bcd1e139a8b790adf452d",
+        "change": "Reuse consecutive upright terrain samples, adapted to existing synchronous details and lamp/tree generators",
+        "paths": [
+          "viewer/terrain.js"
+        ]
+      }
+    ]
+  },
   "entry": "medford/walk/src/app.mjs",
   "profile": {
     "registry": "cities/arlington.py",
@@ -172,5 +227,5 @@
     "medford/walk/src/views.mjs",
     "medford/walk/src/walls.mjs"
   ],
-  "sha256": "3e95cf8ee9e6"
+  "sha256": "002594cf660c"
 }

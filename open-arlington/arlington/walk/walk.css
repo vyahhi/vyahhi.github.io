@@ -183,7 +183,7 @@ body:has(#display[open]) #geoKey,body:has(#info:not([hidden])) #geoKey{display:n
   #nav button{min-width:37px;padding:8px}
   #toolbar{gap:4px}
 }
-@media (max-width:790px){
+@media (max-width:790px),(max-width:1000px) and (max-height:530px){
   .bar{flex-wrap:wrap;gap:8px}
   #searchbox{width:calc(100% - 110px);height:43px}
   #search{font-size:16px}
@@ -282,7 +282,7 @@ body:has(.board:not([hidden])) #info{left:362px}
 .board-foot{margin:0;padding:8px 14px;font-size:11px;color:var(--quiet);background:#f3ecd9;border-top:1px solid var(--edge)}
 .board-foot a{display:inline;padding:0;color:var(--pine);text-decoration:underline;border-radius:0}
 @media (max-width:1050px){.board{left:10px;top:68px}body:has(.board:not([hidden])) #info{left:350px}}
-@media (max-width:790px){
+@media (max-width:790px),(max-width:1000px) and (max-height:530px){
   .board{top:158px;left:10px;width:min(330px,calc(100% - 20px));max-height:calc(100dvh - 370px)}
   body:has(.board:not([hidden])) #info{left:10px}
   .board-head{padding:4px 12px 8px}
@@ -310,7 +310,7 @@ body:has(.reports:not([hidden])) #info{left:362px}
 .reports-meta[data-status=Closed]{--dot:#8a948f}
 .reports-link{display:block;width:max-content;margin:-8px 0 11px 68px;padding:0;font-size:12px;color:var(--pine);text-decoration:underline;border-radius:0}
 @media (max-width:1050px){body:has(.reports:not([hidden])) #info{left:350px}}
-@media (max-width:790px){body:has(.reports:not([hidden])) #info{left:10px}}
+@media (max-width:790px),(max-width:1000px) and (max-height:530px){body:has(.reports:not([hidden])) #info{left:10px}}
 /* --- end SeeClickFix reports --- */
 /* --- live vehicles (src/live.mjs): the Display switch's status line and the chip over the map --- */
 #live-label[title]{cursor:default}
@@ -323,7 +323,7 @@ body:has(.reports:not([hidden])) #info{left:362px}
 #liveChip::before{content:"";display:inline-block;width:8px;height:8px;margin-right:6px;border-radius:50%;background:#ffb84a;vertical-align:1px}
 body[data-mode=geometry] #liveChip{display:none}
 @media (max-width:1050px){#liveChip{left:12px;bottom:calc(var(--foot,24px) + 151px)}}
-@media (max-width:790px){#liveChip{left:11px;bottom:calc(var(--foot,24px) + 186px);max-width:min(240px,calc(100vw - 150px));font-size:11px;padding:5px 9px}}
+@media (max-width:790px),(max-width:1000px) and (max-height:530px){#liveChip{left:11px;bottom:calc(var(--foot,24px) + 186px);max-width:min(240px,calc(100vw - 150px));font-size:11px;padding:5px 9px}}
 @media (max-height:530px){#liveChip{bottom:calc(var(--foot,24px) + 110px)}}
 /* --- end live vehicles --- */
 /* --- ride along (src/ride-panel.mjs): the panel while the camera follows a live vehicle --- */
@@ -351,7 +351,7 @@ body[data-riding] #nav,body[data-riding] #junction,body[data-riding] #placeBar{d
 .board-ride:hover{background:var(--ink)}
 .ride-tools #ride-view:hover{background:#dceae3}
 @media (max-width:1050px){.ride{width:min(420px,calc(100vw - 300px))}}
-@media (max-width:790px){
+@media (max-width:790px),(max-width:1000px) and (max-height:530px){
   .ride{left:10px;right:10px;transform:none;width:auto;bottom:calc(var(--foot,24px) + 8px)}
   .ride-head{padding:7px 12px 8px}
   .ride-title{font-size:18px}
@@ -368,3 +368,147 @@ body[data-riding] #nav,body[data-riding] #junction,body[data-riding] #placeBar{d
 @media (prefers-reduced-motion:reduce){#cover{transition:none}}
 /* [gauntlet feel r3] The last frame, held over the view while the other drawing is built. */
 #hold{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+/* --- phones: every control inside the width, touch-sized targets, and Display as a sheet that no longer
+   depends on where its button wraps to. Desktop rules above are untouched. --- */
+@keyframes sheet{from{opacity:0;transform:translateY(14px)}}
+.menuIcon,#sheetHead,#sheetTools,#sheetMove,.foot-short,.foot-more,.ride-brief,#ride-more{display:none}
+@media (max-width:790px),(max-width:1000px) and (max-height:530px){
+  .bar{left:max(10px,env(safe-area-inset-left));right:max(10px,env(safe-area-inset-right))}
+  #searchbox,#views>summary,#display>summary,#lightBar label{height:46px}
+  #sfx{width:46px;height:46px}
+  /* 16px: iOS zooms the whole page when a smaller field or menu takes focus */
+  #search,#lightBar select,#displayPanel select{font-size:16px}
+  #lightBar select{padding-block:0;height:100%}
+  #camView button,#style button{min-height:38px;font-size:12px;position:relative}
+  #nextTurn,#nextPlace{min-height:38px;position:relative}
+  #camView button::after,#style button::after,#nextTurn::after,#nextPlace::after{content:"";position:absolute;inset:-4px 0}
+  #displayPanel{position:fixed;top:auto;left:auto;right:max(10px,env(safe-area-inset-right));bottom:calc(var(--foot,24px) + 8px);
+    width:min(360px,calc(100vw - 20px));max-height:calc(100dvh - var(--foot,24px) - 188px);padding:14px 16px;
+    overscroll-behavior:contain;animation:sheet .22s cubic-bezier(.16,1,.3,1)}
+  #displayPanel label{min-height:44px;padding:4px 2px}
+  #displayPanel input[type=checkbox]{width:20px;height:20px;flex:none}
+  #displayPanel button,.legend summary,#placeList button,#turns button,#turnPlan button{min-height:44px}
+  #displayPanel select{min-height:36px}
+  #placeBar{top:118px;right:max(10px,env(safe-area-inset-right))}
+  body:has(#notice:not([hidden])) #placeBar,body:has(#display[open]) #placeBar{visibility:hidden}
+  #info .close{right:4px;top:4px;min-width:44px;min-height:44px}
+  #info h2{margin-right:36px}
+  .board-tools button{height:44px}
+  .board-filters button{min-height:40px}
+  #map{left:max(11px,env(safe-area-inset-left))}
+  #junction{right:max(10px,env(safe-area-inset-right))}
+  .foot{font-size:10.5px}
+  .foot button{position:relative}
+  .foot button::after{content:"";position:absolute;inset:-12px -10px}
+}
+/* Departures and reports on a phone: the rows get the room, and the source note folds to one line. */
+@media (max-width:790px),(max-width:1000px) and (max-height:530px){
+  .board{max-height:calc(100dvh - var(--foot,24px) - 232px)}
+  .board-head{padding:2px 12px 7px}
+  .board-caption{margin-top:0}
+  .board-tools strong{letter-spacing:1px}
+  .reports-tools{padding:4px 12px}
+  .reports-tools label,.reports-new{min-height:36px}
+  .reports-new{display:inline-flex}
+  .board-foot{display:flex;flex-wrap:wrap;align-items:center;padding:0 12px;flex:none}
+  .foot-short{display:block;flex:1;min-width:0}
+  .foot-more{display:inline-flex;min-height:44px;padding:0 0 0 12px;font-size:12px;color:var(--pine);text-decoration:underline}
+  .foot-more:hover{background:none}
+  .foot-full{display:none;padding-bottom:9px}
+  .board-foot.open .foot-full{display:block}
+  .reports-row strong{padding-right:86px}
+  .reports-link{position:absolute;right:12px;top:0;margin:0;padding:10px 0 12px 8px}
+}
+/* Ride along on a phone: a bar with the route, the live status, the next stop and Get off. A tap opens the rest. */
+@media (max-width:790px),(max-width:1000px) and (max-height:530px){
+  .ride-head{position:relative;padding:8px 34px 8px 12px;min-width:0}
+  #ride-more{display:block;position:absolute;inset:0;width:100%;border-radius:0}
+  #ride-more:hover{background:none}
+  #ride-more:active{transform:none}
+  #ride-more::after{content:"";position:absolute;right:14px;top:50%;width:9px;height:9px;border:solid #ffdc8f;border-width:2px 0 0 2px;transform:rotate(45deg)}
+  .ride.open #ride-more::after{transform:translateY(-6px) rotate(225deg)}
+  .ride:not(.open){display:grid;grid-template-columns:minmax(0,1fr) auto;background:#12474f}
+  .ride:not(.open) :is(.ride-kicker,.ride-meta,.ride-stops,.ride-note,#ride-view){display:none}
+  .ride:not(.open) .ride-title{font-size:17px;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ride:not(.open) .ride-brief{display:block;font-size:11.5px;line-height:1.4;color:#dbe9e6}
+  .ride-brief span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ride:not(.open) .ride-tools{align-items:center;padding:8px 10px 8px 0}
+}
+@media (max-width:540px),(max-width:1000px) and (max-height:530px){
+  /* One row: search, Places and the menu. Everything else is in the menu's sheet (ui.mjs wireSheet). */
+  .bar{flex-wrap:nowrap}
+  #searchbox{flex:1 1 0;width:auto;min-width:0}
+  #searchbox .back{min-width:42px;min-height:44px;margin:-3px 0}
+  #results{right:auto;width:calc(100vw - 20px)}
+  #views{position:static}
+  #destinations{max-height:calc(100dvh - var(--foot,24px) - 72px)}
+  #toolbar{width:auto;flex:none}
+  #display>summary{width:46px;padding:0}
+  .menuIcon{display:block}
+  .menuName{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  #displayPanel{max-height:calc(100dvh - var(--foot,24px) - 80px);gap:6px}
+  #sheetHead{display:flex;align-items:center;justify-content:space-between;margin:-6px -8px 0 0}
+  #sheetHead strong{font:21px Georgia,serif}
+  #sheetClose{width:44px;padding:0;font-size:22px;line-height:1}
+  #sheetTools{display:flex;flex-wrap:wrap;gap:8px}
+  #sheetTools>*{box-shadow:none;border:1px solid var(--edge)}
+  #camView,#style{flex:1 1 100%;padding:3px}
+  #camView button,#style button{flex:1 1 0;font-size:14px;min-height:44px}
+  #sheetTools #lightBar{flex:1 1 0;padding:0}
+  #lightBar label{width:100%;height:46px;padding:0 2px 0 12px}
+  #sheetTools #lightBar select{flex:1;height:44px;margin:0;border:0;background-color:transparent}
+  #sfx{flex:none;width:52px;height:48px}
+  #sheetMove{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:4px}
+  #sheetMove button{justify-content:flex-start;gap:9px;font-size:17px;border:1px solid var(--edge);touch-action:none;user-select:none;-webkit-user-select:none}
+  #sheetMove button::after{content:attr(aria-label);font-size:13px;white-space:normal;text-align:left;line-height:1.2}
+  #placeBar,#notice,#info,.board{top:64px}
+  #info,.board{width:auto;right:max(10px,env(safe-area-inset-right))}
+  #info{max-height:calc(100dvh - var(--foot,24px) - 250px)}
+  .board{max-height:min(68dvh,calc(100dvh - var(--foot,24px) - 132px))}
+  body:has(.board:not([hidden])) :is(#map,#liveChip,#placeBar){visibility:hidden}
+  /* The walk bar and Turn share the bottom row; the round map stands on it. */
+  #nav{left:max(8px,env(safe-area-inset-left));transform:none}
+  #nav button,#nav #walk,#nav #bike{min-height:44px;padding-inline:12px}
+  #nav #faster{min-width:46px;padding-inline:6px;font-size:14px}
+  .paceWord{display:none}
+  #junction{bottom:calc(var(--foot,24px) + 8px)}
+  #nextTurn{min-height:44px}
+  #nextTurn::after{content:none}
+}
+@media (max-width:360px){
+  .placesName{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  #views>summary{width:46px;padding:0}
+  #nav button,#nav #walk,#nav #bike{padding-inline:9px}
+  .board-tools strong{letter-spacing:.3px}
+  .board-tools button{width:40px}
+  .reports-tools{font-size:11.5px;letter-spacing:-.1px}
+  .reports-new{padding-inline:8px}
+  .reports-row small{font-size:11.5px}
+  .foot-short{font-size:10.5px}
+}
+/* A phone held sideways: the board sits under the header row and runs down to the footer. */
+@media (max-width:1000px) and (max-height:530px){
+  .board{top:64px;max-height:calc(100dvh - var(--foot,24px) - 72px);z-index:7}
+}
+/* phones held sideways and narrow windows: one row that fits, where Display used to run off the right edge */
+@media (min-width:791px) and (max-width:1000px) and (min-height:531px){
+  .bar{flex-wrap:wrap}
+  #searchbox{width:auto;flex:1 1 0;min-width:120px}
+  #searchbox .backName{display:none}
+  #toolbar{margin-left:auto}
+  #style button,#camView button{padding-inline:7px}
+  #lightBar label{padding-left:9px}
+  #lightBar select{padding:14px 26px 14px 5px;background-position:right 8px center}
+  #display>summary{padding:0 12px}
+  #display>summary:after{display:none}
+}
+/* A phone held sideways gets the phone layout too: one header row, the menu sheet, and a short bottom row. */
+@media (max-width:1000px) and (max-height:530px){
+  #displayPanel{max-height:calc(100dvh - var(--foot,24px) - 26px)}
+  #info,.board{width:min(330px,calc(100% - 20px));right:auto}
+  #info{max-height:calc(100dvh - var(--foot,24px) - 140px)}
+  #map{bottom:calc(var(--foot,24px) + 68px)}
+  #liveChip{bottom:calc(var(--foot,24px) + 160px)}
+  body:has(#info:not([hidden])) :is(#map,#liveChip){visibility:hidden}
+}
+@media (prefers-reduced-motion:reduce){#displayPanel{animation:none}}
