@@ -2,6 +2,8 @@
 
 Snapshot: `arlington-2026-12-28`. See [`public/data/manifest.json`](../public/data/manifest.json) for actual source URLs, dates, byte counts and hashes. Native state archives and federal point-cloud responses remain in ignored local storage.
 
+Rendering in the current Medford fork: the [20-house Freeman Street pilot](freeman-pilot.md) uses seven dated, attributed 2019 Mapillary reference photos and two accepted 2021 LiDAR roof profiles. The other 1,002 retained profiles are not yet rendered in this fork. Outside the pilot, facade/roof forms remain upstream illustrations. Within it, exact windows, porch dimensions, compound roof details and hidden elevations remain illustrative. The measurement pipeline described below is separate from which profiles the current Walk draws.
+
 ## Source choice
 
 The initial research found 18,500 town structure records, with a probable roof-elevation interpretation for `TopHeight − BaseElev`. A 24-location comparison supported elevation in feet. The first release used state/federal data. The current release incorporates the public municipal building and tree layers following the owner's explicit instruction to use them. Original source metadata, dates and attribution are retained; a blank source license field is not converted into a named license grant.

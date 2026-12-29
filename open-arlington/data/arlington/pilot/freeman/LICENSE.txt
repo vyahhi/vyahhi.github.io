@@ -1,0 +1,8 @@
+Freeman Street photo observations and adapted appearance data: CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Original photographs: martinlaird for Mapillary, captured 2019-12-18.
+Original photographs are unchanged; observations and approximate render colours are adaptations.
+Every image has a source URL and checksum in pilot.json. Preserve attribution and share-alike for these image-derived assets.
+
+USGS LiDAR-derived profiles and municipal/MassGIS source records retain their separate source provenance and terms. This licence does not relicense source GIS or the MIT application code.

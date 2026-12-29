@@ -1,0 +1,1249 @@
+{
+  "schema": 1,
+  "title": "Freeman Street \u00b7 20-house pilot",
+  "reviewed": "2026-12-28",
+  "photo_date": "2019-12-18",
+  "method": "Manual visual review of original Mapillary photos against source parcel/structure positions and ordered street frontages. Broad colours are approximate visual categories, not calibrated paint samples. Two full storeys excludes roof/attic space. Hidden elevations and precise window/porch dimensions are not established.",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "limits": [
+    "2019 appearance, not verified current conditions.",
+    "Main roof fits are 2021 LiDAR estimates, not an independent survey.",
+    "Photo gables without accepted fits retain illustrative pitch and dimensions.",
+    "Window placement, porch widths/depths, rear elevations and unmodelled dormers remain illustration.",
+    "GIS roofprints and source heights are unchanged.",
+    "Condominium assessor storey fields describe units and are not treated as whole-building floor counts."
+  ],
+  "counts": {
+    "houses": 20,
+    "photos": 7,
+    "measured_roofs": 2
+  },
+  "street_paths": [
+    [
+      6478.2,
+      -4039.9,
+      6465.1,
+      -4022.5,
+      6286.3,
+      -3831.8,
+      6094.9,
+      -3638.6,
+      6078.8,
+      -3622.9,
+      6055.3,
+      -3595.6,
+      6037.0,
+      -3577.7,
+      5775.8,
+      -3297.1,
+      5755.9,
+      -3276.3,
+      5745.8,
+      -3265.7
+    ]
+  ],
+  "houses": [
+    {
+      "number": 19,
+      "address": "19 FREEMAN ST",
+      "parcel": "F_752356_2973209",
+      "structure": "229315_906234",
+      "row": 9643,
+      "point": [
+        6342.0,
+        -3796.3
+      ],
+      "rings": [
+        [
+          [
+            63626,
+            -37665,
+            63765,
+            -37809,
+            63685,
+            -37886,
+            63707,
+            -37910,
+            63359,
+            -38247,
+            63334,
+            -38222,
+            63281,
+            -38274,
+            63107,
+            -38094,
+            63159,
+            -38043,
+            63133,
+            -38016,
+            63490,
+            -37671,
+            63553,
+            -37736
+          ]
+        ]
+      ],
+      "view": [
+        6294.6,
+        -3840.7,
+        47
+      ],
+      "height_ft": 33.8,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Multi-Garden",
+        "stories": 0,
+        "year": 1915
+      },
+      "photo": "809256796633939",
+      "observations": {
+        "finish": "boards",
+        "wall": "#e5e1d6",
+        "colour": "warm white",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": 2,
+        "note": "Right foreground: pale horizontal siding, white stacked front porch and a brick side chimney; dormer/compound roof details remain unmodelled."
+      },
+      "measured_roof": null
+    },
+    {
+      "number": 23,
+      "address": "23-25 FREEMAN ST",
+      "parcel": "F_752311_2973254",
+      "structure": "229303_906245",
+      "row": 10625,
+      "point": [
+        6304.3,
+        -3760.5
+      ],
+      "rings": [
+        [
+          [
+            63342,
+            -37507,
+            62947,
+            -37904,
+            62744,
+            -37702,
+            63139,
+            -37306
+          ]
+        ]
+      ],
+      "view": [
+        6259.6,
+        -3804.8,
+        45
+      ],
+      "height_ft": 33.2,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Multi-Garden",
+        "stories": 0,
+        "year": 1915
+      },
+      "photo": "809256796633939",
+      "observations": {
+        "finish": "stucco",
+        "wall": "#d4c59d",
+        "colour": "sand yellow",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": 0,
+        "note": "Right, beyond 19: broad smooth pale-yellow front and enclosed front rooms. No open porch is asserted."
+      },
+      "measured_roof": null
+    },
+    {
+      "number": 26,
+      "address": "26 FREEMAN ST",
+      "parcel": "F_752193_2973161",
+      "structure": "229271_906223",
+      "row": 775,
+      "point": [
+        6201.4,
+        -3831.7
+      ],
+      "rings": [
+        [
+          [
+            62204,
+            -38399,
+            62098,
+            -38500,
+            62058,
+            -38459,
+            61920,
+            -38592,
+            61724,
+            -38388,
+            62076,
+            -38050,
+            62283,
+            -38266,
+            62175,
+            -38369
+          ]
+        ]
+      ],
+      "view": [
+        6244.2,
+        -3789.3,
+        225
+      ],
+      "height_ft": 38.6,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Multi-Garden",
+        "stories": 0,
+        "year": 1915
+      },
+      "photo": "809256796633939",
+      "observations": {
+        "finish": "boards",
+        "wall": "#b0a396",
+        "colour": "taupe",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": null,
+        "note": "Left foreground: taupe horizontal siding, cream trim and a dormer. Porch enclosure and dimensions are unresolved; no porch override."
+      },
+      "measured_roof": null
+    },
+    {
+      "number": 27,
+      "address": "27-29 FREEMAN ST",
+      "parcel": "F_752269_2973299",
+      "structure": "229288_906261",
+      "row": 756,
+      "point": [
+        6257.7,
+        -3704.9
+      ],
+      "rings": [
+        [
+          [
+            62883,
+            -36999,
+            62458,
+            -37414,
+            62293,
+            -37245,
+            62356,
+            -37185,
+            62271,
+            -37098,
+            62634,
+            -36744
+          ]
+        ]
+      ],
+      "view": [
+        6208.7,
+        -3753.5,
+        45
+      ],
+      "height_ft": 35.3,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Multi-Garden",
+        "stories": 0,
+        "year": 1919
+      },
+      "photo": "2622395258065702",
+      "observations": {
+        "finish": "stucco",
+        "wall": "#d8c89e",
+        "colour": "buff",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": 0,
+        "note": "Right foreground before Orvis Road: buff smooth walls and a gabled/dormered roof. The Tudor-style building beyond Orvis is excluded."
+      },
+      "measured_roof": null
+    },
+    {
+      "number": 30,
+      "address": "30 FREEMAN ST",
+      "parcel": "F_752159_2973196",
+      "structure": "229258_906236",
+      "row": 3506,
+      "point": [
+        6157.3,
+        -3791.6
+      ],
+      "rings": [
+        [
+          [
+            61852,
+            -37831,
+            61481,
+            -38193,
+            61293,
+            -38001,
+            61664,
+            -37639
+          ]
+        ]
+      ],
+      "view": [
+        6202.3,
+        -3747.0,
+        225
+      ],
+      "height_ft": 33.0,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Old Style",
+        "stories": 0,
+        "year": 1914
+      },
+      "photo": "809256796633939",
+      "observations": {
+        "finish": "boards",
+        "wall": "#e7e6dd",
+        "colour": "off-white",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": null,
+        "note": "Left, between 26 and the blue house: pale siding and front gable. Porch enclosure remains unresolved."
+      },
+      "measured_roof": null
+    },
+    {
+      "number": 32,
+      "address": "32 FREEMAN ST #32",
+      "parcel": "F_752124_2973232",
+      "structure": "229247_906246",
+      "row": 11332,
+      "point": [
+        6122.9,
+        -3756.0
+      ],
+      "rings": [
+        [
+          [
+            61538,
+            -37467,
+            61139,
+            -37854,
+            61113,
+            -37828,
+            61060,
+            -37879,
+            60929,
+            -37743,
+            60969,
+            -37703,
+            60920,
+            -37652,
+            61331,
+            -37254
+          ]
+        ]
+      ],
+      "view": [
+        6167.5,
+        -3711.8,
+        225
+      ],
+      "height_ft": 31.8,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Condo Conv",
+        "stories": 1.0,
+        "year": 1920
+      },
+      "photo": "475345423740602",
+      "observations": {
+        "finish": "boards",
+        "wall": "#526b80",
+        "colour": "slate blue",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": null,
+        "note": "Left foreground, south of Orvis: blue horizontal siding and light trim. Front porch is partly outside the frame; dimensions are not inferred."
+      },
+      "measured_roof": null
+    },
+    {
+      "number": 61,
+      "address": "61 FREEMAN ST",
+      "parcel": "F_751993_2973553",
+      "structure": "229206_906340",
+      "row": 3074,
+      "point": [
+        5985.9,
+        -3450.0
+      ],
+      "rings": [
+        [
+          [
+            60139,
+            -34407,
+            59760,
+            -34777,
+            59580,
+            -34592,
+            59958,
+            -34223
+          ]
+        ]
+      ],
+      "view": [
+        5949.6,
+        -3483.8,
+        47
+      ],
+      "height_ft": 32.5,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Multi-Garden",
+        "stories": 0,
+        "year": 1916
+      },
+      "photo": "394858361554604",
+      "observations": {
+        "finish": "boards",
+        "wall": "#e4e4dc",
+        "colour": "off-white",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": null,
+        "note": "Right edge at the start of the northern group: light horizontal siding. The accepted 2021 LiDAR fit determines the main roof; porch detail is partly outside the frame."
+      },
+      "measured_roof": {
+        "kind": "lidar-fitted-gable",
+        "origin": [
+          5985.93,
+          -3449.96
+        ],
+        "normal": [
+          -0.698154,
+          0.715947
+        ],
+        "ridge": -2.89,
+        "left": 0.6903,
+        "right": 0.7652,
+        "rise_ft": 12.08,
+        "fit_p90_ft": 0.33,
+        "held_out_p90_ft": 0.38,
+        "points": 1011,
+        "source_year": 2021
+      }
+    },
+    {
+      "number": 62,
+      "address": "62 FREEMAN ST",
+      "parcel": "F_751903_2973463",
+      "structure": "229181_906317",
+      "row": 6819,
+      "point": [
+        5903.4,
+        -3526.1
+      ],
+      "rings": [
+        [
+          [
+            59350,
+            -35150,
+            58949,
+            -35538,
+            58880,
+            -35468,
+            58845,
+            -35502,
+            58719,
+            -35373,
+            59155,
+            -34950
+          ]
+        ]
+      ],
+      "view": [
+        5949.2,
+        -3483.4,
+        227
+      ],
+      "height_ft": 33.4,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Multi-Garden",
+        "stories": 0,
+        "year": 1920
+      },
+      "photo": "394858361554604",
+      "observations": {
+        "finish": "boards",
+        "wall": "#beb7aa",
+        "colour": "taupe grey",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": 2,
+        "note": "First complete house on the left: horizontal taupe-grey siding, front gable and stacked open porch."
+      },
+      "measured_roof": null
+    },
+    {
+      "number": 63,
+      "address": "63 FREEMAN ST",
+      "parcel": "F_751964_2973584",
+      "structure": "229197_906350",
+      "row": 9228,
+      "point": [
+        5958.8,
+        -3417.1
+      ],
+      "rings": [
+        [
+          [
+            59853,
+            -34095,
+            59523,
+            -34440,
+            59322,
+            -34246,
+            59652,
+            -33902
+          ]
+        ]
+      ],
+      "view": [
+        5920.6,
+        -3452.7,
+        47
+      ],
+      "height_ft": 33.0,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Multi-Garden",
+        "stories": 0,
+        "year": 1916
+      },
+      "photo": "394858361554604",
+      "observations": {
+        "finish": "boards",
+        "wall": "#c2b8a0",
+        "colour": "beige",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": 2,
+        "note": "First complete house on the right: beige horizontal siding, white trim and an open stacked porch. The main roof uses its accepted LiDAR fit."
+      },
+      "measured_roof": {
+        "kind": "lidar-fitted-gable",
+        "origin": [
+          5958.76,
+          -3417.09
+        ],
+        "normal": [
+          0.721804,
+          -0.692097
+        ],
+        "ridge": 2.41,
+        "left": 0.773,
+        "right": 0.6637,
+        "rise_ft": 12.65,
+        "fit_p90_ft": 0.71,
+        "held_out_p90_ft": 0.73,
+        "points": 1043,
+        "source_year": 2021
+      }
+    },
+    {
+      "number": 64,
+      "address": "64 FREEMAN ST",
+      "parcel": "F_751874_2973493",
+      "structure": "229172_906327",
+      "row": 12497,
+      "point": [
+        5875.1,
+        -3494.1
+      ],
+      "rings": [
+        [
+          [
+            59061,
+            -34827,
+            58816,
+            -35078,
+            58793,
+            -35056,
+            58649,
+            -35203,
+            58598,
+            -35152,
+            58561,
+            -35189,
+            58434,
+            -35064,
+            58859,
+            -34629
+          ]
+        ]
+      ],
+      "view": [
+        5920.1,
+        -3452.2,
+        227
+      ],
+      "height_ft": 32.4,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Multi-Garden",
+        "stories": 0,
+        "year": 1920
+      },
+      "photo": "394858361554604",
+      "observations": {
+        "finish": "boards",
+        "wall": "#e3e1d5",
+        "colour": "off-white",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": 2,
+        "note": "Second house on the left: light siding and light stacked porch beneath a front gable."
+      },
+      "measured_roof": null
+    },
+    {
+      "number": 65,
+      "address": "65 FREEMAN ST #1",
+      "parcel": "F_751935_2973614",
+      "structure": "229188_906359",
+      "row": 3206,
+      "point": [
+        5926.1,
+        -3387.7
+      ],
+      "rings": [
+        [
+          [
+            59538,
+            -33800,
+            59182,
+            -34153,
+            58984,
+            -33954,
+            59381,
+            -33560,
+            59463,
+            -33642,
+            59421,
+            -33683
+          ]
+        ]
+      ],
+      "view": [
+        5890.8,
+        -3420.6,
+        47
+      ],
+      "height_ft": 32.1,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Condo Conv",
+        "stories": 0.0,
+        "year": 1916
+      },
+      "photo": "307930810792104",
+      "observations": {
+        "finish": "boards",
+        "wall": "#deded5",
+        "colour": "light grey",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": null,
+        "note": "Right, after 63: pale siding and a front gable; the upper front enclosure is not resolved well enough for an open-porch override."
+      },
+      "measured_roof": null
+    },
+    {
+      "number": 66,
+      "address": "66 FREEMAN ST #1",
+      "parcel": "F_751845_2973524",
+      "structure": "229162_906336",
+      "row": 613,
+      "point": [
+        5841.8,
+        -3465.5
+      ],
+      "rings": [
+        [
+          [
+            58400,
+            -34916,
+            58349,
+            -34965,
+            58129,
+            -34739,
+            58559,
+            -34323,
+            58721,
+            -34490,
+            58673,
+            -34537,
+            58706,
+            -34571,
+            58376,
+            -34892
+          ]
+        ]
+      ],
+      "view": [
+        5890.4,
+        -3420.2,
+        227
+      ],
+      "height_ft": 31.9,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Condo Conv",
+        "stories": 1.0,
+        "year": 1920
+      },
+      "photo": "307930810792104",
+      "observations": {
+        "finish": "boards",
+        "wall": "#c6c3bf",
+        "colour": "light grey",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": 2,
+        "note": "Left foreground: light-grey horizontal siding, white trim, front gable and stacked porch rails."
+      },
+      "measured_roof": null
+    },
+    {
+      "number": 67,
+      "address": "67 FREEMAN ST",
+      "parcel": "F_751905_2973645",
+      "structure": "229179_906369",
+      "row": 388,
+      "point": [
+        5896.2,
+        -3356.8
+      ],
+      "rings": [
+        [
+          [
+            59125,
+            -33284,
+            59249,
+            -33419,
+            59205,
+            -33460,
+            59245,
+            -33503,
+            58875,
+            -33845,
+            58679,
+            -33634,
+            59046,
+            -33294,
+            59077,
+            -33328
+          ]
+        ]
+      ],
+      "view": [
+        5861.5,
+        -3389.1,
+        47
+      ],
+      "height_ft": 32.0,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Multi-Garden",
+        "stories": 0,
+        "year": 1925
+      },
+      "photo": "368444861274860",
+      "observations": {
+        "finish": "boards",
+        "wall": "#dddcd0",
+        "colour": "warm white",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": null,
+        "note": "Right, beyond 65: light horizontal siding and front gable; porch enclosure remains uncertain."
+      },
+      "measured_roof": null
+    },
+    {
+      "number": 68,
+      "address": "68 FREEMAN ST",
+      "parcel": "F_751816_2973554",
+      "structure": "229153_906345",
+      "row": 2184,
+      "point": [
+        5813.7,
+        -3432.3
+      ],
+      "rings": [
+        [
+          [
+            58410,
+            -34257,
+            58068,
+            -34593,
+            58006,
+            -34531,
+            57967,
+            -34569,
+            57852,
+            -34452,
+            57890,
+            -34415,
+            57864,
+            -34389,
+            58208,
+            -34051
+          ]
+        ]
+      ],
+      "view": [
+        5860.8,
+        -3388.4,
+        227
+      ],
+      "height_ft": 32.4,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Multi-Garden",
+        "stories": 0,
+        "year": 1925
+      },
+      "photo": "307930810792104",
+      "observations": {
+        "finish": "boards",
+        "wall": "#d4d8cf",
+        "colour": "pale grey green",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": 2,
+        "note": "Left after 66: pale horizontal siding and stacked light-painted porch below a front gable."
+      },
+      "measured_roof": null
+    },
+    {
+      "number": 69,
+      "address": "69 FREEMAN ST",
+      "parcel": "F_751876_2973676",
+      "structure": "229169_906378",
+      "row": 12148,
+      "point": [
+        5866.5,
+        -3326.3
+      ],
+      "rings": [
+        [
+          [
+            58943,
+            -33201,
+            58581,
+            -33536,
+            58387,
+            -33326,
+            58749,
+            -32991
+          ]
+        ]
+      ],
+      "view": [
+        5832.5,
+        -3358.0,
+        47
+      ],
+      "height_ft": 32.6,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Multi-Garden",
+        "stories": 0,
+        "year": 1925
+      },
+      "photo": "368444861274860",
+      "observations": {
+        "finish": "boards",
+        "wall": "#d0d1c5",
+        "colour": "pale grey",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": 2,
+        "note": "Right side of the upper group: pale siding, light trim and stacked porch railings. Exact openings are not measured."
+      },
+      "measured_roof": null
+    },
+    {
+      "number": 70,
+      "address": "70 FREEMAN ST",
+      "parcel": "F_751785_2973586",
+      "structure": "229144_906354",
+      "row": 7636,
+      "point": [
+        5782.7,
+        -3403.6
+      ],
+      "rings": [
+        [
+          [
+            58112,
+            -33951,
+            57735,
+            -34319,
+            57541,
+            -34120,
+            57919,
+            -33752
+          ]
+        ]
+      ],
+      "view": [
+        5832.1,
+        -3357.6,
+        227
+      ],
+      "height_ft": 32.9,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Multi-Garden",
+        "stories": 0,
+        "year": 1925
+      },
+      "photo": "368444861274860",
+      "observations": {
+        "finish": "boards",
+        "wall": "#c9c1a8",
+        "colour": "beige",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": null,
+        "note": "Left foreground in the upper block: warm beige siding, light trim and front gable; upper porch/enclosure not classified."
+      },
+      "measured_roof": null
+    },
+    {
+      "number": 71,
+      "address": "71 FREEMAN ST",
+      "parcel": "F_751847_2973707",
+      "structure": "229162_906388",
+      "row": 13950,
+      "point": [
+        5840.9,
+        -3290.0
+      ],
+      "rings": [
+        [
+          [
+            58532,
+            -32629,
+            58708,
+            -32809,
+            58311,
+            -33197,
+            58110,
+            -32990,
+            58444,
+            -32663,
+            58470,
+            -32690
+          ]
+        ]
+      ],
+      "view": [
+        5802.5,
+        -3325.8,
+        47
+      ],
+      "height_ft": 32.3,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Multi-Garden",
+        "stories": 0,
+        "year": 1925
+      },
+      "photo": "5357803757627694",
+      "observations": {
+        "finish": "boards",
+        "wall": "#d0cec0",
+        "colour": "grey beige",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": 2,
+        "note": "Right side approaching Elmhurst: light siding and stacked light-painted porch rails; partly occluded by the foreground house and tree."
+      },
+      "measured_roof": null
+    },
+    {
+      "number": 72,
+      "address": "72 FREEMAN ST",
+      "parcel": "F_751755_2973617",
+      "structure": "229136_906364",
+      "row": 13768,
+      "point": [
+        5755.3,
+        -3371.1
+      ],
+      "rings": [
+        [
+          [
+            57878,
+            -33587,
+            57483,
+            -33989,
+            57429,
+            -33935,
+            57380,
+            -33985,
+            57228,
+            -33835,
+            57671,
+            -33384
+          ]
+        ]
+      ],
+      "view": [
+        5803.2,
+        -3326.5,
+        227
+      ],
+      "height_ft": 32.5,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Multi-Garden",
+        "stories": 0,
+        "year": 1925
+      },
+      "photo": "368444861274860",
+      "observations": {
+        "finish": "boards",
+        "wall": "#d6d9cc",
+        "colour": "pale green grey",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": null,
+        "note": "Left beyond 70: pale horizontal siding and front gable; colour has lower confidence at this distance, and porch enclosure is unresolved."
+      },
+      "measured_roof": null
+    },
+    {
+      "number": 73,
+      "address": "73 FREEMAN ST",
+      "parcel": "F_751818_2973738",
+      "structure": "229152_906397",
+      "row": 9762,
+      "point": [
+        5807.1,
+        -3263.9
+      ],
+      "rings": [
+        [
+          [
+            58239,
+            -32351,
+            58359,
+            -32482,
+            58308,
+            -32529,
+            58352,
+            -32577,
+            57985,
+            -32913,
+            57791,
+            -32700,
+            58159,
+            -32364,
+            58189,
+            -32397
+          ]
+        ]
+      ],
+      "view": [
+        5774.2,
+        -3295.4,
+        46
+      ],
+      "height_ft": 32.2,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Multi-Garden",
+        "stories": 0,
+        "year": 1925
+      },
+      "photo": "5357803757627694",
+      "observations": {
+        "finish": "boards",
+        "wall": "#c5c7b9",
+        "colour": "grey green",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": 2,
+        "note": "Right foreground near Elmhurst: pale lower siding, darker shingled gable and light stacked porch. The two-tone gable is documented but not separately painted in this pilot."
+      },
+      "measured_roof": null
+    },
+    {
+      "number": 74,
+      "address": "74 FREEMAN ST",
+      "parcel": "F_751728_2973647",
+      "structure": "229124_906371",
+      "row": 7608,
+      "point": [
+        5719.1,
+        -3351.7
+      ],
+      "rings": [
+        [
+          [
+            57402,
+            -33119,
+            57577,
+            -33308,
+            57130,
+            -33724,
+            57100,
+            -33690,
+            56908,
+            -33868,
+            56761,
+            -33710,
+            56931,
+            -33552,
+            56988,
+            -33613,
+            57058,
+            -33548,
+            57001,
+            -33487,
+            57133,
+            -33363,
+            57104,
+            -33332,
+            57244,
+            -33203,
+            57276,
+            -33237
+          ]
+        ]
+      ],
+      "view": [
+        5776.7,
+        -3298.1,
+        227
+      ],
+      "height_ft": 32.4,
+      "height_source": "usgs-lidar-2021",
+      "assessor": {
+        "style": "Multi-Garden",
+        "stories": 0,
+        "year": 1925
+      },
+      "photo": "5357803757627694",
+      "observations": {
+        "finish": "boards",
+        "wall": "#e1d9bc",
+        "colour": "pale yellow",
+        "roof_form": "gable",
+        "full_storeys": 2,
+        "porch_tiers": null,
+        "note": "Left edge approaching Elmhurst: light-yellow siding and pitched roof, partly clipped by the frame. Only broad appearance is used; porch and window layout remain unresolved."
+      },
+      "measured_roof": null
+    }
+  ],
+  "photos": [
+    {
+      "id": "394858361554604",
+      "url": "https://www.mapillary.com/app/?pKey=394858361554604",
+      "lat": 42.406939,
+      "lon": -71.145297,
+      "author": "martinlaird",
+      "author_url": "https://www.mapillary.com/app/user/martinlaird",
+      "captured": "2019-12-18",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "file": "photos/394858361554604.jpg",
+      "sha256": "2b094da17181423ee3a6500037924794c96c635a846307b66638e972af8fb000"
+    },
+    {
+      "id": "307930810792104",
+      "url": "https://www.mapillary.com/app/?pKey=307930810792104",
+      "lat": 42.407048,
+      "lon": -71.145444,
+      "author": "martinlaird",
+      "author_url": "https://www.mapillary.com/app/user/martinlaird",
+      "captured": "2019-12-18",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "file": "photos/307930810792104.jpg",
+      "sha256": "498da6512afab3ef04608a6dfb8d7090d2f4a3002d992d74d69ef005f7f67663"
+    },
+    {
+      "id": "368444861274860",
+      "url": "https://www.mapillary.com/app/?pKey=368444861274860",
+      "lat": 42.407199,
+      "lon": -71.145649,
+      "author": "martinlaird",
+      "author_url": "https://www.mapillary.com/app/user/martinlaird",
+      "captured": "2019-12-18",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "file": "photos/368444861274860.jpg",
+      "sha256": "6d1c79ba3bee176bfd27d84dbc9559faf2d8653f0b32ad0f7bcbce2a5a7576df"
+    },
+    {
+      "id": "5357803757627694",
+      "url": "https://www.mapillary.com/app/?pKey=5357803757627694",
+      "lat": 42.407359,
+      "lon": -71.145858,
+      "author": "martinlaird",
+      "author_url": "https://www.mapillary.com/app/user/martinlaird",
+      "captured": "2019-12-18",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "file": "photos/5357803757627694.jpg",
+      "sha256": "3d814c42ac50abc6b218b2be6a10a7e2619bbeec2338ed1f85de0b92cf54189c"
+    },
+    {
+      "id": "475345423740602",
+      "url": "https://www.mapillary.com/app/?pKey=475345423740602",
+      "lat": 42.406291,
+      "lon": -71.144456,
+      "author": "martinlaird",
+      "author_url": "https://www.mapillary.com/app/user/martinlaird",
+      "captured": "2019-12-18",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "file": "photos/475345423740602.jpg",
+      "sha256": "ff407d8acadff771af7ff990c44d8fe5159a2824c22a1f6edf877696cb708da7"
+    },
+    {
+      "id": "2622395258065702",
+      "url": "https://www.mapillary.com/app/?pKey=2622395258065702",
+      "lat": 42.40616,
+      "lon": -71.144285,
+      "author": "martinlaird",
+      "author_url": "https://www.mapillary.com/app/user/martinlaird",
+      "captured": "2019-12-18",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "file": "photos/2622395258065702.jpg",
+      "sha256": "1768e2c75e038f5dd93bf93e595591dc3453b70bba2077b4e0dfa29eda485d40"
+    },
+    {
+      "id": "809256796633939",
+      "url": "https://www.mapillary.com/app/?pKey=809256796633939",
+      "lat": 42.405992,
+      "lon": -71.144056,
+      "author": "martinlaird",
+      "author_url": "https://www.mapillary.com/app/user/martinlaird",
+      "captured": "2019-12-18",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "file": "photos/809256796633939.jpg",
+      "sha256": "e1162808062280d8b424bd95105f5c7e088ec9a3968156ff40d3144d8fa380d1"
+    }
+  ]
+}
