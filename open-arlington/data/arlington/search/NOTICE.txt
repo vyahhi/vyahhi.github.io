@@ -1,4 +1,8 @@
 Public-place names, aliases and geometry: © OpenStreetMap contributors, ODbL 1.0.
 https://www.openstreetmap.org/copyright
 Per-record source links and snapshot dates are in places.json.
+Verified supplemental places: Overture Maps Foundation / Foursquare, CDLA Permissive 2.0 / Apache 2.0; per-contribution licences retained.
+The combined search database is an ODbL derivative. This does not relicense individual source contributions.
+Licences and Foursquare NOTICE: ../businesses/LICENSE.txt, ../businesses/CDLA-PERMISSIVE-2.0.txt, ../businesses/APACHE-2.0.txt, ../businesses/FOURSQUARE-NOTICE.txt.
+Open Arlington filters and normalizes these source records and adds operator-verified facts and search aliases; no logos or photos copied.
 Search points and parcel associations are navigation aids, not surveyed entrances.

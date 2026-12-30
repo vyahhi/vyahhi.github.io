@@ -1,5 +1,7 @@
 {
   "source_sha256": "df6ead7894ed84e5cd58d3a725bb223a40b55eed13531680ed50eaa418e819f8",
+  "verified_sha256": "3572d3b7b8822187f680e77c908122a7edb96de9201aa09a4868dae55e7ad3fb",
+  "overture_sha256": "f3a076770ef2faf3373d78bad49eaf166f34645732565e776b0d712965b5aa04",
   "places": [
     {
       "id": "way/39011963",
@@ -1724,6 +1726,63 @@
         "url": "https://www.openstreetmap.org/node/12050588627",
         "license": "ODbL-1.0",
         "snapshot": "2026-12-29T13:52:10Z"
+      }
+    },
+    {
+      "id": "overture/354ef3e0-3a99-401f-be10-cf28e68cfd8f",
+      "name": "Russian School of Mathematics (RSM)",
+      "aliases": [
+        "Russian School of Mathematics",
+        "Russian School of Mathematics Arlington",
+        "Russian School of Math",
+        "Russian School of Math Arlington",
+        "Russian Math School",
+        "Russian Math Arlington",
+        "RSM",
+        "RSM Arlington"
+      ],
+      "category": "tutoring_service",
+      "xy": [
+        2584.27,
+        687.3
+      ],
+      "address": "50 Mill Street",
+      "parcel": "F_748278_2977764",
+      "source": {
+        "provider": "Overture",
+        "id": "354ef3e0-3a99-401f-be10-cf28e68cfd8f",
+        "url": "https://explore.overturemaps.org/?gers=354ef3e0-3a99-401f-be10-cf28e68cfd8f",
+        "release": "2026-12-16.0",
+        "version": 1,
+        "name": "Russian School Of Mathematics (RSM)",
+        "confidence": 0.77,
+        "taxonomy": "education",
+        "licenses": [
+          "Apache-2.0",
+          "CDLA-Permissive-2.0"
+        ],
+        "contributions": [
+          {
+            "dataset": "Foursquare",
+            "license": "Apache-2.0",
+            "updated": "2026-11-16T00:00:00.000"
+          },
+          {
+            "dataset": "Overture",
+            "license": "CDLA-Permissive-2.0",
+            "updated": "2026-12-11T15:27:28Z"
+          }
+        ],
+        "verification": {
+          "provider": "Official operator",
+          "url": "https://www.mathschool.com/locations/arlington",
+          "checked": "2026-12-30",
+          "fields": [
+            "name",
+            "address"
+          ],
+          "note": "The official Arlington campus page confirms the branch name and 50 Mill Street address. Search aliases are navigation aids. The cached Overture location has confidence 0.77; this explicit verified exception does not lower the general import threshold. It identifies a tenant, not the whole parcel or an observed entrance."
+        }
       }
     },
     {
