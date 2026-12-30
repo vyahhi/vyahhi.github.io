@@ -2,11 +2,11 @@
   "upstream": "https://github.com/natea/OpenMedford",
   "commit": "ea11a70fa5941bbb8d761645ad777114b2d0620e",
   "upstreamUpdates": {
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "base": "ea11a70fa5941bbb8d761645ad777114b2d0620e",
     "heads": {
-      "https://github.com/natea/OpenMedford": "83ef1323d3d88a0d2f5052c22392249a481e4173",
-      "https://github.com/burhanazeem/open-cambridge": "5d76e899d2633bc1afcd50dec83ba4e4e9c5b27e"
+      "https://github.com/natea/OpenMedford": "c8ad45446bdabdddcd02847b42dde37935f385d6",
+      "https://github.com/burhanazeem/open-cambridge": "fa545284024f9805472c8c5ccb6302deb9bda17e"
     },
     "backports": [
       {
@@ -53,6 +53,48 @@
         "paths": [
           "viewer/terrain.js"
         ]
+      },
+      {
+        "repository": "burhanazeem/open-cambridge",
+        "commit": "3c7d26893093fdb8ea00b455e9b03e819f037b23",
+        "change": "Indexed wall containment without nearest-edge distance work; preserve existing collision movement",
+        "paths": [
+          "viewer/point-index.mjs",
+          "viewer/roam.mjs"
+        ],
+        "compatibility": "Only the collision-index and containment optimization; camera/route fitting and new navigation modes are not imported."
+      },
+      {
+        "repository": "natea/OpenMedford",
+        "commit": "16fa114dae8c7ca0bf7a00817a9236c78a644f9a",
+        "change": "Bound illustrative pedestrian arrivals by physical sidewalk length; expose read-only trajectory diagnostics",
+        "paths": [
+          "medford/walk/src/life.mjs",
+          "medford/walk/src/life-streets.mjs"
+        ],
+        "compatibility": "Capacity rule extracted as a pure helper. No avatar casting, remote models or cast cache is added."
+      },
+      {
+        "repository": "natea/OpenMedford",
+        "commit": "179100f4887f7b1011ee49935317c01b9c277209",
+        "change": "Smooth offset pedestrian direction across mapped centerline bends",
+        "paths": [
+          "medford/walk/src/life.mjs",
+          "medford/walk/src/life-streets.mjs"
+        ],
+        "compatibility": "Nearby-chord calculation only, extracted for geometry regression tests; existing simple people retained."
+      }
+    ],
+    "localFixes": [
+      {
+        "change": "Blend same-side pedestrian reversals at walls and traffic-lane edges; reset the direction-relative offset before blending",
+        "paths": [
+          "medford/walk/src/life.mjs"
+        ],
+        "validation": [
+          "arlington/tests/e2e/street-life.spec.js"
+        ],
+        "note": "Arlington follow-up found while exercising the upstream turn changes, not an upstream commit."
       }
     ]
   },
@@ -230,5 +272,5 @@
     "medford/walk/src/views.mjs",
     "medford/walk/src/walls.mjs"
   ],
-  "sha256": "1ae1121e1738"
+  "sha256": "d0bd39b79c89"
 }
