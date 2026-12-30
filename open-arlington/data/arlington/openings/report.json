@@ -8,18 +8,22 @@
     "recorded_porch_budgets": 97,
     "porch_area_constrained": 44,
     "photo_overrides_preserved": 25,
-    "body_and_roofs_preserved": 17964
+    "body_and_roofs_preserved": 17964,
+    "historic_styles_used": 371,
+    "historic_family_changes": 166
   },
   "families": {
-    "cape": 1352,
-    "colonial": 3469,
-    "ranch": 1102,
-    "conventional": 1294,
-    "modern": 128,
-    "apartment": 90,
-    "victorian": 515,
-    "tudor": 201,
-    "federal": 4
+    "cape": 1349,
+    "colonial": 3484,
+    "ranch": 1101,
+    "conventional": 1253,
+    "modern": 129,
+    "apartment": 74,
+    "victorian": 489,
+    "tudor": 199,
+    "italianate": 46,
+    "greek": 28,
+    "federal": 3
   },
   "mapped_buildings": [
     {
@@ -290,15 +294,55 @@
       ]
     },
     {
-      "row": 13952,
-      "structure": "227681_907293",
-      "address": "35 BAILEY RD",
-      "family": "federal",
+      "row": 8880,
+      "structure": "225812_908894",
+      "address": "160 WESTMINSTER AVE",
+      "family": "italianate",
       "porch": null,
       "view": [
-        1028.9,
-        -363.9,
-        314
+        -5079.7,
+        4961,
+        241
+      ]
+    },
+    {
+      "row": 9908,
+      "structure": "226086_907399",
+      "address": "178 OAKLAND AVE",
+      "family": "greek",
+      "porch": {
+        "width": 17,
+        "depth": 6.5,
+        "steps_run_ft": 7.3999999999999995,
+        "clearance_ft": 22.307513209186233,
+        "recorded_area_sqft": null,
+        "drawn_area_sqft": 110.5,
+        "basis": "Illustrative porch dimensions constrained by wall and sidewalk clearance"
+      },
+      "view": [
+        -4296.1,
+        56.6,
+        131
+      ]
+    },
+    {
+      "row": 10679,
+      "structure": "226900_907989",
+      "address": "1122 MASS AVE",
+      "family": "federal",
+      "porch": {
+        "width": 17,
+        "depth": 6.5,
+        "steps_run_ft": 7.3999999999999995,
+        "clearance_ft": 36.632067434541284,
+        "recorded_area_sqft": null,
+        "drawn_area_sqft": 110.5,
+        "basis": "Illustrative porch dimensions constrained by wall and sidewalk clearance"
+      },
+      "view": [
+        -1527,
+        2011.4,
+        221
       ]
     }
   ],
@@ -311,7 +355,7 @@
     "town_gis": "Public Arlington structure schema has no window, door or porch component geometry. Town Hall doorway lines cover one photo-supported landmark, not town-wide homes."
   },
   "limits": [
-    "No measured town-wide window count, dimensions or placement is available. Families and trim are illustration informed by whole-building assessor style.",
+    "No measured town-wide window count, dimensions or placement is available. Families and trim are illustration informed by whole-building assessor style or matched MHC historical style.",
     "Only explicitly mapped, unambiguously matched entrances are located from OSM. Photo-supported buildings and commercial shop layouts take precedence.",
     "OFP is an aggregate area budget. Front porch position, proportions, tiers and steps remain inferred; no assessor sketch geometry has been imported.",
     "Source footprint, body/floor geometry, heights and main roofs are unchanged."

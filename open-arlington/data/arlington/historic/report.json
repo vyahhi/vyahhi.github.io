@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "styles_used": 371,
+  "family_changes": 166,
+  "examples": [
+    {
+      "row": 6720,
+      "structure": "225385_908039",
+      "address": "1 PERTH RD",
+      "family": "colonial",
+      "porch": {
+        "width": 15.126201514433703,
+        "depth": 6.5,
+        "steps_run_ft": 7.3999999999999995,
+        "clearance_ft": 22.05529868469148,
+        "recorded_area_sqft": null,
+        "drawn_area_sqft": 98.32,
+        "basis": "Illustrative porch dimensions constrained by wall and sidewalk clearance"
+      },
+      "view": [
+        -6523.9,
+        2188.8,
+        208
+      ],
+      "previous_family": "victorian",
+      "mhc_id": "ARL.426",
+      "style": "Colonial Revival"
+    },
+    {
+      "row": 8880,
+      "structure": "225812_908894",
+      "address": "160 WESTMINSTER AVE",
+      "family": "italianate",
+      "porch": null,
+      "view": [
+        -5079.7,
+        4961,
+        241
+      ],
+      "previous_family": "victorian",
+      "mhc_id": "ARL.153",
+      "style": "Italianate"
+    },
+    {
+      "row": 2651,
+      "structure": "225993_907519",
+      "address": "103 CLAREMONT AVE",
+      "family": "victorian",
+      "porch": {
+        "width": 14.169126625106804,
+        "depth": 6.5,
+        "steps_run_ft": 2.65,
+        "clearance_ft": 42.74995266867369,
+        "recorded_area_sqft": null,
+        "drawn_area_sqft": 92.1,
+        "basis": "Illustrative porch dimensions constrained by wall and sidewalk clearance"
+      },
+      "view": [
+        -4473.9,
+        459.4,
+        239
+      ],
+      "previous_family": "conventional",
+      "mhc_id": "ARL.285",
+      "style": "Stick Style"
+    },
+    {
+      "row": 9908,
+      "structure": "226086_907399",
+      "address": "178 OAKLAND AVE",
+      "family": "greek",
+      "porch": {
+        "width": 17,
+        "depth": 6.5,
+        "steps_run_ft": 7.3999999999999995,
+        "clearance_ft": 22.307513209186233,
+        "recorded_area_sqft": null,
+        "drawn_area_sqft": 110.5,
+        "basis": "Illustrative porch dimensions constrained by wall and sidewalk clearance"
+      },
+      "view": [
+        -4296.1,
+        56.6,
+        131
+      ],
+      "previous_family": "colonial",
+      "mhc_id": "ARL.407",
+      "style": "Greek Revival"
+    },
+    {
+      "row": 10679,
+      "structure": "226900_907989",
+      "address": "1122 MASS AVE",
+      "family": "federal",
+      "porch": {
+        "width": 17,
+        "depth": 6.5,
+        "steps_run_ft": 7.3999999999999995,
+        "clearance_ft": 36.632067434541284,
+        "recorded_area_sqft": null,
+        "drawn_area_sqft": 110.5,
+        "basis": "Illustrative porch dimensions constrained by wall and sidewalk clearance"
+      },
+      "view": [
+        -1527,
+        2011.4,
+        221
+      ],
+      "previous_family": "victorian",
+      "mhc_id": "ARL.619",
+      "style": "Federal"
+    },
+    {
+      "row": 8641,
+      "structure": "227890_906421",
+      "address": "221 PLEASANT ST",
+      "family": "modern",
+      "porch": {
+        "width": 17,
+        "depth": 6.5,
+        "steps_run_ft": 7.3999999999999995,
+        "clearance_ft": 53.27463160545123,
+        "recorded_area_sqft": null,
+        "drawn_area_sqft": 110.5,
+        "basis": "Illustrative porch dimensions constrained by wall and sidewalk clearance"
+      },
+      "view": [
+        1747.2,
+        -3250.6,
+        305
+      ],
+      "previous_family": "ranch",
+      "mhc_id": "ARL.1246",
+      "style": "International Style"
+    }
+  ],
+  "note": "Only illustrative window/door families change; historical styles are not current facade measurements."
+}

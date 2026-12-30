@@ -79,6 +79,7 @@
     "arlington/assessor/profile.mjs",
     "arlington/businesses/profile.mjs",
     "arlington/environment/profile.mjs",
+    "arlington/historic/profile.mjs",
     "arlington/inspector-layout.mjs",
     "arlington/openings/profile.mjs",
     "arlington/pilot/center/landmarks.mjs",
@@ -91,6 +92,7 @@
     "arlington/streets/profile.mjs",
     "data/arlington/assessor/catalogue.json",
     "data/arlington/businesses/catalogue.json",
+    "data/arlington/historic/catalogue.json",
     "data/arlington/openings/catalogue.json",
     "data/arlington/pilot/center/catalogue.json",
     "data/arlington/pilot/freeman/pilot.json",
@@ -227,5 +229,5 @@
     "medford/walk/src/views.mjs",
     "medford/walk/src/walls.mjs"
   ],
-  "sha256": "002594cf660c"
+  "sha256": "72549f9aac9b"
 }

@@ -1,0 +1,5 @@
+Massachusetts Historical Commission; MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts EOTSS
+https://www.mass.gov/info-details/massgis-data-mhc-historic-inventory
+Public-domain MassGIS distribution; source credit requested. Historical attributes may not reflect present conditions.
+https://www.mass.gov/info-details/massgis-frequently-asked-questions
+Only architectural-style facts and verified native-building joins are published. Images, names and makers are not imported.
