@@ -1,0 +1,4 @@
+USGS 3DEP bare-earth elevation, MA_CentralEastern_2021_B21 (2021).
+Cached georeferenced export, pixel-center registered, metres converted to US survey feet.
+Finer sampling does not establish surveyed curbs, entrance heights, stairs or retaining walls.
+Building bodies and main roofs retain their previous elevation anchors.

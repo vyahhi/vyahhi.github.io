@@ -111,7 +111,7 @@
       ]
     }
   },
-  "dataVersion": "99136d0b378c",
+  "dataVersion": "daa5ddad55a6",
   "inputs": [
     "arlington-empty-city-records:../walk/bridge-profiles.json",
     "arlington-empty-city-records:../walk/paving-covers.json",
@@ -133,6 +133,7 @@
     "arlington/search/matching.mjs",
     "arlington/search/places.mjs",
     "arlington/streets/profile.mjs",
+    "arlington/terrain/contact.mjs",
     "data/arlington/assessor/catalogue.json",
     "data/arlington/businesses/catalogue.json",
     "data/arlington/historic/catalogue.json",
@@ -272,5 +273,5 @@
     "medford/walk/src/views.mjs",
     "medford/walk/src/walls.mjs"
   ],
-  "sha256": "d0bd39b79c89"
+  "sha256": "545236cc3a11"
 }
