@@ -1,0 +1,3 @@
+Source: MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts EOTSS; MassDOT; State 911 Department. Spring 2025 RGB-IR orthophotography. No data-use restrictions; source credit requested.
+https://www.mass.gov/info-details/massgis-data-2025-aerial-imagery
+Derived paving/vegetation interpretations are approximate and dated; no public-access or surveyed geometry claim. Native parcels/buildings and Town structure/width records retain their separate terms; blank Town licence fields are not relabelled. Road/sidewalk context: © OpenStreetMap contributors, ODbL, https://www.openstreetmap.org/copyright . Independent elevated-roof exclusion: cached USGS 2021 class-6 LiDAR (public domain), not an elevation update.
