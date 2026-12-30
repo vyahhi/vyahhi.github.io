@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "checked_utc": "2026-12-30",
+  "status": "awaiting-original-source-export",
+  "original_vectors_acquired": false,
+  "geometry_changed": false,
+  "request_sent": false,
+  "requested_layers": ["EdgeOfPavement_line", "ImperviousSurface", "PavementMarking", "VHB 2014 sidewalk inventory or maintained successor"],
+  "public_hub_datasets_checked": 72,
+  "public_map_feature_items_checked": 155,
+  "public_downloadable_packages_checked": 9,
+  "source_folder_result": "499 Token Required; stopped",
+  "basemap_export_allowed": false,
+  "bulk_tile_extraction_attempted": false,
+  "method_and_request": "https://github.com/vyahhi/open-arlington/blob/main/docs/arlington/pavement-vectors.md",
+  "current_ground_basis": "Town widths plus OSM sidewalk positions; 2025 MassGIS aerial-derived residential paving and illustrative shrub support remain approximate"
+}

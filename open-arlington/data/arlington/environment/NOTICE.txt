@@ -42,3 +42,13 @@ walking corridor. Unknown-species crowns, branches and foliage are illustration.
 
 Mapillary acquisition and analysis remain paused. Existing licensed photo
 observations elsewhere in Walk are preserved; no new imagery was used here.
+
+Original pavement-vector acquisition checked 2026-12-30: no original
+EdgeOfPavement, ImperviousSurface, PavementMarking or sidewalk export was
+obtained. Source folders require a token and public basemaps disable tile
+export; neither restriction was bypassed. Road/sidewalk/planting-strip geometry
+has not changed from this source search. The existing 2025 aerial-derived
+residential paving remains approximate; see ../aerial/NOTICE.txt.
+Status: ../pavement/status.json
+Acquisition audit and unsent data request:
+https://github.com/vyahhi/open-arlington/blob/main/docs/arlington/pavement-vectors.md
