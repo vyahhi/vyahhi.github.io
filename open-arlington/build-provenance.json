@@ -2,11 +2,11 @@
   "upstream": "https://github.com/natea/OpenMedford",
   "commit": "ea11a70fa5941bbb8d761645ad777114b2d0620e",
   "upstreamUpdates": {
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "base": "ea11a70fa5941bbb8d761645ad777114b2d0620e",
     "heads": {
       "https://github.com/natea/OpenMedford": "c8ad45446bdabdddcd02847b42dde37935f385d6",
-      "https://github.com/burhanazeem/open-cambridge": "fa545284024f9805472c8c5ccb6302deb9bda17e"
+      "https://github.com/burhanazeem/open-cambridge": "4a3db9a23bf054a013590bc43626f5148c26678e"
     },
     "backports": [
       {
@@ -83,6 +83,37 @@
           "medford/walk/src/life-streets.mjs"
         ],
         "compatibility": "Nearby-chord calculation only, extracted for geometry regression tests; existing simple people retained."
+      },
+      {
+        "repository": "burhanazeem/open-cambridge",
+        "commit": "4974483ac6ff394bbdfc8fe1005847130df4acd3",
+        "change": "Nearby connected junction helper and street/cross-street minimap caption, adapted to the Medford canvas and controls",
+        "paths": [
+          "viewer/walk-map-location.mjs",
+          "arlington/navigation/minimap.mjs",
+          "medford/walk/walk.css"
+        ],
+        "compatibility": "Road graph labels only; independent pedestrian routes and map tap coordinates stay intact."
+      },
+      {
+        "repository": "burhanazeem/open-cambridge",
+        "commit": "e1cf4e32c495814f7fc8cb4bc2bd56572eaa9e57",
+        "change": "Opt-in sharp-branch queries for connected minimap junction labels",
+        "paths": [
+          "viewer/navigation.mjs",
+          "viewer/walk-map-location.mjs"
+        ],
+        "compatibility": "Default advance, turns and junctions behavior unchanged; frozen regression covers 1,514 actual Arlington road/pedestrian samples."
+      },
+      {
+        "repository": "burhanazeem/open-cambridge",
+        "commit": "d0ba5a9bb01e0babf05dcdea5abcbd386e1fb22c",
+        "change": "Faint residential sash runoff and foundation splash using existing instanced multiply shader",
+        "paths": [
+          "viewer/residential-weathering.mjs",
+          "arlington/weathering/profile.mjs"
+        ],
+        "compatibility": "Only existing rendered sash pairs and foundation courses; absolute floor/bottom offsets adapt the relative-elevation generator. Photo-supported buildings, businesses and nonresidential classes excluded. No summer lawn, foreign house models or Cambridge data imported."
       }
     ],
     "localFixes": [
@@ -124,6 +155,7 @@
     "arlington/environment/profile.mjs",
     "arlington/historic/profile.mjs",
     "arlington/inspector-layout.mjs",
+    "arlington/navigation/minimap.mjs",
     "arlington/openings/profile.mjs",
     "arlington/pilot/center/landmarks.mjs",
     "arlington/pilot/evidence.mjs",
@@ -134,6 +166,7 @@
     "arlington/search/places.mjs",
     "arlington/streets/profile.mjs",
     "arlington/terrain/contact.mjs",
+    "arlington/weathering/profile.mjs",
     "data/arlington/assessor/catalogue.json",
     "data/arlington/businesses/catalogue.json",
     "data/arlington/historic/catalogue.json",
@@ -215,6 +248,7 @@
     "viewer/point-index.mjs",
     "viewer/rail-finish.mjs",
     "viewer/residential-finish.mjs",
+    "viewer/residential-weathering.mjs",
     "viewer/river-daylight.mjs",
     "viewer/river-level.mjs",
     "viewer/roam.mjs",
@@ -229,6 +263,7 @@
     "viewer/tree-mesh.mjs",
     "viewer/tree-records.mjs",
     "viewer/vehicles.js",
+    "viewer/walk-map-location.mjs",
     "viewer/walk-upload.mjs",
     "viewer/walking.mjs",
     "viewer/window-sky.js"
@@ -273,5 +308,5 @@
     "medford/walk/src/views.mjs",
     "medford/walk/src/walls.mjs"
   ],
-  "sha256": "7cfc0f8cfe46"
+  "sha256": "d26c641bbc7c"
 }
