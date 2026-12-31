@@ -5,4 +5,8 @@ Verified supplemental places: Overture Maps Foundation / Foursquare, CDLA Permis
 The combined search database is an ODbL derivative. This does not relicense individual source contributions.
 Licences and Foursquare NOTICE: ../businesses/LICENSE.txt, ../businesses/CDLA-PERMISSIVE-2.0.txt, ../businesses/APACHE-2.0.txt, ../businesses/FOURSQUARE-NOTICE.txt.
 Open Arlington filters and normalizes these source records and adds operator-verified facts and search aliases; no logos or photos copied.
+School directory: MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts EOTSS / DESE, November 2026, public domain.
+https://www.mass.gov/info-details/massgis-data-massachusetts-schools-pre-k-through-high-school
+https://www.mass.gov/info-details/massgis-frequently-asked-questions
+Search destinations do not establish current operation, exclusive building use or permission to enter.
 Search points and parcel associations are navigation aids, not surveyed entrances.

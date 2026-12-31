@@ -140,7 +140,7 @@
     "data/arlington/openings/catalogue.json",
     "data/arlington/pilot/center/catalogue.json",
     "data/arlington/pilot/freeman/pilot.json",
-    "data/arlington/search/places.json",
+    "data/arlington/search/index.json",
     "journey/central/sidewalk.mjs",
     "medford/walk/src/app.mjs",
     "medford/walk/src/board.mjs",
@@ -273,5 +273,5 @@
     "medford/walk/src/views.mjs",
     "medford/walk/src/walls.mjs"
   ],
-  "sha256": "bbe37f97c5d0"
+  "sha256": "7cfc0f8cfe46"
 }
